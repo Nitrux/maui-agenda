@@ -327,7 +327,6 @@ Item
     Maui.InfoDialog
     {
         id: subscriptionDialog
-        implicitWidth: Math.min(root.width - Maui.Style.contentMargins * 2, Maui.Style.units.gridUnit * 30)
         property string errorMessage: ""
         title: i18n("Connect iCal Subscription")
         standardButtons: Dialog.Ok | Dialog.Cancel
@@ -428,7 +427,6 @@ Item
     Maui.InfoDialog
     {
         id: caldavDialog
-        implicitWidth: Math.min(root.width - Maui.Style.contentMargins * 2, Maui.Style.units.gridUnit * 30)
         property string oauthMessage: ""
         property string errorMessage: ""
         title: i18n("CalDAV Account")
@@ -2422,7 +2420,6 @@ Item
     Maui.InfoDialog
     {
         id: deleteConfirmation
-        implicitWidth: Maui.Style.units.gridUnit * 22
         property string pendingKind: ""
         property var incidence: null
         property var occurrence: null
