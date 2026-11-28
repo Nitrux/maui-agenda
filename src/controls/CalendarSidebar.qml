@@ -46,12 +46,12 @@ Pane
     {
         id: calendarViews
 
-        ListElement { view: 0; icon: "view-calendar" }
-        ListElement { view: 1; icon: "view-calendar-day" }
-        ListElement { view: 3; icon: "view-calendar" }
-        ListElement { view: 2; icon: "view-calendar" }
-        ListElement { view: 4; icon: "view-list-details" }
-        ListElement { view: 5; icon: "view-task" }
+        ListElement { view: 0; icon: "agenda-sidebar-year" }
+        ListElement { view: 1; icon: "agenda-sidebar-day" }
+        ListElement { view: 3; icon: "agenda-sidebar-month" }
+        ListElement { view: 2; icon: "agenda-sidebar-week" }
+        ListElement { view: 4; icon: "agenda-sidebar-schedule" }
+        ListElement { view: 5; icon: "agenda-sidebar-tasks" }
     }
 
     padding: 0

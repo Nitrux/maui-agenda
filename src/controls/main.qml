@@ -218,7 +218,7 @@ Maui.ApplicationWindow
             property Action goToDateAction: Action
             {
                 text: i18n("Go to Date")
-                icon.name: "view-calendar"
+                icon.name: "view-calendar-day"
                 onTriggered: agendaDialogs.openDateDialog()
             }
 
