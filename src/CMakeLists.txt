@@ -34,9 +34,6 @@ qt_add_qml_module(${PROJECT_NAME} URI app.maui.agenda
 
 target_compile_options(${PROJECT_NAME} PRIVATE -Wno-missing-include-dirs)
 
-target_compile_definitions(${PROJECT_NAME}
-    PRIVATE $<$<OR:$<CONFIG:Debug>,$<CONFIG:RelWithDebInfo>>:QT_QML_DEBUG>)
-
 target_link_libraries(${PROJECT_NAME}
     PRIVATE
     MauiKit4

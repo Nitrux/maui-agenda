@@ -33,9 +33,14 @@ Item
     signal refreshTasksRequested()
     signal taskCompletionRequested(var task, bool completed)
     signal taskDeletionRequested(var incidence)
-    function openNewEvent(date) { eventDialog.openNew(date) }
-    function openNewEventAt(date) { eventDialog.openNewAt(date) }
-    function openExistingEvent(incidence, occurrence) { eventDialog.openExisting(incidence, occurrence) }
+    function loadEditor(loader)
+    {
+        loader.active = true
+        return loader.item
+    }
+    function openNewEvent(date) { root.loadEditor(eventEditorLoader).openNew(date) }
+    function openNewEventAt(date) { root.loadEditor(eventEditorLoader).openNewAt(date) }
+    function openExistingEvent(incidence, occurrence) { root.loadEditor(eventEditorLoader).openExisting(incidence, occurrence) }
     function openEventDetails(incidence, occurrence)
     {
         if (!incidence)
@@ -69,8 +74,8 @@ Item
             details.push(eventPreviewIncidence.description)
         return details.join("\n\n")
     }
-    function openNewTask(date) { taskDialog.openNew(date) }
-    function openExistingTask(incidence) { taskDialog.openExisting(incidence) }
+    function openNewTask(date) { root.loadEditor(taskEditorLoader).openNew(date) }
+    function openExistingTask(incidence) { root.loadEditor(taskEditorLoader).openExisting(incidence) }
     function openTaskDetails(incidence)
     {
         if (!incidence)
@@ -186,13 +191,13 @@ Item
         root.timeZoneCities = root.timeZoneOptions.filter(function(option) { return option.region === region })
     }
 
-    function syncTimeZoneSelectors()
+    function syncTimeZoneSelectors(incidence, dialog)
     {
-        const option = root.timeZoneOptions.find(function(item) { return item.id === String(eventIncidence.timeZone) })
+        const option = root.timeZoneOptions.find(function(item) { return item.id === String(incidence.timeZone) })
         if (!option)
             return
 
-        eventDialog.selectedTimeZoneRegion = option.region
+        dialog.selectedTimeZoneRegion = option.region
         root.updateTimeZoneCities(option.region)
     }
 
@@ -327,6 +332,22 @@ Item
     Maui.InfoDialog
     {
         id: subscriptionDialog
+        padding: 0
+        spacing: Maui.Style.space.small
+        width: parent ? Math.min(implicitWidth, parent.width - leftMargin - rightMargin) : implicitWidth
+        height: parent ? Math.min(implicitHeight, parent.height - topMargin - bottomMargin) : implicitHeight
+        Binding
+        {
+            target: subscriptionDialog.contentItem
+            property: "rightPadding"
+            value: Maui.Style.contentMargins + subscriptionDialog.contentItem.effectiveScrollBarWidth
+        }
+        Binding
+        {
+            target: subscriptionDialog.footer
+            property: "padding"
+            value: Maui.Style.contentMargins
+        }
         property string errorMessage: ""
         title: i18n("Connect iCal Subscription")
         standardButtons: Dialog.Ok | Dialog.Cancel
@@ -348,6 +369,10 @@ Item
 
         Maui.FlexSectionItem
         {
+            flat: true
+            wide: false
+            leftPadding: 0
+            rightPadding: 0
             label1.text: i18n("Feed URL")
             label2.text: i18n("Read-only feed; webcal:// links are accepted.")
             label2.wrapMode: Text.Wrap
@@ -355,14 +380,20 @@ Item
             Maui.TextField
             {
                 id: subscriptionUrlField
+                Maui.Controls.status: text.trim().length > 0 ? Maui.Controls.Normal : Maui.Controls.Negative
+                Maui.Controls.subtitle: text.trim().length > 0 ? "" : i18n("Enter a calendar URL.")
                 Layout.fillWidth: true
                 placeholderText: "https://example.com/calendar.ics"
-                inputMethodHints: Qt.ImhUrlCharactersOnly
+                inputMethodHints: Qt.ImhUrlCharactersOnly | Qt.ImhNoAutoUppercase
             }
         }
 
         Maui.FlexSectionItem
         {
+            flat: true
+            wide: false
+            leftPadding: 0
+            rightPadding: 0
             label1.text: i18n("Display name (optional)")
             label2.text: i18n("Name shown in the sidebar.")
             label2.wrapMode: Text.Wrap
@@ -377,6 +408,10 @@ Item
 
         Maui.FlexSectionItem
         {
+            flat: true
+            wide: false
+            leftPadding: 0
+            rightPadding: 0
             label1.text: i18n("Username (optional)")
             label2.text: i18n("For feeds requiring sign-in.")
             label2.wrapMode: Text.Wrap
@@ -384,6 +419,7 @@ Item
             Maui.TextField
             {
                 id: subscriptionUsernameField
+                inputMethodHints: Qt.ImhNoAutoUppercase | Qt.ImhSensitiveData
                 Layout.fillWidth: true
                 placeholderText: i18n("Username")
             }
@@ -391,6 +427,10 @@ Item
 
         Maui.FlexSectionItem
         {
+            flat: true
+            wide: false
+            leftPadding: 0
+            rightPadding: 0
             label1.text: i18n("Password (optional)")
             label2.text: i18n("For feeds requiring sign-in.")
             label2.wrapMode: Text.Wrap
@@ -401,25 +441,52 @@ Item
                 passwordMaskDelay: 0
                 actions: []
                 id: subscriptionPasswordField
+                inputMethodHints: Qt.ImhNoAutoUppercase | Qt.ImhHiddenText | Qt.ImhSensitiveData
                 Layout.fillWidth: true
                 placeholderText: i18n("Password")
             }
         }
 
-        Label
+        Maui.FlexSectionItem
         {
             Layout.fillWidth: true
             visible: subscriptionDialog.errorMessage.length > 0
-            text: subscriptionDialog.errorMessage
-            color: Maui.Theme.negativeTextColor
-            wrapMode: Text.WordWrap
+            flat: false
+            iconSource: "emblem-error"
+            label1.text: i18n("Subscription failed")
+            label1.color: Maui.Theme.negativeTextColor
+            label2.text: subscriptionDialog.errorMessage
+            label2.wrapMode: Text.WordWrap
         }
     }
 
     Maui.InputDialog
     {
         id: newCalendarDialog
+        padding: 0
+        spacing: Maui.Style.space.small
+        width: parent ? Math.min(implicitWidth, parent.width - leftMargin - rightMargin) : implicitWidth
+        height: parent ? Math.min(implicitHeight, parent.height - topMargin - bottomMargin) : implicitHeight
+        Binding
+        {
+            target: newCalendarDialog.contentItem
+            property: "rightPadding"
+            value: Maui.Style.contentMargins + newCalendarDialog.contentItem.effectiveScrollBarWidth
+        }
+        Binding
+        {
+            target: newCalendarDialog.footer
+            property: "padding"
+            value: Maui.Style.contentMargins
+        }
         title: i18n("New Calendar")
+        Binding
+        {
+            target: newCalendarDialog.textEntry.Maui.Controls
+            property: "title"
+            value: i18n("Name")
+        }
+        Component.onCompleted: standardButton(Dialog.Ok).text = i18n("Create")
         message: i18n("Enter a name for the new calendar.")
         onFinished: function(name) { MauiCalendar.CalendarManager.addCollection(name) }
     }
@@ -427,6 +494,22 @@ Item
     Maui.InfoDialog
     {
         id: caldavDialog
+        padding: 0
+        spacing: Maui.Style.space.small
+        width: parent ? Math.min(implicitWidth, parent.width - leftMargin - rightMargin) : implicitWidth
+        height: parent ? Math.min(implicitHeight, parent.height - topMargin - bottomMargin) : implicitHeight
+        Binding
+        {
+            target: caldavDialog.contentItem
+            property: "rightPadding"
+            value: Maui.Style.contentMargins + caldavDialog.contentItem.effectiveScrollBarWidth
+        }
+        Binding
+        {
+            target: caldavDialog.footer
+            property: "padding"
+            value: Maui.Style.contentMargins
+        }
         property string oauthMessage: ""
         property string errorMessage: ""
         title: i18n("CalDAV Account")
@@ -469,6 +552,10 @@ Item
 
         Maui.FlexSectionItem
         {
+            flat: true
+            wide: false
+            leftPadding: 0
+            rightPadding: 0
             label1.text: i18n("Calendar URL")
             label2.text: i18n("Address of the CalDAV calendar server.")
             label2.wrapMode: Text.Wrap
@@ -476,15 +563,21 @@ Item
             Maui.TextField
             {
                 id: caldavUrlField
+                Maui.Controls.status: text.trim().length > 0 ? Maui.Controls.Normal : Maui.Controls.Negative
+                Maui.Controls.subtitle: text.trim().length > 0 ? "" : i18n("Enter a calendar URL.")
                 Layout.fillWidth: true
                 placeholderText: i18n("https://server.example.com/caldav")
-                inputMethodHints: Qt.ImhUrlCharactersOnly
+                inputMethodHints: Qt.ImhUrlCharactersOnly | Qt.ImhNoAutoUppercase
                 text: ""
             }
         }
 
         Maui.FlexSectionItem
         {
+            flat: true
+            wide: false
+            leftPadding: 0
+            rightPadding: 0
             label1.text: i18n("Authentication")
             label2.text: i18n("Choose how to authenticate with the server.")
             label2.wrapMode: Text.Wrap
@@ -500,6 +593,10 @@ Item
 
         Maui.FlexSectionItem
         {
+            flat: true
+            wide: false
+            leftPadding: 0
+            rightPadding: 0
             visible: caldavAuthTypeField.currentIndex === 0
             label1.text: i18n("Username")
             label2.text: i18n("Username used to authenticate with the server.")
@@ -508,6 +605,9 @@ Item
             Maui.TextField
             {
                 id: caldavUsernameField
+                Maui.Controls.status: caldavAuthTypeField.currentIndex === 0 && text.trim().length === 0 ? Maui.Controls.Negative : Maui.Controls.Normal
+                Maui.Controls.subtitle: caldavAuthTypeField.currentIndex === 0 && text.trim().length === 0 ? i18n("Enter the account username.") : ""
+                inputMethodHints: Qt.ImhNoAutoUppercase | Qt.ImhSensitiveData
                 Layout.fillWidth: true
                 placeholderText: i18n("Username")
                 text: ""
@@ -516,6 +616,10 @@ Item
 
         Maui.FlexSectionItem
         {
+            flat: true
+            wide: false
+            leftPadding: 0
+            rightPadding: 0
             label1.text: caldavAuthTypeField.currentIndex === 1 ? i18n("OAuth 2 access token") : i18n("Password")
             label2.text: caldavAuthTypeField.currentIndex === 1 ? i18n("Access token used to authenticate with the server.") : i18n("Password used to authenticate with the server.")
             label2.wrapMode: Text.Wrap
@@ -526,6 +630,9 @@ Item
                 passwordMaskDelay: 0
                 actions: []
                 id: caldavPasswordField
+                Maui.Controls.status: caldavAuthTypeField.currentIndex === 0 && text.length === 0 ? Maui.Controls.Negative : Maui.Controls.Normal
+                Maui.Controls.subtitle: caldavAuthTypeField.currentIndex === 0 && text.length === 0 ? i18n("Enter the account password.") : ""
+                inputMethodHints: Qt.ImhNoAutoUppercase | Qt.ImhHiddenText | Qt.ImhSensitiveData
                 Layout.fillWidth: true
                 placeholderText: caldavAuthTypeField.currentIndex === 1 ? i18n("Access token") : i18n("Password")
             }
@@ -533,6 +640,10 @@ Item
 
         Maui.FlexSectionItem
         {
+            flat: true
+            wide: false
+            leftPadding: 0
+            rightPadding: 0
             visible: caldavAuthTypeField.currentIndex === 1
             label1.text: i18n("OAuth 2 authorization endpoint")
             label2.text: i18n("Address used to start provider authorization.")
@@ -542,13 +653,17 @@ Item
             {
                 id: caldavAuthorizationUrlField
                 Layout.fillWidth: true
-                inputMethodHints: Qt.ImhUrlCharactersOnly
+                inputMethodHints: Qt.ImhUrlCharactersOnly | Qt.ImhNoAutoUppercase
                 text: ""
             }
         }
 
         Maui.FlexSectionItem
         {
+            flat: true
+            wide: false
+            leftPadding: 0
+            rightPadding: 0
             visible: caldavAuthTypeField.currentIndex === 1
             label1.text: i18n("OAuth 2 token endpoint")
             label2.text: i18n("Address used to exchange authorization tokens.")
@@ -558,13 +673,17 @@ Item
             {
                 id: caldavTokenUrlField
                 Layout.fillWidth: true
-                inputMethodHints: Qt.ImhUrlCharactersOnly
+                inputMethodHints: Qt.ImhUrlCharactersOnly | Qt.ImhNoAutoUppercase
                 text: ""
             }
         }
 
         Maui.FlexSectionItem
         {
+            flat: true
+            wide: false
+            leftPadding: 0
+            rightPadding: 0
             visible: caldavAuthTypeField.currentIndex === 1
             label1.text: i18n("OAuth 2 client ID")
             label2.text: i18n("Client identifier registered with the provider.")
@@ -580,6 +699,10 @@ Item
 
         Maui.FlexSectionItem
         {
+            flat: true
+            wide: false
+            leftPadding: 0
+            rightPadding: 0
             visible: caldavAuthTypeField.currentIndex === 1
             label1.text: i18n("OAuth 2 refresh token")
             label2.text: i18n("Token used to refresh access when it expires.")
@@ -591,12 +714,17 @@ Item
                 passwordMaskDelay: 0
                 actions: []
                 id: caldavRefreshTokenField
+                inputMethodHints: Qt.ImhNoAutoUppercase | Qt.ImhHiddenText | Qt.ImhSensitiveData
                 Layout.fillWidth: true
             }
         }
 
         Maui.FlexSectionItem
         {
+            flat: true
+            wide: false
+            leftPadding: 0
+            rightPadding: 0
             visible: caldavAuthTypeField.currentIndex === 1
             label1.text: i18n("OAuth 2 client secret")
             label2.text: i18n("Secret registered with the provider.")
@@ -608,12 +736,17 @@ Item
                 passwordMaskDelay: 0
                 actions: []
                 id: caldavClientSecretField
+                inputMethodHints: Qt.ImhNoAutoUppercase | Qt.ImhHiddenText | Qt.ImhSensitiveData
                 Layout.fillWidth: true
             }
         }
 
         Maui.FlexSectionItem
         {
+            flat: true
+            wide: false
+            leftPadding: 0
+            rightPadding: 0
             visible: caldavAuthTypeField.currentIndex === 1
             label1.text: i18n("Authorization")
             label2.text: caldavDialog.oauthMessage
@@ -634,17 +767,23 @@ Item
             }
         }
 
-        Label
+        Maui.FlexSectionItem
         {
             Layout.fillWidth: true
             visible: caldavDialog.errorMessage.length > 0
-            text: caldavDialog.errorMessage
-            color: Maui.Theme.negativeTextColor
-            wrapMode: Text.WordWrap
+            flat: false
+            iconSource: "emblem-error"
+            label1.text: i18n("Could not save the account")
+            label1.color: Maui.Theme.negativeTextColor
+            label2.text: caldavDialog.errorMessage
+            label2.wrapMode: Text.WordWrap
         }
 
         Maui.FlexSectionItem
         {
+            flat: true
+            leftPadding: 0
+            rightPadding: 0
             label1.text: i18n("Synchronize automatically")
             label2.text: i18n("Keep this calendar synchronized automatically.")
             label2.wrapMode: Text.Wrap
@@ -660,8 +799,24 @@ Item
     Maui.InfoDialog
     {
         id: calendarAccountsDialog
+        padding: 0
+        spacing: Maui.Style.space.small
+        width: parent ? Math.min(implicitWidth, parent.width - leftMargin - rightMargin) : implicitWidth
+        height: parent ? Math.min(implicitHeight, parent.height - topMargin - bottomMargin) : implicitHeight
+        Binding
+        {
+            target: calendarAccountsDialog.contentItem
+            property: "rightPadding"
+            value: Maui.Style.contentMargins + calendarAccountsDialog.contentItem.effectiveScrollBarWidth
+        }
+        Binding
+        {
+            target: calendarAccountsDialog.footer
+            property: "padding"
+            value: Maui.Style.contentMargins
+        }
         title: i18n("Manage Calendar Accounts")
-        standardButtons: Dialog.NoButton
+        standardButtons: Dialog.Close
 
         Maui.SectionHeader
         {
@@ -981,13 +1136,19 @@ Item
         function onCaldavOAuthError(message) { caldavDialog.oauthMessage = message }
     }
 
-    Repeater
+    Loader
     {
-        model: MauiCalendar.TimeZoneListModel {}
+        id: timeZoneLoader
+        active: false
 
-        delegate: Item
+        sourceComponent: Repeater
         {
-            Component.onCompleted: root.registerTimeZone(model.id, model.display)
+            model: MauiCalendar.TimeZoneListModel {}
+
+            delegate: Item
+            {
+                Component.onCompleted: root.registerTimeZone(model.id, model.display)
+            }
         }
     }
 
@@ -1031,810 +1192,819 @@ Item
         }
     }
 
-    Maui.PopupPage
+    Loader
     {
-        id: eventDialog
-        property bool editing: false
-        property bool allDayChoiceMade: false
-        property bool advancedOptionsEnabled: false
-        property bool attendeeEntryExpanded: false
-        property string selectedTimeZoneRegion: ""
-        property var occurrenceStart: null
-        readonly property var quickReminderValues: [0, 5, 10, 15, 30, 60, 1440]
-        readonly property var quickReminderLabels: [i18n("No Reminder"), i18n("5 Minutes Before"), i18n("10 Minutes Before"), i18n("15 Minutes Before"), i18n("30 Minutes Before"), i18n("1 Hour Before"), i18n("1 Day Before"), i18n("Custom")]
-        title: editing ? i18n("Edit Event") : i18n("Add Event")
-        header: Maui.DialogHeader
-        {
-            width: parent ? parent.width : implicitWidth
-            title: eventDialog.title
-            onCloseRequested: eventDialog.close()
-        }
-        hint: 1
-        maxWidth: Maui.Style.units.gridUnit * (Maui.Handy.isMobile ? 22 : 40)
-        persistent: true
-        spacing: Maui.Style.space.medium
+        id: eventEditorLoader
+        active: false
 
-        onOpened:
+        sourceComponent: Maui.PopupPage
         {
-            root.syncTimeZoneSelectors()
-            _eventTitleField.forceActiveFocus()
-        }
-
-        function openNew(date)
-        {
-            editing = false
-            allDayChoiceMade = false
-            advancedOptionsEnabled = false
-            attendeeEntryExpanded = false
-            eventIncidence.setNewEvent()
-            eventIncidence.eventStatus = 2
-            eventIncidence.allDay = false
-            _attendeeNameField.text = ""
-            _attendeeEmailField.text = ""
-            occurrenceStart = null
-            eventIncidence.setIncidenceStartDate(date.getDate(), date.getMonth() + 1, date.getFullYear())
-            open()
-        }
-
-        function openNewAt(date)
-        {
-            openNew(date)
-            eventIncidence.allDay = false
-            eventIncidence.setIncidenceStartTime(date.getHours(), date.getMinutes())
-        }
-
-        function openExisting(incidence, occurrence)
-        {
-            if (!incidence)
-                return
-            editing = true
-            occurrenceStart = occurrence || null
-            eventIncidence.incidencePtr = incidence
-            eventIncidence.triggerEditMode()
-            attendeeEntryExpanded = false
-            const reminders = eventIncidence.reminders
-            const simpleReminderValues = [5, 10, 15, 30, 60, 1440]
-            const hasAdvancedReminders = reminders.length > 1 || (reminders.length === 1 && (reminders[0].absolute || simpleReminderValues.indexOf(reminders[0].minutes) < 0))
-            advancedOptionsEnabled = eventIncidence.attendees.length > 0 || eventIncidence.eventStatus !== 2 || eventIncidence.recurrenceData.frequency > 0 || hasAdvancedReminders
-            _attendeeNameField.text = ""
-            _attendeeEmailField.text = ""
-            if (occurrenceStart !== null) eventIncidence.setIncidenceStart(occurrenceStart, true)
-            open()
-        }
-
-        property Action cancelAction: Action
-        {
-            text: i18n("Cancel")
-            onTriggered: eventDialog.close()
-        }
-
-        property Action deleteAction: Action
-        {
-            text: i18n("Delete")
-            Maui.Controls.status: Maui.Controls.Negative
-            enabled: !MauiCalendar.CalendarManager.isCollectionReadOnly(eventIncidence.collectionId)
-            onTriggered:
+            id: eventDialog
+            parent: root
+            property bool editing: false
+            property bool allDayChoiceMade: false
+            property bool advancedOptionsEnabled: false
+            property bool attendeeEntryExpanded: false
+            property string selectedTimeZoneRegion: ""
+            property var occurrenceStart: null
+            readonly property var quickReminderValues: [0, 5, 10, 15, 30, 60, 1440]
+            readonly property var quickReminderLabels: [i18n("No Reminder"), i18n("5 Minutes Before"), i18n("10 Minutes Before"), i18n("15 Minutes Before"), i18n("30 Minutes Before"), i18n("1 Hour Before"), i18n("1 Day Before"), i18n("Custom")]
+            title: editing ? i18n("Edit Event") : i18n("Add Event")
+            header: Maui.DialogHeader
             {
-                deleteConfirmation.pendingKind = eventDialog.occurrenceStart !== null && eventIncidence.recurrenceData.frequency > 0 ? "occurrence" : "event"
-                deleteConfirmation.incidence = eventIncidence.originalIncidencePtr
-                deleteConfirmation.occurrence = eventDialog.occurrenceStart
-                deleteConfirmation.open()
+                width: parent ? parent.width : implicitWidth
+                title: eventDialog.title
+                onCloseRequested: eventDialog.close()
             }
-        }
+            hint: 1
+            maxWidth: Maui.Style.units.gridUnit * (Maui.Handy.isMobile ? 22 : 40)
+            persistent: true
+            spacing: Maui.Style.space.medium
 
-        property Action saveAction: Action
-        {
-            text: eventDialog.editing ? i18n("Save") : i18n("Create")
-            Maui.Controls.status: Maui.Controls.Positive
-            enabled: eventIncidence.summary.trim().length > 0 && (eventIncidence.allDay ? Qt.formatDate(eventIncidence.incidenceEnd, "yyyyMMdd") >= Qt.formatDate(eventIncidence.incidenceStart, "yyyyMMdd") : eventIncidence.incidenceEnd > eventIncidence.incidenceStart) && !MauiCalendar.CalendarManager.isCollectionReadOnly(eventIncidence.collectionId)
-            onTriggered:
+            onAboutToShow: timeZoneLoader.active = true
+
+            onOpened:
             {
-                if (!eventDialog.editing && !eventDialog.allDayChoiceMade)
-                    eventIncidence.allDay = false
+                root.syncTimeZoneSelectors(eventIncidence, eventDialog)
+                _eventTitleField.forceActiveFocus()
+            }
+
+            function openNew(date)
+            {
+                editing = false
+                allDayChoiceMade = false
+                advancedOptionsEnabled = false
+                attendeeEntryExpanded = false
+                eventIncidence.setNewEvent()
+                eventIncidence.eventStatus = 2
+                eventIncidence.allDay = false
+                _attendeeNameField.text = ""
+                _attendeeEmailField.text = ""
+                occurrenceStart = null
+                eventIncidence.setIncidenceStartDate(date.getDate(), date.getMonth() + 1, date.getFullYear())
+                open()
+            }
+
+            function openNewAt(date)
+            {
+                openNew(date)
+                eventIncidence.allDay = false
+                eventIncidence.setIncidenceStartTime(date.getHours(), date.getMinutes())
+            }
+
+            function openExisting(incidence, occurrence)
+            {
+                if (!incidence)
+                    return
+                editing = true
+                occurrenceStart = occurrence || null
+                eventIncidence.incidencePtr = incidence
+                eventIncidence.triggerEditMode()
+                attendeeEntryExpanded = false
+                const reminders = eventIncidence.reminders
+                const simpleReminderValues = [5, 10, 15, 30, 60, 1440]
+                const hasAdvancedReminders = reminders.length > 1 || (reminders.length === 1 && (reminders[0].absolute || simpleReminderValues.indexOf(reminders[0].minutes) < 0))
+                advancedOptionsEnabled = eventIncidence.attendees.length > 0 || eventIncidence.eventStatus !== 2 || eventIncidence.recurrenceData.frequency > 0 || hasAdvancedReminders
+                _attendeeNameField.text = ""
+                _attendeeEmailField.text = ""
+                if (occurrenceStart !== null) eventIncidence.setIncidenceStart(occurrenceStart, true)
+                open()
+            }
+
+            property Action cancelAction: Action
+            {
+                text: i18n("Cancel")
+                onTriggered: eventDialog.close()
+            }
+
+            property Action deleteAction: Action
+            {
+                text: i18n("Delete")
+                Maui.Controls.status: Maui.Controls.Negative
+                enabled: !MauiCalendar.CalendarManager.isCollectionReadOnly(eventIncidence.collectionId)
+                onTriggered:
+                {
+                    deleteConfirmation.pendingKind = eventDialog.occurrenceStart !== null && eventIncidence.recurrenceData.frequency > 0 ? "occurrence" : "event"
+                    deleteConfirmation.incidence = eventIncidence.originalIncidencePtr
+                    deleteConfirmation.occurrence = eventDialog.occurrenceStart
+                    deleteConfirmation.open()
+                }
+            }
+
+            property Action saveAction: Action
+            {
+                text: eventDialog.editing ? i18n("Save") : i18n("Create")
+                Maui.Controls.status: Maui.Controls.Positive
+                enabled: eventIncidence.summary.trim().length > 0 && (eventIncidence.allDay ? Qt.formatDate(eventIncidence.incidenceEnd, "yyyyMMdd") >= Qt.formatDate(eventIncidence.incidenceStart, "yyyyMMdd") : eventIncidence.incidenceEnd > eventIncidence.incidenceStart) && !MauiCalendar.CalendarManager.isCollectionReadOnly(eventIncidence.collectionId)
+                onTriggered:
+                {
+                    if (!eventDialog.editing && !eventDialog.allDayChoiceMade)
+                        eventIncidence.allDay = false
+                    if (eventDialog.editing)
+                    {
+                        if (eventDialog.occurrenceStart !== null)
+                            MauiCalendar.CalendarManager.editIncidence(eventIncidence, eventDialog.occurrenceStart)
+                        else
+                            MauiCalendar.CalendarManager.editIncidence(eventIncidence)
+                    }
+                    else
+                    {
+                        if (MauiCalendar.Filter.collectionIds.includes(String(eventIncidence.collectionId)))
+                            MauiCalendar.Filter.toggleCollection(eventIncidence.collectionId)
+                        MauiCalendar.CalendarManager.addIncidence(eventIncidence)
+                        if (root.currentView === 0)
+                        {
+                            root.selectDateRequested(eventIncidence.incidenceStart)
+                            root.selectViewRequested(1)
+                        }
+                    }
+                    eventDialog.close()
+                }
+            }
+
+            property list<Action> eventActions: {
+                const actions = [cancelAction]
                 if (eventDialog.editing)
-                {
-                    if (eventDialog.occurrenceStart !== null)
-                        MauiCalendar.CalendarManager.editIncidence(eventIncidence, eventDialog.occurrenceStart)
-                    else
-                        MauiCalendar.CalendarManager.editIncidence(eventIncidence)
-                }
-                else
-                {
-                    if (MauiCalendar.Filter.collectionIds.includes(String(eventIncidence.collectionId)))
-                        MauiCalendar.Filter.toggleCollection(eventIncidence.collectionId)
-                    MauiCalendar.CalendarManager.addIncidence(eventIncidence)
-                    if (root.currentView === 0)
-                    {
-                        root.selectDateRequested(eventIncidence.incidenceStart)
-                        root.selectViewRequested(1)
-                    }
-                }
-                eventDialog.close()
+                    actions.push(deleteAction)
+                actions.push(saveAction)
+                return actions
             }
-        }
 
-        property list<Action> eventActions: {
-            const actions = [cancelAction]
-            if (eventDialog.editing)
-                actions.push(deleteAction)
-            actions.push(saveAction)
-            return actions
-        }
+            actions: eventActions
+            actionBar.columns: Math.min(3, eventDialog.actions.length)
+            actionBar.rows: Math.ceil(eventDialog.actions.length / actionBar.columns)
+            actionBar.Layout.topMargin: Maui.Style.space.big
 
-        actions: eventActions
-        actionBar.columns: Math.min(3, eventDialog.actions.length)
-        actionBar.rows: Math.ceil(eventDialog.actions.length / actionBar.columns)
-        actionBar.Layout.topMargin: Maui.Style.space.big
-
-        MauiCalendar.IncidenceWrapper
-        {
-            id: eventIncidence
-        }
-
-        Maui.TextField
-        {
-            id: _eventTitleField
-            Layout.fillWidth: true
-            Maui.Controls.title: i18n("Event title")
-            Maui.Controls.subtitle: eventIncidence.summary.trim().length === 0 ? i18n("Event title cannot be empty.") : ""
-            Maui.Controls.status: eventIncidence.summary.trim().length === 0 ? Maui.Controls.Negative : Maui.Controls.Normal
-            text: eventIncidence.summary
-            onTextEdited: eventIncidence.summary = text
-            onAccepted: eventIncidence.summary = text
-        }
-
-        Maui.FlexSectionItem
-        {
-            Layout.fillWidth: true
-            label1.text: i18n("All day")
-            label2.text: i18n("The event lasts the entire day.")
-
-            template.content: Switch
+            MauiCalendar.IncidenceWrapper
             {
-                id: _allDaySwitch
-                checked: eventIncidence.allDay
-                onClicked:
-                {
-                    eventDialog.allDayChoiceMade = true
-                    if (!checked)
-                        eventIncidence.setIncidenceTimeToNearestQuarterHour()
-                    eventIncidence.allDay = checked
-                }
+                id: eventIncidence
             }
-        }
 
+            Maui.TextField
+            {
+                id: _eventTitleField
+                Layout.fillWidth: true
+                Maui.Controls.title: i18n("Event title")
+                Maui.Controls.subtitle: eventIncidence.summary.trim().length === 0 ? i18n("Event title cannot be empty.") : ""
+                Maui.Controls.status: eventIncidence.summary.trim().length === 0 ? Maui.Controls.Negative : Maui.Controls.Normal
+                text: eventIncidence.summary
+                onTextEdited: eventIncidence.summary = text
+                onAccepted: eventIncidence.summary = text
+            }
 
-        Maui.SectionItem
-        {
-            Layout.fillWidth: true
-            padding: 0
-            flat: true
-
-            GridLayout
+            Maui.FlexSectionItem
             {
                 Layout.fillWidth: true
-                columns: Maui.Handy.isMobile ? 1 : 2
-                columnSpacing: Maui.Style.space.medium
-                rowSpacing: Maui.Style.space.small
+                label1.text: i18n("All day")
+                label2.text: i18n("The event lasts the entire day.")
 
-                ColumnLayout
+                template.content: Switch
+                {
+                    id: _allDaySwitch
+                    checked: eventIncidence.allDay
+                    onClicked:
+                    {
+                        eventDialog.allDayChoiceMade = true
+                        if (!checked)
+                            eventIncidence.setIncidenceTimeToNearestQuarterHour()
+                        eventIncidence.allDay = checked
+                    }
+                }
+            }
+
+
+            Maui.SectionItem
+            {
+                Layout.fillWidth: true
+                padding: 0
+                flat: true
+
+                GridLayout
                 {
                     Layout.fillWidth: true
-                    Label { text: i18n("Date start") }
-                    MauiCalendar.DateComboBox
-                    {
-                        id: _startDateComboBox
-                        Layout.fillWidth: true
-                        displayText: eventIncidence.incidenceStartDateDisplay
-                        selectedDate: eventIncidence.incidenceStart
-                        onDatePicked: function(date) { eventIncidence.setIncidenceStartDate(date.getDate(), date.getMonth() + 1, date.getFullYear()) }
-                    }
-                    MauiCalendar.TimeComboBox
-                    {
-                        id: _startTimeComboBox
-                        Layout.fillWidth: true
-                        visible: !_allDaySwitch.checked
-                        timeZoneOffset: eventIncidence.startTimeZoneUTCOffsetMins
-                        displayText: eventIncidence.incidenceStartTimeDisplay
-                        selectedTime: eventIncidence.incidenceStart
-                        onTimePicked: function(time) { eventIncidence.setIncidenceStartTime(time.getHours(), time.getMinutes()) }
-                    }
-                }
-
-                ColumnLayout
-                {
-                    Layout.fillWidth: true
-                    Label { text: i18n("Date end") }
-                    MauiCalendar.DateComboBox
-                    {
-                        id: _endDateComboBox
-                        Layout.fillWidth: true
-                        displayText: eventIncidence.incidenceEndDateDisplay
-                        selectedDate: eventIncidence.incidenceEnd
-                        onDatePicked: function(date) { eventIncidence.setIncidenceEndDate(date.getDate(), date.getMonth() + 1, date.getFullYear()) }
-                    }
-                    MauiCalendar.TimeComboBox
-                    {
-                        id: _endTimeComboBox
-                        Layout.fillWidth: true
-                        visible: !_allDaySwitch.checked
-                        timeZoneOffset: eventIncidence.endTimeZoneUTCOffsetMins
-                        displayText: eventIncidence.incidenceEndTimeDisplay
-                        selectedTime: eventIncidence.incidenceEnd
-                        onTimePicked: function(time) { eventIncidence.setIncidenceEndTime(time.getHours(), time.getMinutes()) }
-                    }
-                }
-            }
-        }
-
-        Maui.SectionItem
-        {
-            Layout.fillWidth: true
-            padding: 0
-            flat: true
-            label1.text: i18n("Calendar")
-
-            ComboBox
-            {
-                id: _calendarComboBox
-                Layout.fillWidth: true
-                model: MauiCalendar.CalendarManager.collections
-                textRole: "display"
-                valueRole: "collectionId"
-                currentIndex: _calendarComboBox.indexOfValue(eventIncidence.collectionId)
-                onActivated: eventIncidence.collectionId = currentValue
-            }
-        }
-
-        Maui.SectionItem
-        {
-            Layout.fillWidth: true
-            padding: 0
-            flat: true
-            label1.text: i18n("Color")
-
-            ComboBox
-            {
-                Layout.fillWidth: true
-                model: root.itemColorOptions
-                textRole: "label"
-                valueRole: "value"
-                currentIndex: Math.max(0, root.itemColorOptions.findIndex(option => option.value === eventIncidence.itemColor))
-                onActivated: eventIncidence.itemColor = currentValue
-            }
-        }
-
-        Maui.TextField
-        {
-            id: _eventLocationField
-            Layout.fillWidth: true
-            Maui.Controls.title: i18n("Location")
-            text: eventIncidence.location
-            onTextEdited: eventIncidence.location = text
-        }
-
-        Maui.SectionItem
-        {
-            Layout.fillWidth: true
-            padding: 0
-            flat: true
-            visible: !eventDialog.advancedOptionsEnabled
-            label1.text: i18n("Reminder")
-
-            ComboBox
-            {
-                Layout.fillWidth: true
-                model: eventDialog.quickReminderLabels
-                currentIndex: {
-                    const reminders = eventIncidence.reminders
-                    if (reminders.length === 0)
-                        return 0
-                    if (reminders.length !== 1 || reminders[0].absolute)
-                        return eventDialog.quickReminderLabels.length - 1
-                    const position = eventDialog.quickReminderValues.indexOf(reminders[0].minutes)
-                    return position > 0 ? position : eventDialog.quickReminderLabels.length - 1
-                }
-                onActivated: function(index)
-                {
-                    if (index === eventDialog.quickReminderLabels.length - 1)
-                        eventDialog.advancedOptionsEnabled = true
-                    else
-                        eventIncidence.setReminderMinutes(eventDialog.quickReminderValues[index])
-                }
-            }
-        }
-
-        Maui.TextField
-        {
-            id: _eventDescriptionField
-            Layout.fillWidth: true
-            Maui.Controls.title: i18n("Description")
-            text: eventIncidence.description
-            onTextEdited: eventIncidence.description = text
-        }
-
-        Maui.FlexSectionItem
-        {
-            Layout.fillWidth: true
-            label1.text: i18n("Show advanced options")
-            label2.text: i18n("Configure additional event options.")
-            label2.wrapMode: Text.Wrap
-
-            template.content: Switch
-            {
-                checked: eventDialog.advancedOptionsEnabled
-                onToggled: eventDialog.advancedOptionsEnabled = checked
-            }
-        }
-
-        Maui.SectionItem
-        {
-            visible: eventDialog.advancedOptionsEnabled
-            Layout.fillWidth: true
-            padding: 0
-            flat: true
-            label1.text: i18n("Status")
-
-            ComboBox
-            {
-                Layout.fillWidth: true
-                model: [i18n("None"), i18n("Tentative"), i18n("Confirmed")]
-                currentIndex: eventIncidence.eventStatus
-                onActivated: eventIncidence.eventStatus = currentIndex
-            }
-        }
-
-        Maui.SectionItem
-        {
-            visible: eventDialog.advancedOptionsEnabled
-            Layout.fillWidth: true
-            padding: 0
-            flat: true
-            label1.text: i18n("Attendees")
-
-            Repeater
-            {
-                model: eventIncidence.attendees
-
-                delegate: RowLayout
-                {
-                    required property var modelData
-                    required property int index
-                    Layout.fillWidth: true
+                    columns: Maui.Handy.isMobile ? 1 : 2
+                    columnSpacing: Maui.Style.space.medium
+                    rowSpacing: Maui.Style.space.small
 
                     ColumnLayout
                     {
                         Layout.fillWidth: true
-                        Label { text: modelData.fullName.length > 0 ? modelData.fullName : modelData.name }
-                        Label { text: modelData.email; color: Qt.alpha(Maui.Theme.textColor, 0.72) }
-                        Label { text: modelData.status; color: Qt.alpha(Maui.Theme.textColor, 0.72) }
+                        Label { text: i18n("Date start") }
+                        MauiCalendar.DateComboBox
+                        {
+                            id: _startDateComboBox
+                            Layout.fillWidth: true
+                            displayText: eventIncidence.incidenceStartDateDisplay
+                            selectedDate: eventIncidence.incidenceStart
+                            onDatePicked: function(date) { eventIncidence.setIncidenceStartDate(date.getDate(), date.getMonth() + 1, date.getFullYear()) }
+                        }
+                        MauiCalendar.TimeComboBox
+                        {
+                            id: _startTimeComboBox
+                            Layout.fillWidth: true
+                            visible: !_allDaySwitch.checked
+                            timeZoneOffset: eventIncidence.startTimeZoneUTCOffsetMins
+                            displayText: eventIncidence.incidenceStartTimeDisplay
+                            selectedTime: eventIncidence.incidenceStart
+                            onTimePicked: function(time) { eventIncidence.setIncidenceStartTime(time.getHours(), time.getMinutes()) }
+                        }
                     }
 
-                    ComboBox
+                    ColumnLayout
                     {
-                        model: [i18n("Required"), i18n("Optional"), i18n("Non participant"), i18n("Chairperson")]
-                        property var roleKeys: ["required", "optional", "nonparticipant", "chair"]
-                        currentIndex: Math.max(0, roleKeys.indexOf(modelData.role))
-                        onActivated: function(selection) { eventIncidence.setAttendeeRole(index, roleKeys[selection]) }
+                        Layout.fillWidth: true
+                        Label { text: i18n("Date end") }
+                        MauiCalendar.DateComboBox
+                        {
+                            id: _endDateComboBox
+                            Layout.fillWidth: true
+                            displayText: eventIncidence.incidenceEndDateDisplay
+                            selectedDate: eventIncidence.incidenceEnd
+                            onDatePicked: function(date) { eventIncidence.setIncidenceEndDate(date.getDate(), date.getMonth() + 1, date.getFullYear()) }
+                        }
+                        MauiCalendar.TimeComboBox
+                        {
+                            id: _endTimeComboBox
+                            Layout.fillWidth: true
+                            visible: !_allDaySwitch.checked
+                            timeZoneOffset: eventIncidence.endTimeZoneUTCOffsetMins
+                            displayText: eventIncidence.incidenceEndTimeDisplay
+                            selectedTime: eventIncidence.incidenceEnd
+                            onTimePicked: function(time) { eventIncidence.setIncidenceEndTime(time.getHours(), time.getMinutes()) }
+                        }
                     }
+                }
+            }
 
-                    ToolButton
+            Maui.SectionItem
+            {
+                Layout.fillWidth: true
+                padding: 0
+                flat: true
+                label1.text: i18n("Calendar")
+
+                ComboBox
+                {
+                    id: _calendarComboBox
+                    Layout.fillWidth: true
+                    model: MauiCalendar.CalendarManager.collections
+                    textRole: "display"
+                    valueRole: "collectionId"
+                    currentIndex: _calendarComboBox.indexOfValue(eventIncidence.collectionId)
+                    onActivated: eventIncidence.collectionId = currentValue
+                }
+            }
+
+            Maui.SectionItem
+            {
+                Layout.fillWidth: true
+                padding: 0
+                flat: true
+                label1.text: i18n("Color")
+
+                ComboBox
+                {
+                    Layout.fillWidth: true
+                    model: root.itemColorOptions
+                    textRole: "label"
+                    valueRole: "value"
+                    currentIndex: Math.max(0, root.itemColorOptions.findIndex(option => option.value === eventIncidence.itemColor))
+                    onActivated: eventIncidence.itemColor = currentValue
+                }
+            }
+
+            Maui.TextField
+            {
+                id: _eventLocationField
+                Layout.fillWidth: true
+                Maui.Controls.title: i18n("Location")
+                text: eventIncidence.location
+                onTextEdited: eventIncidence.location = text
+            }
+
+            Maui.SectionItem
+            {
+                Layout.fillWidth: true
+                padding: 0
+                flat: true
+                visible: !eventDialog.advancedOptionsEnabled
+                label1.text: i18n("Reminder")
+
+                ComboBox
+                {
+                    Layout.fillWidth: true
+                    model: eventDialog.quickReminderLabels
+                    currentIndex: {
+                        const reminders = eventIncidence.reminders
+                        if (reminders.length === 0)
+                            return 0
+                        if (reminders.length !== 1 || reminders[0].absolute)
+                            return eventDialog.quickReminderLabels.length - 1
+                        const position = eventDialog.quickReminderValues.indexOf(reminders[0].minutes)
+                        return position > 0 ? position : eventDialog.quickReminderLabels.length - 1
+                    }
+                    onActivated: function(index)
                     {
-                        icon.name: "edit-delete"
-                        onClicked: eventIncidence.removeAttendee(index)
+                        if (index === eventDialog.quickReminderLabels.length - 1)
+                            eventDialog.advancedOptionsEnabled = true
+                        else
+                            eventIncidence.setReminderMinutes(eventDialog.quickReminderValues[index])
                     }
                 }
             }
 
             Maui.TextField
             {
-                id: _attendeeNameField
+                id: _eventDescriptionField
                 Layout.fillWidth: true
-                visible: eventDialog.attendeeEntryExpanded
-                Maui.Controls.title: i18n("Name")
+                Maui.Controls.title: i18n("Description")
+                text: eventIncidence.description
+                onTextEdited: eventIncidence.description = text
             }
 
-            Maui.TextField
+            Maui.FlexSectionItem
             {
-                id: _attendeeEmailField
                 Layout.fillWidth: true
-                visible: eventDialog.attendeeEntryExpanded
-                Maui.Controls.title: i18n("Email")
-                inputMethodHints: Qt.ImhEmailCharactersOnly
+                label1.text: i18n("Show advanced options")
+                label2.text: i18n("Configure additional event options.")
+                label2.wrapMode: Text.Wrap
+
+                template.content: Switch
+                {
+                    checked: eventDialog.advancedOptionsEnabled
+                    onToggled: eventDialog.advancedOptionsEnabled = checked
+                }
             }
 
-            RowLayout
+            Maui.SectionItem
             {
+                visible: eventDialog.advancedOptionsEnabled
                 Layout.fillWidth: true
+                padding: 0
+                flat: true
+                label1.text: i18n("Status")
 
-                Button
+                ComboBox
                 {
                     Layout.fillWidth: true
-                    visible: eventDialog.attendeeEntryExpanded
-                    text: i18n("Add Guest")
-                    enabled: _attendeeEmailField.text.trim().length > 0
-                    onClicked:
-                    {
-                        eventIncidence.addAttendee(_attendeeNameField.text, _attendeeEmailField.text)
-                        _attendeeNameField.text = ""
-                        _attendeeEmailField.text = ""
-                    }
-                }
-
-                Button
-                {
-                    Layout.fillWidth: true
-                    visible: eventDialog.attendeeEntryExpanded
-                    text: i18n("Cancel")
-                    onClicked:
-                    {
-                        eventDialog.attendeeEntryExpanded = false
-                        _attendeeNameField.text = ""
-                        _attendeeEmailField.text = ""
-                    }
-                }
-
-                Button
-                {
-                    Layout.fillWidth: true
-                    visible: !eventDialog.attendeeEntryExpanded
-                    text: i18n("Add Guests")
-                    onClicked:
-                    {
-                        eventDialog.attendeeEntryExpanded = true
-                        _attendeeNameField.forceActiveFocus()
-                    }
-                }
-            }
-        }
-
-        Maui.SectionItem
-        {
-            visible: eventDialog.advancedOptionsEnabled
-            id: _recurrenceSection
-            Layout.fillWidth: true
-            padding: 0
-            flat: true
-            label1.text: i18n("Repeat")
-
-            ComboBox
-            {
-                id: _recurrenceComboBox
-                Layout.fillWidth: true
-                currentIndex: {
-                    const data = eventIncidence.recurrenceData
-                    if (!data || data.frequency <= 0) return 0
-                    return data.type >= 1 && data.type <= 4 ? data.type : 0
-                }
-                model: [i18n("Does not repeat"), i18n("Daily"), i18n("Weekly"), i18n("Monthly"), i18n("Yearly")]
-                onActivated: function(index)
-                {
-                    if (index === 0)
-                        eventIncidence.clearRecurrences()
-                    else
-                        eventIncidence.setRegularRecurrence(index - 1, 1)
+                    model: [i18n("None"), i18n("Tentative"), i18n("Confirmed")]
+                    currentIndex: eventIncidence.eventStatus
+                    onActivated: eventIncidence.eventStatus = currentIndex
                 }
             }
 
-            Flow
+            Maui.SectionItem
             {
+                visible: eventDialog.advancedOptionsEnabled
                 Layout.fillWidth: true
-                visible: _recurrenceComboBox.currentIndex === 2
-                spacing: Maui.Style.space.small
+                padding: 0
+                flat: true
+                label1.text: i18n("Attendees")
 
                 Repeater
                 {
-                    model: [i18n("Mon"), i18n("Tue"), i18n("Wed"), i18n("Thu"), i18n("Fri"), i18n("Sat"), i18n("Sun")]
-                    delegate: CheckBox
+                    model: eventIncidence.attendees
+
+                    delegate: RowLayout
                     {
-                        required property string modelData
+                        required property var modelData
                         required property int index
-                        text: modelData
-                        checked: eventIncidence.recurrenceData.weekdays[index] === true
-                        onToggled:
-                        {
-                            const weekdays = []
-                            for (let day = 0; day < 7; ++day) weekdays.push(day === index ? checked : eventIncidence.recurrenceData.weekdays[day] === true)
-                            eventIncidence.setRecurrenceDataItem("weekdays", weekdays)
-                        }
-                    }
-                }
-            }
-
-            ComboBox
-            {
-                id: _monthlyRuleComboBox
-                Layout.fillWidth: true
-                visible: _recurrenceComboBox.currentIndex === 3
-                model: [i18n("Day of month"), i18n("Weekday position")]
-            }
-
-            SpinBox
-            {
-                id: _monthlyDaySpinBox
-                Layout.fillWidth: true
-                visible: _recurrenceComboBox.currentIndex === 3 && _monthlyRuleComboBox.currentIndex === 0
-                from: 1
-                to: 31
-                value: eventIncidence.incidenceStart.getDate()
-                onValueModified: eventIncidence.setRecurrenceDataItem("monthDays", [value])
-            }
-
-            ComboBox
-            {
-                id: _monthlyWeekdayComboBox
-                Layout.fillWidth: true
-                visible: _recurrenceComboBox.currentIndex === 3 && _monthlyRuleComboBox.currentIndex === 1
-                model: [i18n("Monday"), i18n("Tuesday"), i18n("Wednesday"), i18n("Thursday"), i18n("Friday"), i18n("Saturday"), i18n("Sunday")]
-            }
-
-            SpinBox
-            {
-                id: _monthlyPositionSpinBox
-                Layout.fillWidth: true
-                visible: _recurrenceComboBox.currentIndex === 3 && _monthlyRuleComboBox.currentIndex === 1
-                from: -5
-                to: 5
-                value: 1
-                onValueModified: { if (value === 0) value = 1; eventIncidence.setMonthlyPositionRecurrence(value, _monthlyWeekdayComboBox.currentIndex) }
-            }
-
-            Maui.TextField
-            {
-                id: _recurrenceIntervalField
-                Layout.fillWidth: true
-                visible: _recurrenceComboBox.currentIndex > 0
-                Maui.Controls.title: i18n("Repeat every")
-                text: eventIncidence.recurrenceData.frequency > 0 ? String(eventIncidence.recurrenceData.frequency) : "1"
-                inputMethodHints: Qt.ImhDigitsOnly
-                onTextEdited: {
-                    const frequency = Number(text)
-                    if (Number.isInteger(frequency) && frequency > 0)
-                        eventIncidence.setRecurrenceDataItem("frequency", frequency)
-                }
-            }
-
-            ComboBox
-            {
-                id: _recurrenceEndModeComboBox
-                Layout.fillWidth: true
-                visible: _recurrenceComboBox.currentIndex > 0
-                currentIndex: {
-                    const data = eventIncidence.recurrenceData
-                    if (data && data.duration > 0) return 1
-                    if (data && data.duration === 0) return 2
-                    return 0
-                }
-                model: [i18n("Never"), i18n("After occurrences"), i18n("On date")]
-                onActivated: function(index)
-                {
-                    if (index === 0)
-                        eventIncidence.clearRecurrenceEnd()
-                    else if (index === 1)
-                        eventIncidence.setRecurrenceOccurrences(_recurrenceCountSpinBox.value)
-                    else
-                        eventIncidence.setRecurrenceEndDate(_recurrenceEndDateComboBox.selectedDate)
-                }
-            }
-
-            SpinBox
-            {
-                id: _recurrenceCountSpinBox
-                Layout.fillWidth: true
-                visible: _recurrenceComboBox.currentIndex > 0 && _recurrenceEndModeComboBox.currentIndex === 1
-                from: 1
-                to: 9999
-                value: eventIncidence.recurrenceData.duration > 0 ? eventIncidence.recurrenceData.duration : 10
-                onValueModified: eventIncidence.setRecurrenceOccurrences(value)
-            }
-
-            MauiCalendar.DateComboBox
-            {
-                id: _recurrenceEndDateComboBox
-                Layout.fillWidth: true
-                visible: _recurrenceComboBox.currentIndex > 0 && _recurrenceEndModeComboBox.currentIndex === 2
-                displayText: Qt.formatDate(selectedDate, "dd/MM/yyyy")
-                selectedDate: eventIncidence.recurrenceData.endDateTime
-                onDatePicked: function(date) { eventIncidence.setRecurrenceEndDate(date) }
-            }
-
-            MauiCalendar.RecurrenceExceptionsModel
-            {
-                id: _recurrenceExceptionsModel
-                incidencePtr: eventIncidence.incidencePtr
-            }
-
-            ListView
-            {
-                id: _recurrenceExceptionsList
-                Layout.fillWidth: true
-                implicitHeight: contentHeight
-                visible: count > 0
-                model: _recurrenceExceptionsModel
-                delegate: RowLayout
-                {
-                    required property var date
-                    width: _recurrenceExceptionsList.width
-
-                    Label
-                    {
-                        Layout.fillWidth: true
-                        text: Qt.formatDate(date, "dd/MM/yyyy")
-                    }
-
-                    ToolButton
-                    {
-                        icon.name: "edit-delete"
-                        onClicked: _recurrenceExceptionsModel.deleteExceptionDateTime(date)
-                    }
-                }
-            }
-
-            Button
-            {
-                Layout.fillWidth: true
-                visible: eventIncidence.recurrenceData.frequency > 0
-                text: i18n("Exclude start date")
-                onClicked: _recurrenceExceptionsModel.addExceptionDateTime(eventIncidence.incidenceStart)
-            }
-        }
-
-        Maui.SectionItem
-        {
-            visible: eventDialog.advancedOptionsEnabled
-            id: _reminderSection
-            Layout.fillWidth: true
-            padding: 0
-            flat: true
-            label1.text: i18n("Reminders")
-
-            Repeater
-            {
-                model: eventIncidence.reminders
-
-                delegate: ColumnLayout
-                {
-                    required property var modelData
-                    required property int index
-                    Layout.fillWidth: true
-
-                    RowLayout
-                    {
                         Layout.fillWidth: true
 
-                        ComboBox
+                        ColumnLayout
                         {
                             Layout.fillWidth: true
-                            model: [i18n("Before event"), i18n("At a specific time")]
-                            currentIndex: modelData.absolute ? 1 : 0
-                            onActivated: function(selection)
-                            {
-                                if (selection === 0)
-                                    eventIncidence.setReminderMinutesAt(index, modelData.minutes > 0 ? modelData.minutes : 10)
-                                else
-                                    eventIncidence.setReminderTimeAt(index, modelData.time && modelData.time.getTime() > 0 ? modelData.time : eventIncidence.incidenceStart)
-                            }
+                            Label { text: modelData.fullName.length > 0 ? modelData.fullName : modelData.name }
+                            Label { text: modelData.email; color: Qt.alpha(Maui.Theme.textColor, 0.72) }
+                            Label { text: modelData.status; color: Qt.alpha(Maui.Theme.textColor, 0.72) }
                         }
 
                         ComboBox
                         {
-                            Layout.fillWidth: true
-                            visible: !modelData.absolute
-                            model: [i18n("5 minutes before"), i18n("10 minutes before"), i18n("15 minutes before"), i18n("30 minutes before"), i18n("1 hour before"), i18n("1 day before")]
-                            property var reminderMinutes: [5, 10, 15, 30, 60, 1440]
-                            currentIndex: {
-                                const position = reminderMinutes.indexOf(modelData.minutes)
-                                return position >= 0 ? position : 1
-                            }
-                            onActivated: function(selection) { eventIncidence.setReminderMinutesAt(index, reminderMinutes[selection]) }
+                            model: [i18n("Required"), i18n("Optional"), i18n("Non participant"), i18n("Chairperson")]
+                            property var roleKeys: ["required", "optional", "nonparticipant", "chair"]
+                            currentIndex: Math.max(0, roleKeys.indexOf(modelData.role))
+                            onActivated: function(selection) { eventIncidence.setAttendeeRole(index, roleKeys[selection]) }
                         }
 
                         ToolButton
                         {
                             icon.name: "edit-delete"
-                            onClicked: eventIncidence.removeReminderAt(index)
+                            onClicked: eventIncidence.removeAttendee(index)
+                        }
+                    }
+                }
+
+                Maui.TextField
+                {
+                    id: _attendeeNameField
+                    Layout.fillWidth: true
+                    visible: eventDialog.attendeeEntryExpanded
+                    Maui.Controls.title: i18n("Name")
+                }
+
+                Maui.TextField
+                {
+                    id: _attendeeEmailField
+                    Layout.fillWidth: true
+                    visible: eventDialog.attendeeEntryExpanded
+                    Maui.Controls.title: i18n("Email")
+                    inputMethodHints: Qt.ImhEmailCharactersOnly
+                }
+
+                RowLayout
+                {
+                    Layout.fillWidth: true
+
+                    Button
+                    {
+                        Layout.fillWidth: true
+                        visible: eventDialog.attendeeEntryExpanded
+                        text: i18n("Add Guest")
+                        enabled: _attendeeEmailField.text.trim().length > 0
+                        onClicked:
+                        {
+                            eventIncidence.addAttendee(_attendeeNameField.text, _attendeeEmailField.text)
+                            _attendeeNameField.text = ""
+                            _attendeeEmailField.text = ""
                         }
                     }
 
-                    RowLayout
+                    Button
                     {
                         Layout.fillWidth: true
-                        visible: modelData.absolute
-
-                        MauiCalendar.DateComboBox
+                        visible: eventDialog.attendeeEntryExpanded
+                        text: i18n("Cancel")
+                        onClicked:
                         {
-                            Layout.fillWidth: true
-                            displayText: modelData.time && modelData.time.getTime() > 0 ? Qt.formatDate(modelData.time, "dd/MM/yyyy") : ""
-                            selectedDate: modelData.time
-                            onDatePicked: function(date)
-                            {
-                                const current = modelData.time && modelData.time.getTime() > 0 ? modelData.time : eventIncidence.incidenceStart
-                                eventIncidence.setReminderTimeAt(index, new Date(date.getFullYear(), date.getMonth(), date.getDate(), current.getHours(), current.getMinutes()))
-                            }
+                            eventDialog.attendeeEntryExpanded = false
+                            _attendeeNameField.text = ""
+                            _attendeeEmailField.text = ""
                         }
+                    }
 
-                        MauiCalendar.TimeComboBox
+                    Button
+                    {
+                        Layout.fillWidth: true
+                        visible: !eventDialog.attendeeEntryExpanded
+                        text: i18n("Add Guests")
+                        onClicked:
                         {
-                            Layout.fillWidth: true
-                            visible: !_allDaySwitch.checked
-                            timeZoneOffset: eventIncidence.startTimeZoneUTCOffsetMins
-                            displayText: modelData.time && modelData.time.getTime() > 0 ? Qt.formatTime(modelData.time, "HH:mm") : ""
-                            selectedTime: modelData.time
-                            onTimePicked: function(time)
-                            {
-                                const current = modelData.time && modelData.time.getTime() > 0 ? modelData.time : eventIncidence.incidenceStart
-                                eventIncidence.setReminderTimeAt(index, new Date(current.getFullYear(), current.getMonth(), current.getDate(), time.getHours(), time.getMinutes()))
-                            }
+                            eventDialog.attendeeEntryExpanded = true
+                            _attendeeNameField.forceActiveFocus()
                         }
                     }
                 }
             }
 
-            Button
+            Maui.SectionItem
             {
+                visible: eventDialog.advancedOptionsEnabled
+                id: _recurrenceSection
                 Layout.fillWidth: true
-                text: i18n("Add reminder")
-                onClicked: eventIncidence.addReminderMinutes(10)
-            }
-        }
+                padding: 0
+                flat: true
+                label1.text: i18n("Repeat")
 
-        Maui.SectionItem
-        {
-            visible: eventDialog.advancedOptionsEnabled
-            id: _timeZoneSection
-            Layout.fillWidth: true
-            padding: 0
-            flat: true
-            label1.text: i18n("Time zone")
-
-            GridLayout
-            {
-                Layout.fillWidth: true
-                columns: Maui.Handy.isMobile ? 1 : 2
-                columnSpacing: Maui.Style.space.medium
-                rowSpacing: Maui.Style.space.small
-
-                ColumnLayout
+                ComboBox
                 {
+                    id: _recurrenceComboBox
                     Layout.fillWidth: true
-                    Label { text: i18n("Region") }
-                    ComboBox
+                    currentIndex: {
+                        const data = eventIncidence.recurrenceData
+                        if (!data || data.frequency <= 0) return 0
+                        return data.type >= 1 && data.type <= 4 ? data.type : 0
+                    }
+                    model: [i18n("Does not repeat"), i18n("Daily"), i18n("Weekly"), i18n("Monthly"), i18n("Yearly")]
+                    onActivated: function(index)
                     {
-                        id: _timeZoneRegionComboBox
-                        Layout.fillWidth: true
-                        model: root.timeZoneRegions
-                        currentIndex: root.timeZoneRegions.indexOf(eventDialog.selectedTimeZoneRegion)
-                        onActivated: function(index)
-                        {
-                            const region = root.timeZoneRegions[index]
-                            eventDialog.selectedTimeZoneRegion = region
-                            root.updateTimeZoneCities(region)
-                            if (root.timeZoneCities.length > 0)
-                                eventIncidence.timeZone = root.timeZoneCities[0].id
-                        }
-                        popup.implicitHeight: popup.contentItem ? Math.min(popup.contentItem.contentHeight + popup.topPadding + popup.bottomPadding, root.availableHeight * 0.5) : 0
+                        if (index === 0)
+                            eventIncidence.clearRecurrences()
+                        else
+                            eventIncidence.setRegularRecurrence(index - 1, 1)
                     }
                 }
 
-                ColumnLayout
+                Flow
                 {
                     Layout.fillWidth: true
-                    Label { text: i18n("City") }
-                    ComboBox
+                    visible: _recurrenceComboBox.currentIndex === 2
+                    spacing: Maui.Style.space.small
+
+                    Repeater
                     {
-                        id: _timeZoneCityComboBox
-                        Layout.fillWidth: true
-                        model: root.timeZoneCities
-                        textRole: "city"
-                        valueRole: "id"
-                        currentIndex: root.timeZoneCities.findIndex(function(option) { return option.id === String(eventIncidence.timeZone) })
-                        onActivated: function(index)
+                        model: [i18n("Mon"), i18n("Tue"), i18n("Wed"), i18n("Thu"), i18n("Fri"), i18n("Sat"), i18n("Sun")]
+                        delegate: CheckBox
                         {
-                            const timeZone = currentValue
-                            if (timeZone !== undefined && timeZone !== null && String(timeZone).length > 0)
-                                eventIncidence.timeZone = timeZone
+                            required property string modelData
+                            required property int index
+                            text: modelData
+                            checked: eventIncidence.recurrenceData.weekdays[index] === true
+                            onToggled:
+                            {
+                                const weekdays = []
+                                for (let day = 0; day < 7; ++day) weekdays.push(day === index ? checked : eventIncidence.recurrenceData.weekdays[day] === true)
+                                eventIncidence.setRecurrenceDataItem("weekdays", weekdays)
+                            }
                         }
-                        popup.implicitHeight: popup.contentItem ? Math.min(popup.contentItem.contentHeight + popup.topPadding + popup.bottomPadding, root.availableHeight * 0.5) : 0
+                    }
+                }
+
+                ComboBox
+                {
+                    id: _monthlyRuleComboBox
+                    Layout.fillWidth: true
+                    visible: _recurrenceComboBox.currentIndex === 3
+                    model: [i18n("Day of month"), i18n("Weekday position")]
+                }
+
+                SpinBox
+                {
+                    id: _monthlyDaySpinBox
+                    Layout.fillWidth: true
+                    visible: _recurrenceComboBox.currentIndex === 3 && _monthlyRuleComboBox.currentIndex === 0
+                    from: 1
+                    to: 31
+                    value: eventIncidence.incidenceStart.getDate()
+                    onValueModified: eventIncidence.setRecurrenceDataItem("monthDays", [value])
+                }
+
+                ComboBox
+                {
+                    id: _monthlyWeekdayComboBox
+                    Layout.fillWidth: true
+                    visible: _recurrenceComboBox.currentIndex === 3 && _monthlyRuleComboBox.currentIndex === 1
+                    model: [i18n("Monday"), i18n("Tuesday"), i18n("Wednesday"), i18n("Thursday"), i18n("Friday"), i18n("Saturday"), i18n("Sunday")]
+                }
+
+                SpinBox
+                {
+                    id: _monthlyPositionSpinBox
+                    Layout.fillWidth: true
+                    visible: _recurrenceComboBox.currentIndex === 3 && _monthlyRuleComboBox.currentIndex === 1
+                    from: -5
+                    to: 5
+                    value: 1
+                    onValueModified: { if (value === 0) value = 1; eventIncidence.setMonthlyPositionRecurrence(value, _monthlyWeekdayComboBox.currentIndex) }
+                }
+
+                Maui.TextField
+                {
+                    id: _recurrenceIntervalField
+                    Layout.fillWidth: true
+                    visible: _recurrenceComboBox.currentIndex > 0
+                    Maui.Controls.title: i18n("Repeat every")
+                    text: eventIncidence.recurrenceData.frequency > 0 ? String(eventIncidence.recurrenceData.frequency) : "1"
+                    inputMethodHints: Qt.ImhDigitsOnly
+                    onTextEdited: {
+                        const frequency = Number(text)
+                        if (Number.isInteger(frequency) && frequency > 0)
+                            eventIncidence.setRecurrenceDataItem("frequency", frequency)
+                    }
+                }
+
+                ComboBox
+                {
+                    id: _recurrenceEndModeComboBox
+                    Layout.fillWidth: true
+                    visible: _recurrenceComboBox.currentIndex > 0
+                    currentIndex: {
+                        const data = eventIncidence.recurrenceData
+                        if (data && data.duration > 0) return 1
+                        if (data && data.duration === 0) return 2
+                        return 0
+                    }
+                    model: [i18n("Never"), i18n("After occurrences"), i18n("On date")]
+                    onActivated: function(index)
+                    {
+                        if (index === 0)
+                            eventIncidence.clearRecurrenceEnd()
+                        else if (index === 1)
+                            eventIncidence.setRecurrenceOccurrences(_recurrenceCountSpinBox.value)
+                        else
+                            eventIncidence.setRecurrenceEndDate(_recurrenceEndDateComboBox.selectedDate)
+                    }
+                }
+
+                SpinBox
+                {
+                    id: _recurrenceCountSpinBox
+                    Layout.fillWidth: true
+                    visible: _recurrenceComboBox.currentIndex > 0 && _recurrenceEndModeComboBox.currentIndex === 1
+                    from: 1
+                    to: 9999
+                    value: eventIncidence.recurrenceData.duration > 0 ? eventIncidence.recurrenceData.duration : 10
+                    onValueModified: eventIncidence.setRecurrenceOccurrences(value)
+                }
+
+                MauiCalendar.DateComboBox
+                {
+                    id: _recurrenceEndDateComboBox
+                    Layout.fillWidth: true
+                    visible: _recurrenceComboBox.currentIndex > 0 && _recurrenceEndModeComboBox.currentIndex === 2
+                    displayText: Qt.formatDate(selectedDate, "dd/MM/yyyy")
+                    selectedDate: eventIncidence.recurrenceData.endDateTime
+                    onDatePicked: function(date) { eventIncidence.setRecurrenceEndDate(date) }
+                }
+
+                MauiCalendar.RecurrenceExceptionsModel
+                {
+                    id: _recurrenceExceptionsModel
+                    incidencePtr: eventIncidence.incidencePtr
+                }
+
+                ListView
+                {
+                    id: _recurrenceExceptionsList
+                    Layout.fillWidth: true
+                    implicitHeight: contentHeight
+                    visible: count > 0
+                    model: _recurrenceExceptionsModel
+                    delegate: RowLayout
+                    {
+                        required property var date
+                        width: _recurrenceExceptionsList.width
+
+                        Label
+                        {
+                            Layout.fillWidth: true
+                            text: Qt.formatDate(date, "dd/MM/yyyy")
+                        }
+
+                        ToolButton
+                        {
+                            icon.name: "edit-delete"
+                            onClicked: _recurrenceExceptionsModel.deleteExceptionDateTime(date)
+                        }
+                    }
+                }
+
+                Button
+                {
+                    Layout.fillWidth: true
+                    visible: eventIncidence.recurrenceData.frequency > 0
+                    text: i18n("Exclude start date")
+                    onClicked: _recurrenceExceptionsModel.addExceptionDateTime(eventIncidence.incidenceStart)
+                }
+            }
+
+            Maui.SectionItem
+            {
+                visible: eventDialog.advancedOptionsEnabled
+                id: _reminderSection
+                Layout.fillWidth: true
+                padding: 0
+                flat: true
+                label1.text: i18n("Reminders")
+
+                Repeater
+                {
+                    model: eventIncidence.reminders
+
+                    delegate: ColumnLayout
+                    {
+                        required property var modelData
+                        required property int index
+                        Layout.fillWidth: true
+
+                        RowLayout
+                        {
+                            Layout.fillWidth: true
+
+                            ComboBox
+                            {
+                                Layout.fillWidth: true
+                                model: [i18n("Before event"), i18n("At a specific time")]
+                                currentIndex: modelData.absolute ? 1 : 0
+                                onActivated: function(selection)
+                                {
+                                    if (selection === 0)
+                                        eventIncidence.setReminderMinutesAt(index, modelData.minutes > 0 ? modelData.minutes : 10)
+                                    else
+                                        eventIncidence.setReminderTimeAt(index, modelData.time && modelData.time.getTime() > 0 ? modelData.time : eventIncidence.incidenceStart)
+                                }
+                            }
+
+                            ComboBox
+                            {
+                                Layout.fillWidth: true
+                                visible: !modelData.absolute
+                                model: [i18n("5 minutes before"), i18n("10 minutes before"), i18n("15 minutes before"), i18n("30 minutes before"), i18n("1 hour before"), i18n("1 day before")]
+                                property var reminderMinutes: [5, 10, 15, 30, 60, 1440]
+                                currentIndex: {
+                                    const position = reminderMinutes.indexOf(modelData.minutes)
+                                    return position >= 0 ? position : 1
+                                }
+                                onActivated: function(selection) { eventIncidence.setReminderMinutesAt(index, reminderMinutes[selection]) }
+                            }
+
+                            ToolButton
+                            {
+                                icon.name: "edit-delete"
+                                onClicked: eventIncidence.removeReminderAt(index)
+                            }
+                        }
+
+                        RowLayout
+                        {
+                            Layout.fillWidth: true
+                            visible: modelData.absolute
+
+                            MauiCalendar.DateComboBox
+                            {
+                                Layout.fillWidth: true
+                                displayText: modelData.time && modelData.time.getTime() > 0 ? Qt.formatDate(modelData.time, "dd/MM/yyyy") : ""
+                                selectedDate: modelData.time
+                                onDatePicked: function(date)
+                                {
+                                    const current = modelData.time && modelData.time.getTime() > 0 ? modelData.time : eventIncidence.incidenceStart
+                                    eventIncidence.setReminderTimeAt(index, new Date(date.getFullYear(), date.getMonth(), date.getDate(), current.getHours(), current.getMinutes()))
+                                }
+                            }
+
+                            MauiCalendar.TimeComboBox
+                            {
+                                Layout.fillWidth: true
+                                visible: !_allDaySwitch.checked
+                                timeZoneOffset: eventIncidence.startTimeZoneUTCOffsetMins
+                                displayText: modelData.time && modelData.time.getTime() > 0 ? Qt.formatTime(modelData.time, "HH:mm") : ""
+                                selectedTime: modelData.time
+                                onTimePicked: function(time)
+                                {
+                                    const current = modelData.time && modelData.time.getTime() > 0 ? modelData.time : eventIncidence.incidenceStart
+                                    eventIncidence.setReminderTimeAt(index, new Date(current.getFullYear(), current.getMonth(), current.getDate(), time.getHours(), time.getMinutes()))
+                                }
+                            }
+                        }
+                    }
+                }
+
+                Button
+                {
+                    Layout.fillWidth: true
+                    text: i18n("Add reminder")
+                    onClicked: eventIncidence.addReminderMinutes(10)
+                }
+            }
+
+            Maui.SectionItem
+            {
+                visible: eventDialog.advancedOptionsEnabled
+                id: _timeZoneSection
+                Layout.fillWidth: true
+                padding: 0
+                flat: true
+                label1.text: i18n("Time zone")
+
+                GridLayout
+                {
+                    Layout.fillWidth: true
+                    columns: Maui.Handy.isMobile ? 1 : 2
+                    columnSpacing: Maui.Style.space.medium
+                    rowSpacing: Maui.Style.space.small
+
+                    ColumnLayout
+                    {
+                        Layout.fillWidth: true
+                        Label { text: i18n("Region") }
+                        ComboBox
+                        {
+                            id: _timeZoneRegionComboBox
+                            Layout.fillWidth: true
+                            model: root.timeZoneRegions
+                            currentIndex: root.timeZoneRegions.indexOf(eventDialog.selectedTimeZoneRegion)
+                            onActivated: function(index)
+                            {
+                                const region = root.timeZoneRegions[index]
+                                eventDialog.selectedTimeZoneRegion = region
+                                root.updateTimeZoneCities(region)
+                                if (root.timeZoneCities.length > 0)
+                                    eventIncidence.timeZone = root.timeZoneCities[0].id
+                            }
+                            popup.implicitHeight: popup.contentItem ? Math.min(popup.contentItem.contentHeight + popup.topPadding + popup.bottomPadding, root.availableHeight * 0.5) : 0
+                        }
+                    }
+
+                    ColumnLayout
+                    {
+                        Layout.fillWidth: true
+                        Label { text: i18n("City") }
+                        ComboBox
+                        {
+                            id: _timeZoneCityComboBox
+                            Layout.fillWidth: true
+                            model: root.timeZoneCities
+                            textRole: "city"
+                            valueRole: "id"
+                            currentIndex: root.timeZoneCities.findIndex(function(option) { return option.id === String(eventIncidence.timeZone) })
+                            onActivated: function(index)
+                            {
+                                const timeZone = currentValue
+                                if (timeZone !== undefined && timeZone !== null && String(timeZone).length > 0)
+                                    eventIncidence.timeZone = timeZone
+                            }
+                            popup.implicitHeight: popup.contentItem ? Math.min(popup.contentItem.contentHeight + popup.topPadding + popup.bottomPadding, root.availableHeight * 0.5) : 0
+                        }
                     }
                 }
             }
@@ -1854,6 +2024,22 @@ Item
     Maui.InfoDialog
     {
         id: taskDetailsDialog
+        padding: 0
+        spacing: Maui.Style.space.small
+        width: parent ? Math.min(implicitWidth, parent.width - leftMargin - rightMargin) : implicitWidth
+        height: parent ? Math.min(implicitHeight, parent.height - topMargin - bottomMargin) : implicitHeight
+        Binding
+        {
+            target: taskDetailsDialog.contentItem
+            property: "rightPadding"
+            value: Maui.Style.contentMargins + taskDetailsDialog.contentItem.effectiveScrollBarWidth
+        }
+        Binding
+        {
+            target: taskDetailsDialog.footer
+            property: "padding"
+            value: Maui.Style.contentMargins
+        }
         property var incidence: null
         title: taskPreviewIncidence.summary.length > 0 ? taskPreviewIncidence.summary : i18n("Task details")
         message: root.taskPreviewMessage()
@@ -1872,6 +2058,22 @@ Item
     Maui.InfoDialog
     {
         id: eventDetailsDialog
+        padding: 0
+        spacing: Maui.Style.space.small
+        width: parent ? Math.min(implicitWidth, parent.width - leftMargin - rightMargin) : implicitWidth
+        height: parent ? Math.min(implicitHeight, parent.height - topMargin - bottomMargin) : implicitHeight
+        Binding
+        {
+            target: eventDetailsDialog.contentItem
+            property: "rightPadding"
+            value: Maui.Style.contentMargins + eventDetailsDialog.contentItem.effectiveScrollBarWidth
+        }
+        Binding
+        {
+            target: eventDetailsDialog.footer
+            property: "padding"
+            value: Maui.Style.contentMargins
+        }
         property var incidence: null
         property var occurrence: null
         title: eventPreviewIncidence.summary.length > 0 ? eventPreviewIncidence.summary : i18n("Event details")
@@ -1901,372 +2103,378 @@ Item
         }
     }
 
-    Maui.PopupPage
+    Loader
     {
-        id: taskDialog
-        property bool editing: false
-        title: editing ? i18n("Edit Task") : i18n("New Task")
-        header: Maui.DialogHeader
-        {
-            width: parent ? parent.width : implicitWidth
-            title: taskDialog.title
-            onCloseRequested: taskDialog.close()
-        }
-        hint: 1
-        maxWidth: Maui.Style.units.gridUnit * 22
-        persistent: true
-        spacing: Maui.Style.space.medium
+        id: taskEditorLoader
+        active: false
 
-        function openNew(date)
+        sourceComponent: Maui.PopupPage
         {
-            editing = false
-            taskIncidence.setNewTodo()
-            taskIncidence.allDay = true
-            const selected = new Date(date.getFullYear(), date.getMonth(), date.getDate())
-            taskIncidence.incidenceStart = selected
-            taskIncidence.incidenceEnd = selected
-            taskIncidence.collectionId = 0
-            open()
-        }
-
-        function openExisting(incidence)
-        {
-            if (!incidence) return
-            editing = true
-            taskIncidence.incidencePtr = incidence
-            taskIncidence.triggerEditMode()
-            open()
-        }
-
-        property Action cancelAction: Action
-        {
-            text: i18n("Cancel")
-            onTriggered: taskDialog.close()
-        }
-
-        property Action saveAction: Action
-        {
-            text: taskDialog.editing ? i18n("Save") : i18n("Create task")
-            Maui.Controls.status: Maui.Controls.Positive
-            enabled: {
-                const start = taskIncidence.incidenceStart
-                const end = taskIncidence.incidenceEnd
-                const hasStart = start && start.getTime() >= 0
-                const hasEnd = end && end.getTime() >= 0
-                const validRange = !hasStart || !hasEnd || (taskIncidence.allDay ? start.toDateString() === end.toDateString() : end >= start)
-                return taskIncidence.summary.trim().length > 0 && validRange && !MauiCalendar.CalendarManager.isCollectionReadOnly(taskIncidence.collectionId)
-            }
-            onTriggered:
+            id: taskDialog
+            parent: root
+            property bool editing: false
+            title: editing ? i18n("Edit Task") : i18n("New Task")
+            header: Maui.DialogHeader
             {
-                if (taskDialog.editing)
-                    MauiCalendar.CalendarManager.editIncidence(taskIncidence)
-                else
-                    MauiCalendar.CalendarManager.addIncidence(taskIncidence)
-                taskDialog.close()
+                width: parent ? parent.width : implicitWidth
+                title: taskDialog.title
+                onCloseRequested: taskDialog.close()
             }
-        }
+            hint: 1
+            maxWidth: Maui.Style.units.gridUnit * 22
+            persistent: true
+            spacing: Maui.Style.space.medium
 
-        actions: [cancelAction, saveAction]
-
-        MauiCalendar.IncidenceWrapper
-        {
-            id: taskIncidence
-        }
-
-        Maui.TextField
-        {
-            id: taskTitleField
-            Layout.fillWidth: true
-            Maui.Controls.title: i18n("Task title")
-            text: taskIncidence.summary
-            onTextEdited: taskIncidence.summary = text
-            onAccepted: taskIncidence.summary = text
-        }
-
-        Maui.SectionItem
-        {
-            Layout.fillWidth: true
-            padding: 0
-            flat: true
-            label1.text: i18n("Calendar")
-
-            ComboBox
+            function openNew(date)
             {
-                id: taskCalendarComboBox
+                editing = false
+                taskIncidence.setNewTodo()
+                taskIncidence.allDay = true
+                const selected = new Date(date.getFullYear(), date.getMonth(), date.getDate())
+                taskIncidence.incidenceStart = selected
+                taskIncidence.incidenceEnd = selected
+                taskIncidence.collectionId = 0
+                open()
+            }
+
+            function openExisting(incidence)
+            {
+                if (!incidence) return
+                editing = true
+                taskIncidence.incidencePtr = incidence
+                taskIncidence.triggerEditMode()
+                open()
+            }
+
+            property Action cancelAction: Action
+            {
+                text: i18n("Cancel")
+                onTriggered: taskDialog.close()
+            }
+
+            property Action saveAction: Action
+            {
+                text: taskDialog.editing ? i18n("Save") : i18n("Create task")
+                Maui.Controls.status: Maui.Controls.Positive
+                enabled: {
+                    const start = taskIncidence.incidenceStart
+                    const end = taskIncidence.incidenceEnd
+                    const hasStart = start && start.getTime() >= 0
+                    const hasEnd = end && end.getTime() >= 0
+                    const validRange = !hasStart || !hasEnd || (taskIncidence.allDay ? start.toDateString() === end.toDateString() : end >= start)
+                    return taskIncidence.summary.trim().length > 0 && validRange && !MauiCalendar.CalendarManager.isCollectionReadOnly(taskIncidence.collectionId)
+                }
+                onTriggered:
+                {
+                    if (taskDialog.editing)
+                        MauiCalendar.CalendarManager.editIncidence(taskIncidence)
+                    else
+                        MauiCalendar.CalendarManager.addIncidence(taskIncidence)
+                    taskDialog.close()
+                }
+            }
+
+            actions: [cancelAction, saveAction]
+
+            MauiCalendar.IncidenceWrapper
+            {
+                id: taskIncidence
+            }
+
+            Maui.TextField
+            {
+                id: taskTitleField
                 Layout.fillWidth: true
-                model: MauiCalendar.CalendarManager.collections
-                textRole: "display"
-                valueRole: "collectionId"
-                currentIndex: taskCalendarComboBox.indexOfValue(taskIncidence.collectionId)
-                onActivated: taskIncidence.collectionId = currentValue
+                Maui.Controls.title: i18n("Task title")
+                text: taskIncidence.summary
+                onTextEdited: taskIncidence.summary = text
+                onAccepted: taskIncidence.summary = text
             }
-        }
 
-        Maui.SectionItem
-        {
-            Layout.fillWidth: true
-            padding: 0
-            flat: true
-            label1.text: i18n("Color")
-
-            ComboBox
+            Maui.SectionItem
             {
                 Layout.fillWidth: true
-                model: root.itemColorOptions
-                textRole: "label"
-                valueRole: "value"
-                currentIndex: Math.max(0, root.itemColorOptions.findIndex(option => option.value === taskIncidence.itemColor))
-                onActivated: taskIncidence.itemColor = currentValue
+                padding: 0
+                flat: true
+                label1.text: i18n("Calendar")
+
+                ComboBox
+                {
+                    id: taskCalendarComboBox
+                    Layout.fillWidth: true
+                    model: MauiCalendar.CalendarManager.collections
+                    textRole: "display"
+                    valueRole: "collectionId"
+                    currentIndex: taskCalendarComboBox.indexOfValue(taskIncidence.collectionId)
+                    onActivated: taskIncidence.collectionId = currentValue
+                }
             }
-        }
 
-        Maui.SectionItem
-        {
-            Layout.fillWidth: true
-            padding: 0
-            flat: true
-            label1.text: i18n("Start date")
-
-            RowLayout
+            Maui.SectionItem
             {
-                MauiCalendar.DateComboBox
+                Layout.fillWidth: true
+                padding: 0
+                flat: true
+                label1.text: i18n("Color")
+
+                ComboBox
                 {
                     Layout.fillWidth: true
-                    displayText: taskIncidence.incidenceStartDateDisplay
-                    selectedDate: taskIncidence.incidenceStart
-                    onDatePicked: function(date) { taskIncidence.setIncidenceStartDate(date.getDate(), date.getMonth() + 1, date.getFullYear()) }
-                }
-
-                ToolButton
-                {
-                    icon.name: "edit-clear-all"
-                    ToolTip.text: i18n("Clear start date")
-                    onClicked: {
-                        const due = taskIncidence.incidenceEnd
-                        taskIncidence.incidenceStart = new Date(NaN)
-                        if (due && due.getTime() >= 0) taskIncidence.incidenceEnd = due
-                    }
+                    model: root.itemColorOptions
+                    textRole: "label"
+                    valueRole: "value"
+                    currentIndex: Math.max(0, root.itemColorOptions.findIndex(option => option.value === taskIncidence.itemColor))
+                    onActivated: taskIncidence.itemColor = currentValue
                 }
             }
-        }
 
-        Maui.SectionItem
-        {
-            Layout.fillWidth: true
-            padding: 0
-            flat: true
-            label1.text: i18n("Due date")
-
-            RowLayout
-            {
-                MauiCalendar.DateComboBox
-                {
-                    Layout.fillWidth: true
-                    displayText: taskIncidence.incidenceEndDateDisplay
-                    selectedDate: taskIncidence.incidenceEnd
-                    onDatePicked: function(date) { taskIncidence.setIncidenceEndDate(date.getDate(), date.getMonth() + 1, date.getFullYear()) }
-                }
-
-                ToolButton
-                {
-                    icon.name: "edit-clear-all"
-                    ToolTip.text: i18n("Clear due date")
-                    onClicked: taskIncidence.incidenceEnd = new Date(NaN)
-                }
-            }
-        }
-
-        CheckBox
-        {
-            text: i18n("All day")
-            enabled: !taskIncidence.todoCompleted && ((taskIncidence.incidenceStart && taskIncidence.incidenceStart.getTime() >= 0) || (taskIncidence.incidenceEnd && taskIncidence.incidenceEnd.getTime() >= 0))
-            checked: taskIncidence.allDay
-            onToggled: taskIncidence.allDay = checked
-        }
-
-        Maui.SectionItem
-        {
-            Layout.fillWidth: true
-            padding: 0
-            flat: true
-            label1.text: i18n("Start time")
-            enabled: taskIncidence.incidenceStart && taskIncidence.incidenceStart.getTime() >= 0 && !taskIncidence.allDay
-
-            MauiCalendar.TimeComboBox
+            Maui.SectionItem
             {
                 Layout.fillWidth: true
-                timeZoneOffset: taskIncidence.startTimeZoneUTCOffsetMins
-                selectedTime: taskIncidence.incidenceStart
-                onTimePicked: function(time) { taskIncidence.setIncidenceStartTime(time.getHours(), time.getMinutes()) }
-            }
-        }
+                padding: 0
+                flat: true
+                label1.text: i18n("Start date")
 
-        Maui.SectionItem
-        {
-            Layout.fillWidth: true
-            padding: 0
-            flat: true
-            label1.text: i18n("Due time")
-            enabled: taskIncidence.incidenceEnd && taskIncidence.incidenceEnd.getTime() >= 0 && !taskIncidence.allDay
-
-            MauiCalendar.TimeComboBox
-            {
-                Layout.fillWidth: true
-                timeZoneOffset: taskIncidence.endTimeZoneUTCOffsetMins
-                selectedTime: taskIncidence.incidenceEnd
-                onTimePicked: function(time) { taskIncidence.setIncidenceEndTime(time.getHours(), time.getMinutes()) }
-            }
-        }
-
-        Label
-        {
-            Layout.fillWidth: true
-            visible: taskIncidence.incidenceStart && taskIncidence.incidenceStart.getTime() >= 0 && taskIncidence.incidenceEnd && taskIncidence.incidenceEnd.getTime() >= 0 && (taskIncidence.allDay ? taskIncidence.incidenceStart.toDateString() !== taskIncidence.incidenceEnd.toDateString() : taskIncidence.incidenceEnd < taskIncidence.incidenceStart)
-            text: taskIncidence.allDay ? i18n("For an all-day task, the start and due dates must match.") : i18n("The due date and time must not be earlier than the start.")
-            color: Maui.Theme.negativeTextColor
-            wrapMode: Text.WordWrap
-        }
-
-        Maui.TextField
-        {
-            Layout.fillWidth: true
-            Maui.Controls.title: i18n("Location")
-            text: taskIncidence.location
-            onTextEdited: taskIncidence.location = text
-        }
-
-        Maui.TextField
-        {
-            Layout.fillWidth: true
-            Maui.Controls.title: i18n("Notes")
-            text: taskIncidence.description
-            onTextEdited: taskIncidence.description = text
-        }
-
-        Maui.SectionItem
-        {
-            Layout.fillWidth: true
-            padding: 0
-            flat: true
-            label1.text: i18n("Reminders")
-            enabled: taskIncidence.incidenceStart && taskIncidence.incidenceStart.getTime() >= 0 && !taskIncidence.todoCompleted
-
-            Repeater
-            {
-                model: taskIncidence.reminders
-
-                delegate: ColumnLayout
+                RowLayout
                 {
-                    required property var modelData
-                    required property int index
-                    Layout.fillWidth: true
-
-                    RowLayout
+                    MauiCalendar.DateComboBox
                     {
                         Layout.fillWidth: true
-
-                        ComboBox
-                        {
-                            Layout.fillWidth: true
-                            model: [i18n("Before task"), i18n("At a specific time")]
-                            currentIndex: modelData.absolute ? 1 : 0
-                            onActivated: function(selection)
-                            {
-                                if (selection === 0)
-                                    taskIncidence.setReminderMinutesAt(index, modelData.minutes > 0 ? modelData.minutes : 10)
-                                else
-                                    taskIncidence.setReminderTimeAt(index, modelData.time && modelData.time.getTime() > 0 ? modelData.time : taskIncidence.incidenceStart)
-                            }
-                        }
-
-                        ComboBox
-                        {
-                            Layout.fillWidth: true
-                            visible: !modelData.absolute
-                            model: [i18n("5 minutes before"), i18n("10 minutes before"), i18n("15 minutes before"), i18n("30 minutes before"), i18n("1 hour before"), i18n("1 day before")]
-                            property var reminderMinutes: [5, 10, 15, 30, 60, 1440]
-                            currentIndex: {
-                                const position = reminderMinutes.indexOf(modelData.minutes)
-                                return position >= 0 ? position : 1
-                            }
-                            onActivated: function(selection) { taskIncidence.setReminderMinutesAt(index, reminderMinutes[selection]) }
-                        }
-
-                        ToolButton
-                        {
-                            icon.name: "edit-delete"
-                            onClicked: taskIncidence.removeReminderAt(index)
-                        }
+                        displayText: taskIncidence.incidenceStartDateDisplay
+                        selectedDate: taskIncidence.incidenceStart
+                        onDatePicked: function(date) { taskIncidence.setIncidenceStartDate(date.getDate(), date.getMonth() + 1, date.getFullYear()) }
                     }
 
-                    RowLayout
+                    ToolButton
                     {
-                        Layout.fillWidth: true
-                        visible: modelData.absolute
-
-                        MauiCalendar.DateComboBox
-                        {
-                            Layout.fillWidth: true
-                            displayText: modelData.time && modelData.time.getTime() > 0 ? Qt.formatDate(modelData.time, "dd/MM/yyyy") : ""
-                            selectedDate: modelData.time
-                            onDatePicked: function(date)
-                            {
-                                const current = modelData.time && modelData.time.getTime() > 0 ? modelData.time : taskIncidence.incidenceStart
-                                taskIncidence.setReminderTimeAt(index, new Date(date.getFullYear(), date.getMonth(), date.getDate(), current.getHours(), current.getMinutes()))
-                            }
-                        }
-
-                        MauiCalendar.TimeComboBox
-                        {
-                            Layout.fillWidth: true
-                            timeZoneOffset: taskIncidence.startTimeZoneUTCOffsetMins
-                            visible: !taskIncidence.allDay
-                            displayText: modelData.time && modelData.time.getTime() > 0 ? Qt.formatTime(modelData.time, "HH:mm") : ""
-                            selectedTime: modelData.time
-                            onTimePicked: function(time)
-                            {
-                                const current = modelData.time && modelData.time.getTime() > 0 ? modelData.time : taskIncidence.incidenceStart
-                                taskIncidence.setReminderTimeAt(index, new Date(current.getFullYear(), current.getMonth(), current.getDate(), time.getHours(), time.getMinutes()))
-                            }
+                        icon.name: "edit-clear-all"
+                        ToolTip.text: i18n("Clear start date")
+                        onClicked: {
+                            const due = taskIncidence.incidenceEnd
+                            taskIncidence.incidenceStart = new Date(NaN)
+                            if (due && due.getTime() >= 0) taskIncidence.incidenceEnd = due
                         }
                     }
                 }
             }
 
-            Button
+            Maui.SectionItem
             {
                 Layout.fillWidth: true
-                text: i18n("Add reminder")
-                onClicked: taskIncidence.addReminderMinutes(10)
+                padding: 0
+                flat: true
+                label1.text: i18n("Due date")
+
+                RowLayout
+                {
+                    MauiCalendar.DateComboBox
+                    {
+                        Layout.fillWidth: true
+                        displayText: taskIncidence.incidenceEndDateDisplay
+                        selectedDate: taskIncidence.incidenceEnd
+                        onDatePicked: function(date) { taskIncidence.setIncidenceEndDate(date.getDate(), date.getMonth() + 1, date.getFullYear()) }
+                    }
+
+                    ToolButton
+                    {
+                        icon.name: "edit-clear-all"
+                        ToolTip.text: i18n("Clear due date")
+                        onClicked: taskIncidence.incidenceEnd = new Date(NaN)
+                    }
+                }
             }
-        }
 
-        Maui.SectionItem
-        {
-            Layout.fillWidth: true
-            padding: 0
-            flat: true
-            label1.text: i18n("Priority")
+            CheckBox
+            {
+                text: i18n("All day")
+                enabled: !taskIncidence.todoCompleted && ((taskIncidence.incidenceStart && taskIncidence.incidenceStart.getTime() >= 0) || (taskIncidence.incidenceEnd && taskIncidence.incidenceEnd.getTime() >= 0))
+                checked: taskIncidence.allDay
+                onToggled: taskIncidence.allDay = checked
+            }
 
-            SpinBox
+            Maui.SectionItem
             {
                 Layout.fillWidth: true
-                from: 0
-                to: 9
-                value: taskIncidence.priority
-                onValueModified: taskIncidence.priority = value
-            }
-        }
+                padding: 0
+                flat: true
+                label1.text: i18n("Start time")
+                enabled: taskIncidence.incidenceStart && taskIncidence.incidenceStart.getTime() >= 0 && !taskIncidence.allDay
 
-        CheckBox
-        {
-            visible: taskDialog.editing
-            text: i18n("Completed")
-            checked: taskIncidence.todoCompleted
-            onToggled: taskIncidence.todoCompleted = checked
+                MauiCalendar.TimeComboBox
+                {
+                    Layout.fillWidth: true
+                    timeZoneOffset: taskIncidence.startTimeZoneUTCOffsetMins
+                    selectedTime: taskIncidence.incidenceStart
+                    onTimePicked: function(time) { taskIncidence.setIncidenceStartTime(time.getHours(), time.getMinutes()) }
+                }
+            }
+
+            Maui.SectionItem
+            {
+                Layout.fillWidth: true
+                padding: 0
+                flat: true
+                label1.text: i18n("Due time")
+                enabled: taskIncidence.incidenceEnd && taskIncidence.incidenceEnd.getTime() >= 0 && !taskIncidence.allDay
+
+                MauiCalendar.TimeComboBox
+                {
+                    Layout.fillWidth: true
+                    timeZoneOffset: taskIncidence.endTimeZoneUTCOffsetMins
+                    selectedTime: taskIncidence.incidenceEnd
+                    onTimePicked: function(time) { taskIncidence.setIncidenceEndTime(time.getHours(), time.getMinutes()) }
+                }
+            }
+
+            Label
+            {
+                Layout.fillWidth: true
+                visible: taskIncidence.incidenceStart && taskIncidence.incidenceStart.getTime() >= 0 && taskIncidence.incidenceEnd && taskIncidence.incidenceEnd.getTime() >= 0 && (taskIncidence.allDay ? taskIncidence.incidenceStart.toDateString() !== taskIncidence.incidenceEnd.toDateString() : taskIncidence.incidenceEnd < taskIncidence.incidenceStart)
+                text: taskIncidence.allDay ? i18n("For an all-day task, the start and due dates must match.") : i18n("The due date and time must not be earlier than the start.")
+                color: Maui.Theme.negativeTextColor
+                wrapMode: Text.WordWrap
+            }
+
+            Maui.TextField
+            {
+                Layout.fillWidth: true
+                Maui.Controls.title: i18n("Location")
+                text: taskIncidence.location
+                onTextEdited: taskIncidence.location = text
+            }
+
+            Maui.TextField
+            {
+                Layout.fillWidth: true
+                Maui.Controls.title: i18n("Notes")
+                text: taskIncidence.description
+                onTextEdited: taskIncidence.description = text
+            }
+
+            Maui.SectionItem
+            {
+                Layout.fillWidth: true
+                padding: 0
+                flat: true
+                label1.text: i18n("Reminders")
+                enabled: taskIncidence.incidenceStart && taskIncidence.incidenceStart.getTime() >= 0 && !taskIncidence.todoCompleted
+
+                Repeater
+                {
+                    model: taskIncidence.reminders
+
+                    delegate: ColumnLayout
+                    {
+                        required property var modelData
+                        required property int index
+                        Layout.fillWidth: true
+
+                        RowLayout
+                        {
+                            Layout.fillWidth: true
+
+                            ComboBox
+                            {
+                                Layout.fillWidth: true
+                                model: [i18n("Before task"), i18n("At a specific time")]
+                                currentIndex: modelData.absolute ? 1 : 0
+                                onActivated: function(selection)
+                                {
+                                    if (selection === 0)
+                                        taskIncidence.setReminderMinutesAt(index, modelData.minutes > 0 ? modelData.minutes : 10)
+                                    else
+                                        taskIncidence.setReminderTimeAt(index, modelData.time && modelData.time.getTime() > 0 ? modelData.time : taskIncidence.incidenceStart)
+                                }
+                            }
+
+                            ComboBox
+                            {
+                                Layout.fillWidth: true
+                                visible: !modelData.absolute
+                                model: [i18n("5 minutes before"), i18n("10 minutes before"), i18n("15 minutes before"), i18n("30 minutes before"), i18n("1 hour before"), i18n("1 day before")]
+                                property var reminderMinutes: [5, 10, 15, 30, 60, 1440]
+                                currentIndex: {
+                                    const position = reminderMinutes.indexOf(modelData.minutes)
+                                    return position >= 0 ? position : 1
+                                }
+                                onActivated: function(selection) { taskIncidence.setReminderMinutesAt(index, reminderMinutes[selection]) }
+                            }
+
+                            ToolButton
+                            {
+                                icon.name: "edit-delete"
+                                onClicked: taskIncidence.removeReminderAt(index)
+                            }
+                        }
+
+                        RowLayout
+                        {
+                            Layout.fillWidth: true
+                            visible: modelData.absolute
+
+                            MauiCalendar.DateComboBox
+                            {
+                                Layout.fillWidth: true
+                                displayText: modelData.time && modelData.time.getTime() > 0 ? Qt.formatDate(modelData.time, "dd/MM/yyyy") : ""
+                                selectedDate: modelData.time
+                                onDatePicked: function(date)
+                                {
+                                    const current = modelData.time && modelData.time.getTime() > 0 ? modelData.time : taskIncidence.incidenceStart
+                                    taskIncidence.setReminderTimeAt(index, new Date(date.getFullYear(), date.getMonth(), date.getDate(), current.getHours(), current.getMinutes()))
+                                }
+                            }
+
+                            MauiCalendar.TimeComboBox
+                            {
+                                Layout.fillWidth: true
+                                timeZoneOffset: taskIncidence.startTimeZoneUTCOffsetMins
+                                visible: !taskIncidence.allDay
+                                displayText: modelData.time && modelData.time.getTime() > 0 ? Qt.formatTime(modelData.time, "HH:mm") : ""
+                                selectedTime: modelData.time
+                                onTimePicked: function(time)
+                                {
+                                    const current = modelData.time && modelData.time.getTime() > 0 ? modelData.time : taskIncidence.incidenceStart
+                                    taskIncidence.setReminderTimeAt(index, new Date(current.getFullYear(), current.getMonth(), current.getDate(), time.getHours(), time.getMinutes()))
+                                }
+                            }
+                        }
+                    }
+                }
+
+                Button
+                {
+                    Layout.fillWidth: true
+                    text: i18n("Add reminder")
+                    onClicked: taskIncidence.addReminderMinutes(10)
+                }
+            }
+
+            Maui.SectionItem
+            {
+                Layout.fillWidth: true
+                padding: 0
+                flat: true
+                label1.text: i18n("Priority")
+
+                SpinBox
+                {
+                    Layout.fillWidth: true
+                    from: 0
+                    to: 9
+                    value: taskIncidence.priority
+                    onValueModified: taskIncidence.priority = value
+                }
+            }
+
+            CheckBox
+            {
+                visible: taskDialog.editing
+                text: i18n("Completed")
+                checked: taskIncidence.todoCompleted
+                onToggled: taskIncidence.todoCompleted = checked
+            }
         }
     }
-
 
     Maui.ContextualMenu
     {
@@ -2420,6 +2628,22 @@ Item
     Maui.InfoDialog
     {
         id: deleteConfirmation
+        padding: 0
+        spacing: Maui.Style.space.small
+        width: parent ? Math.min(implicitWidth, parent.width - leftMargin - rightMargin) : implicitWidth
+        height: parent ? Math.min(implicitHeight, parent.height - topMargin - bottomMargin) : implicitHeight
+        Binding
+        {
+            target: deleteConfirmation.contentItem
+            property: "rightPadding"
+            value: Maui.Style.contentMargins + deleteConfirmation.contentItem.effectiveScrollBarWidth
+        }
+        Binding
+        {
+            target: deleteConfirmation.footer
+            property: "padding"
+            value: Maui.Style.contentMargins
+        }
         property string pendingKind: ""
         property var incidence: null
         property var occurrence: null
@@ -2428,6 +2652,12 @@ Item
         title: pendingKind === "task" ? i18n("Delete Task") : pendingKind === "account" ? i18n("Remove CalDAV Account") : pendingKind === "subscription" ? i18n("Remove Calendar Subscription") : i18n("Delete Event")
         message: pendingKind === "account" ? i18n("Remove this CalDAV account?") : pendingKind === "subscription" ? i18n("Remove this calendar subscription and its events?") : i18n("This action cannot be undone.")
         standardButtons: Dialog.Yes | Dialog.Cancel
+        Component.onCompleted:
+        {
+            const deleteButton = standardButton(Dialog.Yes)
+            deleteButton.text = Qt.binding(() => pendingKind === "account" || pendingKind === "subscription" ? i18n("Remove") : i18n("Delete"))
+            deleteButton.Maui.Controls.status = Maui.Controls.Negative
+        }
 
         onAccepted:
         {
@@ -2445,7 +2675,8 @@ Item
                 MauiCalendar.CalendarManager.deleteIncidence(incidence)
             if (pendingKind === "occurrence" || pendingKind === "event")
             {
-                eventDialog.close()
+                if (eventEditorLoader.item)
+                    eventEditorLoader.item.close()
                 eventDetailsDialog.close()
             }
             pendingKind = ""

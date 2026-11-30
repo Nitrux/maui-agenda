@@ -82,16 +82,21 @@ ColumnLayout
                             onClicked: control.monthSelected(new Date(control.currentDate.getFullYear(), monthCard.index, 1))
                         }
 
-                        MauiCalendar.DaysGrid
+                        Loader
                         {
                             Layout.fillWidth: true
                             Layout.fillHeight: true
-                            background: null
-                            compact: true
-                            year: control.currentDate.getFullYear()
-                            month: monthCard.month
-                            onDateClicked: function(date) { control.dateSelected(date) }
-                            onDateContextRequested: function(date, anchor, x, y) { control.dateContextRequested(date, anchor, x, y) }
+                            asynchronous: true
+
+                            sourceComponent: MauiCalendar.DaysGrid
+                            {
+                                background: null
+                                compact: true
+                                year: control.currentDate.getFullYear()
+                                month: monthCard.month
+                                onDateClicked: function(date) { control.dateSelected(date) }
+                                onDateContextRequested: function(date, anchor, x, y) { control.dateContextRequested(date, anchor, x, y) }
+                            }
                         }
                     }
                 }

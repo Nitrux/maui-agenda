@@ -7,6 +7,7 @@
 #include <QQmlContext>
 
 #include <MauiKit4/Core/mauiapp.h>
+#include <MauiKit4/Accounts/moduleinfo.h>
 #include <MauiKit4/Calendar/moduleinfo.h>
 #include <MauiKit4/FileBrowsing/moduleinfo.h>
 #include <calendarmanager.h>
@@ -54,6 +55,9 @@ int main(int argc, char *argv[])
 
     const auto calendarData = MauiKitCalendar::aboutData();
     about.addComponent(calendarData.name(), MauiKitCalendar::buildVersion(), calendarData.version(), calendarData.webAddress());
+
+    const auto accountsData = MauiKitAccounts::aboutData();
+    about.addComponent(accountsData.name(), MauiKitAccounts::buildVersion(), accountsData.version(), accountsData.webAddress());
 
     KAboutData::setApplicationData(about);
     app.setOrganizationName(QStringLiteral("Maui"));

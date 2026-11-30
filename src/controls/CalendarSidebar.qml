@@ -167,11 +167,33 @@ Pane
     Maui.InfoDialog
     {
         id: deleteCalendarDialog
+        padding: 0
+        spacing: Maui.Style.space.small
+        width: parent ? Math.min(implicitWidth, parent.width - leftMargin - rightMargin) : implicitWidth
+        height: parent ? Math.min(implicitHeight, parent.height - topMargin - bottomMargin) : implicitHeight
+        Binding
+        {
+            target: deleteCalendarDialog.contentItem
+            property: "rightPadding"
+            value: Maui.Style.contentMargins + deleteCalendarDialog.contentItem.effectiveScrollBarWidth
+        }
+        Binding
+        {
+            target: deleteCalendarDialog.footer
+            property: "padding"
+            value: Maui.Style.contentMargins
+        }
         property int collectionId: -1
         property string collectionName: ""
         title: i18n("Delete Calendar")
         message: i18n("Delete “%1” and its events? This action cannot be undone.", collectionName)
         standardButtons: Dialog.Yes | Dialog.Cancel
+        Component.onCompleted:
+        {
+            const deleteButton = standardButton(Dialog.Yes)
+            deleteButton.text = i18n("Delete")
+            deleteButton.Maui.Controls.status = Maui.Controls.Negative
+        }
         onAccepted: MauiCalendar.CalendarManager.removeCollection(collectionId)
     }
 
