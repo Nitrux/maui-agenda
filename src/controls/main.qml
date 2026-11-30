@@ -159,6 +159,7 @@ Maui.ApplicationWindow
         background: null
         sideBar.preferredWidth: Maui.Style.units.gridUnit * 12
         sideBar.minimumWidth: Maui.Style.units.gridUnit * 12
+        sideBar.animationDuration: Maui.Style.units.longDuration
         sideBar.autoHide: true
         sideBar.autoShow: agendaSettings.sidebarVisible
         sideBar.floats: sideBar.collapsed
