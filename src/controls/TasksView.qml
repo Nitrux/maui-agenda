@@ -66,7 +66,7 @@ ColumnLayout
                         const dueDate = taskCard.modelData.endTime
                         const due = dueDate && dueDate.getTime() >= 0 ? Qt.formatDate(dueDate, "ddd, d MMM yyyy") : i18n("No due date")
                         const priority = taskCard.modelData.priority > 0 ? i18n("Priority %1", taskCard.modelData.priority) : ""
-                        return priority.length > 0 ? due + " · " + priority : due
+                        return priority.length > 0 ? due + " • " + priority : due
                     }
                     elide: Text.ElideRight
                     opacity: 0.7

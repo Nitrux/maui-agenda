@@ -103,7 +103,7 @@ ColumnLayout
                 Label
                 {
                     Layout.fillWidth: true
-                    text: control.dayLabel(eventCard.startTime) + " · " + (eventCard.allDay ? i18n("All day") : eventCard.startTime.toLocaleTimeString(Qt.locale(), Locale.ShortFormat) + (eventCard.durationString.length > 0 ? " · " + eventCard.durationString : ""))
+                    text: control.dayLabel(eventCard.startTime) + " • " + (eventCard.allDay ? i18n("All day") : eventCard.startTime.toLocaleTimeString(Qt.locale(), Locale.ShortFormat) + (eventCard.durationString.length > 0 ? " • " + eventCard.durationString : ""))
                     elide: Text.ElideRight
                     opacity: 0.7
                 }

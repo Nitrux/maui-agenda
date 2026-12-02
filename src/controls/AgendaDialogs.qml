@@ -61,11 +61,11 @@ Item
         let dateTime
 
         if (eventPreviewIncidence.allDay)
-            dateTime = startDate === endDate ? startDate + " · " + i18n("All day") : startDate + " – " + endDate + " · " + i18n("All day")
+            dateTime = startDate === endDate ? startDate + " • " + i18n("All day") : startDate + " – " + endDate + " • " + i18n("All day")
         else if (startDate === endDate)
-            dateTime = startDate + " · " + eventPreviewIncidence.incidenceStartTimeDisplay + " – " + eventPreviewIncidence.incidenceEndTimeDisplay
+            dateTime = startDate + " • " + eventPreviewIncidence.incidenceStartTimeDisplay + " – " + eventPreviewIncidence.incidenceEndTimeDisplay
         else
-            dateTime = startDate + " · " + eventPreviewIncidence.incidenceStartTimeDisplay + " – " + endDate + " · " + eventPreviewIncidence.incidenceEndTimeDisplay
+            dateTime = startDate + " • " + eventPreviewIncidence.incidenceStartTimeDisplay + " – " + endDate + " • " + eventPreviewIncidence.incidenceEndTimeDisplay
 
         const details = [dateTime]
         if (eventPreviewIncidence.location.length > 0)
@@ -94,13 +94,13 @@ Item
 
         if (start && start.getTime() >= 0)
         {
-            const startText = taskPreviewIncidence.incidenceStartDateDisplay + (taskPreviewIncidence.allDay ? "" : " · " + taskPreviewIncidence.incidenceStartTimeDisplay)
+            const startText = taskPreviewIncidence.incidenceStartDateDisplay + (taskPreviewIncidence.allDay ? "" : " • " + taskPreviewIncidence.incidenceStartTimeDisplay)
             details.push(i18n("Start") + ": " + startText)
         }
 
         if (due && due.getTime() >= 0)
         {
-            const dueText = taskPreviewIncidence.incidenceEndDateDisplay + (taskPreviewIncidence.allDay ? "" : " · " + taskPreviewIncidence.incidenceEndTimeDisplay)
+            const dueText = taskPreviewIncidence.incidenceEndDateDisplay + (taskPreviewIncidence.allDay ? "" : " • " + taskPreviewIncidence.incidenceEndTimeDisplay)
             details.push(i18n("Due") + ": " + dueText)
         }
         else
