@@ -212,7 +212,7 @@ Maui.ApplicationWindow
             property Action createTaskAction: Action
             {
                 text: i18n("New Task")
-                icon.name: "view-task"
+                icon.name: "list-add"
                 onTriggered: root.openNewTask()
             }
 
@@ -387,7 +387,7 @@ Maui.ApplicationWindow
                 anchors.leftMargin: Maui.Style.contentMargins
                 anchors.rightMargin: Maui.Style.contentMargins
                 anchors.bottomMargin: Maui.Style.contentMargins
-                sourceComponent: root.searchActive ? searchView : root.currentView === 0 ? yearView : root.currentView === 1 ? dayView : root.currentView === 2 ? monthView : root.currentView === 3 ? weekView : root.currentView === 4 ? agendaView : tasksView
+                sourceComponent: root.searchActive && root.searchQuery.trim().length > 0 ? searchView : root.currentView === 0 ? yearView : root.currentView === 1 ? dayView : root.currentView === 2 ? monthView : root.currentView === 3 ? weekView : root.currentView === 4 ? agendaView : tasksView
             }
 
             Pane

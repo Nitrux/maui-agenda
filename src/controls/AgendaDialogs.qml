@@ -332,15 +332,27 @@ Item
     Maui.InfoDialog
     {
         id: subscriptionDialog
+        Binding
+        {
+            target: subscriptionDialog.footer.contentItem
+            property: "layoutDirection"
+            value: Qt.RightToLeft
+        }
         padding: 0
-        spacing: Maui.Style.space.small
+        spacing: Maui.Style.space.medium
         width: parent ? Math.min(implicitWidth, parent.width - leftMargin - rightMargin) : implicitWidth
         height: parent ? Math.min(implicitHeight, parent.height - topMargin - bottomMargin) : implicitHeight
         Binding
         {
             target: subscriptionDialog.contentItem
+            property: "leftPadding"
+            value: subscriptionDialog.footer.leftPadding
+        }
+        Binding
+        {
+            target: subscriptionDialog.contentItem
             property: "rightPadding"
-            value: Maui.Style.contentMargins + subscriptionDialog.contentItem.effectiveScrollBarWidth
+            value: subscriptionDialog.footer.rightPadding + subscriptionDialog.contentItem.effectiveScrollBarWidth
         }
         Binding
         {
@@ -371,8 +383,7 @@ Item
         {
             flat: true
             wide: false
-            leftPadding: 0
-            rightPadding: 0
+            padding: 0
             label1.text: i18n("Feed URL")
             label2.text: i18n("Read-only feed; webcal:// links are accepted.")
             label2.wrapMode: Text.Wrap
@@ -392,8 +403,7 @@ Item
         {
             flat: true
             wide: false
-            leftPadding: 0
-            rightPadding: 0
+            padding: 0
             label1.text: i18n("Display name (optional)")
             label2.text: i18n("Name shown in the sidebar.")
             label2.wrapMode: Text.Wrap
@@ -410,8 +420,7 @@ Item
         {
             flat: true
             wide: false
-            leftPadding: 0
-            rightPadding: 0
+            padding: 0
             label1.text: i18n("Username (optional)")
             label2.text: i18n("For feeds requiring sign-in.")
             label2.wrapMode: Text.Wrap
@@ -421,7 +430,7 @@ Item
                 id: subscriptionUsernameField
                 inputMethodHints: Qt.ImhNoAutoUppercase | Qt.ImhSensitiveData
                 Layout.fillWidth: true
-                placeholderText: i18n("Username")
+                placeholderText: i18n("Enter the feed username")
             }
         }
 
@@ -429,8 +438,7 @@ Item
         {
             flat: true
             wide: false
-            leftPadding: 0
-            rightPadding: 0
+            padding: 0
             label1.text: i18n("Password (optional)")
             label2.text: i18n("For feeds requiring sign-in.")
             label2.wrapMode: Text.Wrap
@@ -443,7 +451,7 @@ Item
                 id: subscriptionPasswordField
                 inputMethodHints: Qt.ImhNoAutoUppercase | Qt.ImhHiddenText | Qt.ImhSensitiveData
                 Layout.fillWidth: true
-                placeholderText: i18n("Password")
+                placeholderText: i18n("Enter the feed password")
             }
         }
 
@@ -460,18 +468,37 @@ Item
         }
     }
 
-    Maui.InputDialog
+    Maui.InfoDialog
     {
         id: newCalendarDialog
+        property string nameError: ""
+        readonly property bool canCreate: newCalendarNameField.text.trim().length > 0 && newCalendarHexField.acceptableInput
+
+        title: i18n("New Calendar")
+        template.iconVisible: false
         padding: 0
         spacing: Maui.Style.space.small
         width: parent ? Math.min(implicitWidth, parent.width - leftMargin - rightMargin) : implicitWidth
         height: parent ? Math.min(implicitHeight, parent.height - topMargin - bottomMargin) : implicitHeight
+        standardButtons: Dialog.Cancel | Dialog.Apply
+
+        Binding
+        {
+            target: newCalendarDialog.footer.contentItem
+            property: "layoutDirection"
+            value: Qt.RightToLeft
+        }
+        Binding
+        {
+            target: newCalendarDialog.contentItem
+            property: "leftPadding"
+            value: newCalendarDialog.footer.leftPadding
+        }
         Binding
         {
             target: newCalendarDialog.contentItem
             property: "rightPadding"
-            value: Maui.Style.contentMargins + newCalendarDialog.contentItem.effectiveScrollBarWidth
+            value: newCalendarDialog.footer.rightPadding + newCalendarDialog.contentItem.effectiveScrollBarWidth
         }
         Binding
         {
@@ -479,30 +506,127 @@ Item
             property: "padding"
             value: Maui.Style.contentMargins
         }
-        title: i18n("New Calendar")
-        Binding
+
+        Component.onCompleted:
         {
-            target: newCalendarDialog.textEntry.Maui.Controls
-            property: "title"
-            value: i18n("Name")
+            const createButton = standardButton(Dialog.Apply)
+            createButton.text = i18n("Create")
+            createButton.Maui.Controls.status = Maui.Controls.Positive
+            createButton.enabled = Qt.binding(() => newCalendarDialog.canCreate)
         }
-        Component.onCompleted: standardButton(Dialog.Ok).text = i18n("Create")
-        message: i18n("Enter a name for the new calendar.")
-        onFinished: function(name) { MauiCalendar.CalendarManager.addCollection(name) }
+        onOpened:
+        {
+            newCalendarNameField.forceActiveFocus()
+            newCalendarNameField.selectAll()
+        }
+        onClosed:
+        {
+            newCalendarNameField.clear()
+            nameError = ""
+        }
+        onRejected: close()
+        onApplied:
+        {
+            if (!canCreate)
+                return
+            const collectionId = MauiCalendar.CalendarManager.collectionIds().length
+            if (!MauiCalendar.CalendarManager.addCollection(newCalendarNameField.text))
+            {
+                nameError = i18n("A calendar with this name already exists.")
+                return
+            }
+            MauiCalendar.CalendarManager.setCollectionColor(collectionId, newCalendarHexField.text.trim())
+            close()
+        }
+
+        Maui.SectionItem
+        {
+            Layout.fillWidth: true
+            padding: 0
+            flat: true
+            label1.text: i18n("Name")
+            label2.text: i18n("Enter a unique name for this calendar.")
+            label2.wrapMode: Text.WordWrap
+
+            Maui.TextField
+            {
+                id: newCalendarNameField
+                Layout.fillWidth: true
+                placeholderText: i18n("e.g. Work")
+                Maui.Controls.status: newCalendarDialog.nameError.length > 0 ? Maui.Controls.Negative : Maui.Controls.Normal
+                Maui.Controls.subtitle: newCalendarDialog.nameError
+                onTextEdited: newCalendarDialog.nameError = ""
+                onAccepted: if (newCalendarDialog.canCreate) newCalendarDialog.applied()
+            }
+        }
+
+        Maui.SectionItem
+        {
+            Layout.fillWidth: true
+            padding: 0
+            flat: true
+            label1.text: i18n("Color")
+            label2.text: i18n("Choose a preset to identify this calendar.")
+            label2.wrapMode: Text.WordWrap
+
+            Maui.ColorsRow
+            {
+                id: newCalendarColorRow
+                Layout.fillWidth: true
+                colors: root.itemColorOptions.filter(option => option.value.length > 0).map(option => option.value)
+                size: Maui.Style.iconSizes.medium
+                currentColor: newCalendarHexField.acceptableInput ? newCalendarHexField.text.trim() : ""
+                onColorPicked: (color) => newCalendarHexField.text = color
+            }
+        }
+
+        Maui.SectionItem
+        {
+            Layout.fillWidth: true
+            padding: 0
+            flat: true
+            label1.text: i18n("Custom color")
+            label2.text: i18n("Enter any color in #RRGGBB format instead of a preset.")
+            label2.wrapMode: Text.WordWrap
+
+            Maui.TextField
+            {
+                id: newCalendarHexField
+                Layout.fillWidth: true
+                Maui.Controls.status: acceptableInput ? Maui.Controls.Normal : Maui.Controls.Negative
+                text: root.itemColorOptions[1].value
+                placeholderText: "#1d99f3"
+                inputMethodHints: Qt.ImhNoAutoUppercase | Qt.ImhNoPredictiveText
+                validator: RegularExpressionValidator { regularExpression: /^\s*#[0-9a-fA-F]{6}\s*$/ }
+                onAccepted: if (newCalendarDialog.canCreate) newCalendarDialog.applied()
+            }
+        }
     }
 
     Maui.InfoDialog
     {
         id: caldavDialog
+        Binding
+        {
+            target: caldavDialog.footer.contentItem
+            property: "layoutDirection"
+            value: Qt.RightToLeft
+        }
         padding: 0
-        spacing: Maui.Style.space.small
+        spacing: Maui.Style.space.medium
         width: parent ? Math.min(implicitWidth, parent.width - leftMargin - rightMargin) : implicitWidth
         height: parent ? Math.min(implicitHeight, parent.height - topMargin - bottomMargin) : implicitHeight
         Binding
         {
             target: caldavDialog.contentItem
+            property: "leftPadding"
+            value: caldavDialog.footer.leftPadding
+        }
+        Binding
+        {
+            target: caldavDialog.contentItem
             property: "rightPadding"
-            value: Maui.Style.contentMargins + caldavDialog.contentItem.effectiveScrollBarWidth
+            value: caldavDialog.footer.rightPadding + caldavDialog.contentItem.effectiveScrollBarWidth
         }
         Binding
         {
@@ -554,8 +678,7 @@ Item
         {
             flat: true
             wide: false
-            leftPadding: 0
-            rightPadding: 0
+            padding: 0
             label1.text: i18n("Calendar URL")
             label2.text: i18n("Address of the CalDAV calendar server.")
             label2.wrapMode: Text.Wrap
@@ -576,8 +699,7 @@ Item
         {
             flat: true
             wide: false
-            leftPadding: 0
-            rightPadding: 0
+            padding: 0
             label1.text: i18n("Authentication")
             label2.text: i18n("Choose how to authenticate with the server.")
             label2.wrapMode: Text.Wrap
@@ -595,8 +717,7 @@ Item
         {
             flat: true
             wide: false
-            leftPadding: 0
-            rightPadding: 0
+            padding: 0
             visible: caldavAuthTypeField.currentIndex === 0
             label1.text: i18n("Username")
             label2.text: i18n("Username used to authenticate with the server.")
@@ -609,7 +730,7 @@ Item
                 Maui.Controls.subtitle: caldavAuthTypeField.currentIndex === 0 && text.trim().length === 0 ? i18n("Enter the account username.") : ""
                 inputMethodHints: Qt.ImhNoAutoUppercase | Qt.ImhSensitiveData
                 Layout.fillWidth: true
-                placeholderText: i18n("Username")
+                placeholderText: i18n("Enter the account username")
                 text: ""
             }
         }
@@ -618,8 +739,7 @@ Item
         {
             flat: true
             wide: false
-            leftPadding: 0
-            rightPadding: 0
+            padding: 0
             label1.text: caldavAuthTypeField.currentIndex === 1 ? i18n("OAuth 2 access token") : i18n("Password")
             label2.text: caldavAuthTypeField.currentIndex === 1 ? i18n("Access token used to authenticate with the server.") : i18n("Password used to authenticate with the server.")
             label2.wrapMode: Text.Wrap
@@ -634,7 +754,7 @@ Item
                 Maui.Controls.subtitle: caldavAuthTypeField.currentIndex === 0 && text.length === 0 ? i18n("Enter the account password.") : ""
                 inputMethodHints: Qt.ImhNoAutoUppercase | Qt.ImhHiddenText | Qt.ImhSensitiveData
                 Layout.fillWidth: true
-                placeholderText: caldavAuthTypeField.currentIndex === 1 ? i18n("Access token") : i18n("Password")
+                placeholderText: caldavAuthTypeField.currentIndex === 1 ? i18n("Paste the access token") : i18n("Enter the account password")
             }
         }
 
@@ -642,8 +762,7 @@ Item
         {
             flat: true
             wide: false
-            leftPadding: 0
-            rightPadding: 0
+            padding: 0
             visible: caldavAuthTypeField.currentIndex === 1
             label1.text: i18n("OAuth 2 authorization endpoint")
             label2.text: i18n("Address used to start provider authorization.")
@@ -662,8 +781,7 @@ Item
         {
             flat: true
             wide: false
-            leftPadding: 0
-            rightPadding: 0
+            padding: 0
             visible: caldavAuthTypeField.currentIndex === 1
             label1.text: i18n("OAuth 2 token endpoint")
             label2.text: i18n("Address used to exchange authorization tokens.")
@@ -682,8 +800,7 @@ Item
         {
             flat: true
             wide: false
-            leftPadding: 0
-            rightPadding: 0
+            padding: 0
             visible: caldavAuthTypeField.currentIndex === 1
             label1.text: i18n("OAuth 2 client ID")
             label2.text: i18n("Client identifier registered with the provider.")
@@ -701,8 +818,7 @@ Item
         {
             flat: true
             wide: false
-            leftPadding: 0
-            rightPadding: 0
+            padding: 0
             visible: caldavAuthTypeField.currentIndex === 1
             label1.text: i18n("OAuth 2 refresh token")
             label2.text: i18n("Token used to refresh access when it expires.")
@@ -723,8 +839,7 @@ Item
         {
             flat: true
             wide: false
-            leftPadding: 0
-            rightPadding: 0
+            padding: 0
             visible: caldavAuthTypeField.currentIndex === 1
             label1.text: i18n("OAuth 2 client secret")
             label2.text: i18n("Secret registered with the provider.")
@@ -745,8 +860,7 @@ Item
         {
             flat: true
             wide: false
-            leftPadding: 0
-            rightPadding: 0
+            padding: 0
             visible: caldavAuthTypeField.currentIndex === 1
             label1.text: i18n("Authorization")
             label2.text: caldavDialog.oauthMessage
@@ -782,8 +896,7 @@ Item
         Maui.FlexSectionItem
         {
             flat: true
-            leftPadding: 0
-            rightPadding: 0
+            padding: 0
             label1.text: i18n("Synchronize automatically")
             label2.text: i18n("Keep this calendar synchronized automatically.")
             label2.wrapMode: Text.Wrap
@@ -2024,6 +2137,12 @@ Item
     Maui.InfoDialog
     {
         id: taskDetailsDialog
+        Binding
+        {
+            target: taskDetailsDialog.footer.contentItem
+            property: "layoutDirection"
+            value: Qt.RightToLeft
+        }
         padding: 0
         spacing: Maui.Style.space.small
         width: parent ? Math.min(implicitWidth, parent.width - leftMargin - rightMargin) : implicitWidth
@@ -2041,7 +2160,7 @@ Item
             value: Maui.Style.contentMargins
         }
         property var incidence: null
-        title: taskPreviewIncidence.summary.length > 0 ? taskPreviewIncidence.summary : i18n("Task details")
+        title: taskPreviewIncidence.summary.length > 0 ? taskPreviewIncidence.summary : i18n("Task Details")
         message: root.taskPreviewMessage()
         standardButtons: Dialog.Close | Dialog.Apply
 
@@ -2076,7 +2195,7 @@ Item
         }
         property var incidence: null
         property var occurrence: null
-        title: eventPreviewIncidence.summary.length > 0 ? eventPreviewIncidence.summary : i18n("Event details")
+        title: eventPreviewIncidence.summary.length > 0 ? eventPreviewIncidence.summary : i18n("Event Details")
         message: root.eventPreviewMessage()
         standardButtons: Dialog.Discard | Dialog.Apply
 
@@ -2483,7 +2602,6 @@ Item
         property var occurrence: null
         property bool recurring: false
         property int collectionId: -1
-        title: incidence && incidence.summary !== undefined && incidence.summary !== null ? String(incidence.summary) : ""
 
         MenuItem
         {
@@ -2494,52 +2612,25 @@ Item
 
         MenuSeparator {}
 
-        MenuItem
+        Instantiator
         {
-            visible: !eventContextMenu.recurring
-            height: visible ? implicitHeight : 0
-            text: i18n("Delete")
-            icon.name: "edit-delete"
-            enabled: eventContextMenu.incidence && !MauiCalendar.CalendarManager.isCollectionReadOnly(eventContextMenu.collectionId)
-            onTriggered:
+            model: eventContextMenu.recurring ? ["occurrence", "series"] : ["event"]
+            delegate: MenuItem
             {
-                deleteConfirmation.pendingKind = "event"
-                deleteConfirmation.incidence = eventContextMenu.incidence
-                deleteConfirmation.occurrence = eventContextMenu.occurrence
-                deleteConfirmation.open()
+                required property string modelData
+                text: modelData === "event" ? i18n("Delete") : modelData === "occurrence" ? i18n("Delete This Occurrence…") : i18n("Delete Series…")
+                icon.name: "edit-delete"
+                enabled: eventContextMenu.incidence && !MauiCalendar.CalendarManager.isCollectionReadOnly(eventContextMenu.collectionId)
+                onTriggered:
+                {
+                    deleteConfirmation.pendingKind = modelData
+                    deleteConfirmation.incidence = eventContextMenu.incidence
+                    deleteConfirmation.occurrence = eventContextMenu.occurrence
+                    deleteConfirmation.open()
+                }
             }
-        }
-
-        MenuItem
-        {
-            visible: eventContextMenu.recurring
-            height: visible ? implicitHeight : 0
-            text: i18n("Delete This Occurrence…")
-            icon.name: "edit-delete"
-            enabled: eventContextMenu.incidence && !MauiCalendar.CalendarManager.isCollectionReadOnly(eventContextMenu.collectionId)
-            onTriggered:
-            {
-                deleteConfirmation.pendingKind = "occurrence"
-                deleteConfirmation.incidence = eventContextMenu.incidence
-                deleteConfirmation.occurrence = eventContextMenu.occurrence
-                deleteConfirmation.open()
-            }
-        }
-
-        MenuItem
-        {
-            visible: eventContextMenu.recurring
-            height: visible ? implicitHeight : 0
-            text: i18n("Delete Series…")
-            icon.name: "edit-delete"
-            enabled: eventContextMenu.incidence && !MauiCalendar.CalendarManager.isCollectionReadOnly(eventContextMenu.collectionId)
-            onTriggered:
-            {
-                deleteConfirmation.pendingKind = "series"
-                deleteConfirmation.incidence = eventContextMenu.incidence
-                deleteConfirmation.occurrence = eventContextMenu.occurrence
-                deleteConfirmation.open()
-            }
+            onObjectAdded: function(index, object) { eventContextMenu.insertItem(index + 2, object) }
+            onObjectRemoved: function(index, object) { eventContextMenu.removeItem(object) }
         }
     }
 
@@ -2547,7 +2638,6 @@ Item
     {
         id: dayContextMenu
         property date date: new Date()
-        title: Qt.formatDate(date, "dddd, MMMM d, yyyy")
 
         MenuItem
         {
@@ -2568,7 +2658,6 @@ Item
     {
         id: taskContextMenu
         property var task: null
-        title: taskContextMenu.task ? taskContextMenu.task.summary : ""
 
         MenuItem
         {
@@ -2589,7 +2678,7 @@ Item
 
         MenuItem
         {
-            text: i18n("Delete Task…")
+            text: i18n("Delete Task")
             icon.name: "edit-delete"
             enabled: taskContextMenu.task && !MauiCalendar.CalendarManager.isCollectionReadOnly(taskContextMenu.task.collectionId)
             onTriggered:
@@ -2605,7 +2694,6 @@ Item
     {
         id: accountContextMenu
         property var account: null
-        title: account ? account.url : ""
 
         MenuItem
         {
@@ -2628,6 +2716,30 @@ Item
     Maui.InfoDialog
     {
         id: deleteConfirmation
+        Binding
+        {
+            target: deleteConfirmation.footer.contentItem
+            property: "isWide"
+            value:
+            {
+                const deleteButton = deleteConfirmation.standardButton(Dialog.Yes)
+                const cancelButton = deleteConfirmation.standardButton(Dialog.Cancel)
+                return deleteButton && cancelButton
+                    && deleteConfirmation.footer.availableWidth >= Math.max(deleteButton.implicitWidth, cancelButton.implicitWidth) * 2
+                        + deleteConfirmation.footer.contentItem.columnSpacing
+            }
+        }
+        implicitWidth: Maui.Style.units.gridUnit * 20
+        template.iconSource: "user-trash"
+        template.iconSizeHint: 32
+        template.iconVisible: true
+        template.visible: true
+        Binding
+        {
+            target: deleteConfirmation.footer.contentItem
+            property: "layoutDirection"
+            value: Qt.RightToLeft
+        }
         padding: 0
         spacing: Maui.Style.space.small
         width: parent ? Math.min(implicitWidth, parent.width - leftMargin - rightMargin) : implicitWidth

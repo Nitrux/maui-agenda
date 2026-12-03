@@ -118,30 +118,39 @@ ColumnLayout
         }
     }
 
-    MauiCalendar.MonthView
+    Maui.ScrollColumn
     {
-        id: monthCalendar
+        id: monthScroll
         Layout.fillWidth: true
         Layout.fillHeight: true
-        background: null
-        selectedDate: control.selectedDate
-        showDayHeaders: false
-        dayCards: true
+        padding: 0
         clip: true
 
-        onDateClicked: function(date) { control.dateClicked(date) }
-        onDateDoubleClicked: function(date) { control.dateDoubleClicked(date) }
-        onIncidenceClicked: function(incidence, occurrence) { control.incidenceClicked(incidence, occurrence) }
-        onDateContextRequested: function(date, anchor, x, y) { control.dateContextRequested(date, anchor, x, y) }
-        onIncidenceRightClicked: function(incidence, occurrence, recurring, collectionId, anchor, x, y) { control.eventContextRequested(incidence, occurrence, recurring, collectionId, anchor, x, y) }
-        onMoreEventsClicked: function(date, anchor, x, y) { control.showMoreEvents(date, anchor, x, y) }
-
-        Component.onCompleted: setToDate(control.selectedDate)
-
-        Connections
+        MauiCalendar.MonthView
         {
-            target: control
-            function onSelectedDateChanged() { monthCalendar.setToDate(control.selectedDate) }
+            id: monthCalendar
+            Layout.fillWidth: true
+            Layout.preferredHeight: Math.max(monthScroll.availableHeight, minimumGridHeight)
+            background: null
+            selectedDate: control.selectedDate
+            showDayHeaders: false
+            dayCards: true
+            clip: true
+
+            onDateClicked: function(date) { control.dateClicked(date) }
+            onDateDoubleClicked: function(date) { control.dateDoubleClicked(date) }
+            onIncidenceClicked: function(incidence, occurrence) { control.incidenceClicked(incidence, occurrence) }
+            onDateContextRequested: function(date, anchor, x, y) { control.dateContextRequested(date, anchor, x, y) }
+            onIncidenceRightClicked: function(incidence, occurrence, recurring, collectionId, anchor, x, y) { control.eventContextRequested(incidence, occurrence, recurring, collectionId, anchor, x, y) }
+            onMoreEventsClicked: function(date, anchor, x, y) { control.showMoreEvents(date, anchor, x, y) }
+
+            Component.onCompleted: setToDate(control.selectedDate)
+
+            Connections
+            {
+                target: control
+                function onSelectedDateChanged() { monthCalendar.setToDate(control.selectedDate) }
+            }
         }
     }
 }

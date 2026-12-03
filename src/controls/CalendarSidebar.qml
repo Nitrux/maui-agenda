@@ -61,39 +61,97 @@ Pane
 
     Maui.PopupPage
     {
-        id: collectionColorDialog
+        id: editCalendarDialog
         property int collectionId: -1
-        title: i18n("Calendar Color")
-        hint: 1
-        actions: [Action { text: i18n("Cancel"); onTriggered: close() }]
+        property string errorMessage: ""
+        title: i18n("Edit Calendar")
+        persistent: true
+        spacing: Maui.Style.space.medium
 
-        GridLayout
+        function openForCalendar(id, name, color)
+        {
+            collectionId = id
+            errorMessage = ""
+            calendarNameField.text = name
+            calendarHexField.text = String(color)
+            open()
+        }
+
+        function saveCalendar()
+        {
+            if (!calendarNameField.text.trim().length || !calendarHexField.acceptableInput)
+                return
+            if (MauiCalendar.CalendarManager.updateCollection(collectionId, calendarNameField.text, calendarHexField.text.trim()))
+                close()
+            else
+                errorMessage = i18n("Could not save the calendar. Use a unique, non-empty name and a valid color.")
+        }
+
+        onOpened:
+        {
+            calendarNameField.forceActiveFocus()
+            calendarNameField.selectAll()
+        }
+
+        Maui.TextField
+        {
+            id: calendarNameField
+            Layout.fillWidth: true
+            Maui.Controls.title: i18n("Name")
+            Maui.Controls.subtitle: editCalendarDialog.errorMessage.length ? editCalendarDialog.errorMessage : i18n("Name shown for this calendar.")
+            Maui.Controls.status: editCalendarDialog.errorMessage.length ? Maui.Controls.Negative : Maui.Controls.Normal
+            placeholderText: i18n("e.g. Work")
+            onTextEdited: editCalendarDialog.errorMessage = ""
+            onAccepted: editCalendarDialog.saveCalendar()
+        }
+
+        Maui.SectionItem
         {
             Layout.fillWidth: true
-            columns: 4
+            padding: 0
+            flat: true
+            label1.text: i18n("Color")
+            label2.text: i18n("Choose a preset or enter a custom color to identify this calendar.")
+            label2.wrapMode: Text.WordWrap
 
-            Repeater
+            Maui.ColorsRow
             {
-                model: ["#1d99f3", "#52b788", "#d89b4a", "#d1495b", "#7b61ff", "#00a6a6", "#e07a5f", "#6c757d"]
-                delegate: ToolButton
-                {
-                    required property string modelData
-                    Layout.fillWidth: true
-                    background: Rectangle
-                    {
-                        implicitWidth: Maui.Style.iconSize
-                        implicitHeight: Maui.Style.iconSize
-                        radius: Maui.Style.radiusV
-                        color: modelData
-                    }
-                    onClicked:
-                    {
-                        MauiCalendar.CalendarManager.setCollectionColor(collectionColorDialog.collectionId, modelData)
-                        collectionColorDialog.close()
-                    }
-                }
+                Layout.fillWidth: true
+                colors: ["#1d99f3", "#52b788", "#d89b4a", "#d1495b", "#7b61ff", "#00a6a6", "#e07a5f", "#6c757d"]
+                size: Maui.Style.iconSizes.medium
+                currentColor: calendarHexField.acceptableInput ? calendarHexField.text.trim() : ""
+                onColorPicked: (color) => calendarHexField.text = color
+            }
+
+            Maui.TextField
+            {
+                id: calendarHexField
+                Layout.fillWidth: true
+                Maui.Controls.title: i18n("Custom color")
+                Maui.Controls.subtitle: i18n("Enter a color in #RRGGBB format.")
+                Maui.Controls.status: acceptableInput ? Maui.Controls.Normal : Maui.Controls.Negative
+                placeholderText: "#1d99f3"
+                inputMethodHints: Qt.ImhNoAutoUppercase | Qt.ImhNoPredictiveText
+                validator: RegularExpressionValidator { regularExpression: /^\s*#[0-9a-fA-F]{6}\s*$/ }
+                onTextEdited: editCalendarDialog.errorMessage = ""
+                onAccepted: editCalendarDialog.saveCalendar()
             }
         }
+
+        actions: [
+            Action
+            {
+                text: i18n("Cancel")
+                onTriggered: editCalendarDialog.close()
+            },
+            Action
+            {
+                text: i18n("Save")
+                Maui.Controls.status: Maui.Controls.Positive
+                enabled: calendarNameField.text.trim().length > 0 && calendarHexField.acceptableInput
+                onTriggered: editCalendarDialog.saveCalendar()
+            }
+        ]
     }
 
     Maui.ContextualMenu
@@ -102,10 +160,10 @@ Pane
         property int collectionId: -1
         property int collectionIndex: -1
         property string collectionName: ""
+        property color collectionColor: "transparent"
         readonly property bool canDeleteCollection: collectionId > 0
                 && !MauiCalendar.CalendarManager.isCalDavCollection(collectionId)
                 && MauiCalendar.CalendarManager.subscriptionForCollection(collectionId).length === 0
-        title: collectionName
 
         MenuItem
         {
@@ -116,13 +174,11 @@ Pane
 
         MenuItem
         {
-            text: i18n("Set Calendar Color")
-            icon.name: "color-picker"
-            onTriggered:
-            {
-                collectionColorDialog.collectionId = calendarContextMenu.collectionId
-                collectionColorDialog.open()
-            }
+            text: i18n("Edit Calendar")
+            icon.name: "document-edit"
+            onTriggered: editCalendarDialog.openForCalendar(calendarContextMenu.collectionId,
+                                                            calendarContextMenu.collectionName,
+                                                            calendarContextMenu.collectionColor)
         }
 
         MenuItem
@@ -132,41 +188,61 @@ Pane
             onTriggered: control.calendarExportRequested(calendarContextMenu.collectionId, calendarContextMenu.collectionName)
         }
 
-        MenuItem
+        Instantiator
         {
-            text: i18n("Permissions")
-            icon.name: "user-group-properties"
-            visible: MauiCalendar.CalendarManager.isCalDavCollection(calendarContextMenu.collectionId)
-            height: visible ? implicitHeight : 0
-            onTriggered: control.collectionPermissionsRequested(calendarContextMenu.collectionId)
-        }
-
-        MenuSeparator
-        {
-            visible: calendarContextMenu.canDeleteCollection
-            height: visible ? implicitHeight : 0
-        }
-
-        MenuItem
-        {
-            text: i18n("Delete Calendar")
-            icon.name: "edit-delete"
-            Maui.Controls.status: Maui.Controls.Negative
-            visible: calendarContextMenu.canDeleteCollection
-            height: visible ? implicitHeight : 0
-            enabled: !MauiCalendar.CalendarManager.isCollectionReadOnly(calendarContextMenu.collectionId)
-            onTriggered:
+            model: MauiCalendar.CalendarManager.isCalDavCollection(calendarContextMenu.collectionId) ? 1 : 0
+            delegate: MenuItem
             {
-                deleteCalendarDialog.collectionId = calendarContextMenu.collectionId
-                deleteCalendarDialog.collectionName = calendarContextMenu.collectionName
-                deleteCalendarDialog.open()
+                text: i18n("Permissions")
+                icon.name: "user-group-properties"
+                onTriggered: control.collectionPermissionsRequested(calendarContextMenu.collectionId)
             }
+            onObjectAdded: function(index, object) { calendarContextMenu.insertItem(3, object) }
+            onObjectRemoved: function(index, object) { calendarContextMenu.removeItem(object) }
+        }
+
+        Instantiator
+        {
+            model: calendarContextMenu.canDeleteCollection ? 1 : 0
+            delegate: MenuSeparator {}
+            onObjectAdded: function(index, object) { calendarContextMenu.insertItem(3, object) }
+            onObjectRemoved: function(index, object) { calendarContextMenu.removeItem(object) }
+        }
+
+        Instantiator
+        {
+            model: calendarContextMenu.canDeleteCollection ? 1 : 0
+            delegate: MenuItem
+            {
+                text: i18n("Delete Calendar")
+                icon.name: "edit-delete"
+                Maui.Controls.status: Maui.Controls.Negative
+                enabled: !MauiCalendar.CalendarManager.isCollectionReadOnly(calendarContextMenu.collectionId)
+                onTriggered:
+                {
+                    deleteCalendarDialog.collectionId = calendarContextMenu.collectionId
+                    deleteCalendarDialog.collectionName = calendarContextMenu.collectionName
+                    deleteCalendarDialog.open()
+                }
+            }
+            onObjectAdded: function(index, object) { calendarContextMenu.insertItem(Math.min(4, calendarContextMenu.count), object) }
+            onObjectRemoved: function(index, object) { calendarContextMenu.removeItem(object) }
         }
     }
 
     Maui.InfoDialog
     {
         id: deleteCalendarDialog
+        implicitWidth: Maui.Style.units.gridUnit * 22
+        template.iconSource: "edit-delete"
+        template.iconSizeHint: 32
+        template.iconVisible: true
+        Binding
+        {
+            target: deleteCalendarDialog.footer.contentItem
+            property: "layoutDirection"
+            value: Qt.RightToLeft
+        }
         padding: 0
         spacing: Maui.Style.space.small
         width: parent ? Math.min(implicitWidth, parent.width - leftMargin - rightMargin) : implicitWidth
@@ -273,12 +349,27 @@ Pane
                 required property int collectionId
                 required property int index
                 required property string display
+                required property color collectionColor
                 width: calendarList.width
                 label: display
-                iconName: "view-calendar"
                 iconVisible: true
                 iconSize: Maui.Style.iconSize
                 flat: true
+
+                template.iconComponent: Item
+                {
+                    implicitWidth: Maui.Style.iconSize
+                    implicitHeight: implicitWidth
+
+                    Rectangle
+                    {
+                        anchors.centerIn: parent
+                        width: Maui.Style.iconSizes.small
+                        height: width
+                        radius: width / 2
+                        color: collectionColor
+                    }
+                }
 
                 onClicked:
                 {
@@ -292,6 +383,7 @@ Pane
                 {
                     calendarContextMenu.collectionId = collectionId
                     calendarContextMenu.collectionName = label
+                    calendarContextMenu.collectionColor = collectionColor
                     calendarContextMenu.collectionIndex = index
                     calendarList.currentIndex = index
                     const point = mapToItem(control, mouse.x, mouse.y)

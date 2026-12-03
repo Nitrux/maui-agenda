@@ -34,21 +34,23 @@ ColumnLayout
         Layout.fillWidth: true
         Layout.fillHeight: true
         background: null
-        model: control.results
+        model: control.results.length
         holder.visible: count === 0
-        holder.title: control.query.trim().length > 0 ? i18n("No matches") : i18n("Search your calendar")
+        holder.title: i18n("No results")
         holder.body: control.query.trim().length > 0
                      ? i18n("Try a different search.")
                      : i18n("Search event and task titles, descriptions, and locations.")
 
         delegate: Maui.ListBrowserDelegate
         {
-            required property var modelData
+            required property int index
+            readonly property var result: index >= 0 && index < control.results.length ? control.results[index] : null
             width: ListView.view.width
-            label1.text: modelData.summary
-            label2.text: modelData.isTask ? i18n("Task") : (modelData.hasDate ? Qt.formatDate(modelData.startTime, "ddd, d MMM yyyy") : i18n("No date"))
-            iconSource: modelData.isTask ? "view-task" : "view-calendar"
-            onClicked: control.incidenceActivated(modelData.incidencePtr, modelData.startTime, modelData.isTask, modelData.hasDate)
+            visible: result !== null
+            label1.text: result ? result.summary : ""
+            label2.text: result ? (result.isTask ? i18n("Task") : (result.hasDate ? Qt.formatDate(result.startTime, "ddd, d MMM yyyy") : i18n("No date"))) : ""
+            iconSource: result && result.isTask ? "view-task" : "view-calendar"
+            onClicked: if (result) control.incidenceActivated(result.incidencePtr, result.startTime, result.isTask, result.hasDate)
         }
     }
 
