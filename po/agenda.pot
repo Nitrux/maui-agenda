@@ -1,0 +1,1086 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the maui-agenda package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: maui-agenda\n"
+"Report-Msgid-Bugs-To: https://github.com/Nitrux/maui-agenda/issues\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: src/controls/AgendaDialogs.qml:1324
+msgid "1 Day Before"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:1324
+msgid "1 Hour Before"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:2005 src/controls/AgendaDialogs.qml:2513
+msgid "1 day before"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:2005 src/controls/AgendaDialogs.qml:2513
+msgid "1 hour before"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:1324
+msgid "10 Minutes Before"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:2005 src/controls/AgendaDialogs.qml:2513
+msgid "10 minutes before"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:1324
+msgid "15 Minutes Before"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:2005 src/controls/AgendaDialogs.qml:2513
+msgid "15 minutes before"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:1324
+msgid "30 Minutes Before"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:2005 src/controls/AgendaDialogs.qml:2513
+msgid "30 minutes before"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:1324
+msgid "5 Minutes Before"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:2005 src/controls/AgendaDialogs.qml:2513
+msgid "5 minutes before"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:535
+msgid "A calendar with this name already exists."
+msgstr ""
+
+#: src/controls/main.qml:376
+msgid "About"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:744
+msgid "Access token used to authenticate with the server."
+msgstr ""
+
+#: src/controls/CalendarSidebar.qml:401
+msgid "Accounts"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:1044
+msgid "Add CalDAV account"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:1325
+msgid "Add Event"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:1736
+msgid "Add Guest"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:1763
+msgid "Add Guests"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:1218
+msgid "Add principal"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:2058 src/controls/AgendaDialogs.qml:2566
+msgid "Add reminder"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:683
+msgid "Address of the CalDAV calendar server."
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:787
+msgid "Address used to exchange authorization tokens."
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:768
+msgid "Address used to start provider authorization."
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:1890
+msgid "After occurrences"
+msgstr ""
+
+#: src/code/main.cpp:37 src/controls/AgendaView.qml:48
+#: src/controls/CalendarSidebar.qml:32 src/controls/main.qml:18
+#: src/controls/main.qml:40
+msgid "Agenda"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:64 src/controls/AgendaDialogs.qml:1471
+#: src/controls/AgendaDialogs.qml:2408 src/controls/AgendaView.qml:106
+#: src/controls/MonthView.qml:84
+msgid "All day"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:23
+msgid "Amber"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:1990 src/controls/AgendaDialogs.qml:2498
+msgid "At a specific time"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:1675
+msgid "Attendees"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:703
+msgid "Authentication"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:865
+msgid "Authorization"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:1248
+msgid "Authorization completed. Save the account to continue."
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:877
+msgid "Authorization started in the web browser."
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:873
+msgid "Authorize with provider"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:160
+msgid "Auto"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:1990
+msgid "Before event"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:2498
+msgid "Before task"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:21
+msgid "Blue"
+msgstr ""
+
+#: src/controls/MonthView.qml:45
+msgid "Browse dates and events for this month."
+msgstr ""
+
+#: src/controls/YearView.qml:25
+msgid "Browse the months and select a date."
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:639
+msgid "CalDAV Account"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:979
+msgid "CalDAV accounts"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:1557 src/controls/AgendaDialogs.qml:2318
+msgid "Calendar"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:1115
+msgid "Calendar Permissions"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:1273
+msgid "Calendar Sync Conflict"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:682
+msgid "Calendar URL"
+msgstr ""
+
+#: src/controls/CalendarSidebar.qml:331
+msgid "Calendars"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:319 src/controls/AgendaDialogs.qml:1144
+#: src/controls/AgendaDialogs.qml:1389 src/controls/AgendaDialogs.qml:1750
+#: src/controls/AgendaDialogs.qml:2270 src/controls/CalendarSidebar.qml:144
+msgid "Cancel"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:1697
+msgid "Chairperson"
+msgstr ""
+
+#: src/controls/CalendarSidebar.qml:114
+msgid "Choose a preset or enter a custom color to identify this calendar."
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:569
+msgid "Choose a preset to identify this calendar."
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:704
+msgid "Choose how to authenticate with the server."
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:2104
+msgid "City"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:2400
+msgid "Clear due date"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:2370
+msgid "Clear start date"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:806
+msgid "Client identifier registered with the provider."
+msgstr ""
+
+#: src/controls/main.qml:339
+msgid "Close search"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:568 src/controls/AgendaDialogs.qml:1576
+#: src/controls/AgendaDialogs.qml:2337 src/controls/CalendarSidebar.qml:113
+msgid "Color"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:109 src/controls/AgendaDialogs.qml:2591
+msgid "Completed"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:1642
+msgid "Configure additional event options."
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:1663
+msgid "Confirmed"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:644
+msgid "Connect"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:364
+msgid "Connect iCal Subscription"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:27
+msgid "Coral"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:890
+msgid "Could not save the account"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:674
+msgid "Could not save the account. Check the URL and system keyring."
+msgstr ""
+
+#: src/controls/CalendarSidebar.qml:87
+msgid ""
+"Could not save the calendar. Use a unique, non-empty name and a valid color."
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:513 src/controls/AgendaDialogs.qml:1409
+msgid "Create"
+msgstr ""
+
+#: src/controls/TasksView.qml:36
+msgid "Create a task to keep track of things to do."
+msgstr ""
+
+#: src/controls/AgendaView.qml:67
+msgid "Create an event to see it in your schedule."
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:2276
+msgid "Create task"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:1324
+msgid "Custom"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:588 src/controls/CalendarSidebar.qml:130
+msgid "Custom color"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:1791
+msgid "Daily"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:1529
+msgid "Date end"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:1505
+msgid "Date start"
+msgstr ""
+
+#: src/controls/CalendarSidebar.qml:32
+msgid "Day"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:1831
+msgid "Day of month"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:20
+msgid "Default"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:1395 src/controls/AgendaDialogs.qml:2204
+#: src/controls/AgendaDialogs.qml:2621 src/controls/AgendaDialogs.qml:2770
+#: src/controls/CalendarSidebar.qml:270
+msgid "Delete"
+msgstr ""
+
+#: src/controls/CalendarSidebar.qml:217 src/controls/CalendarSidebar.qml:264
+msgid "Delete Calendar"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:2764
+msgid "Delete Event"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:2621
+msgid "Delete Series…"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:2681 src/controls/AgendaDialogs.qml:2764
+msgid "Delete Task"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:2621
+msgid "Delete This Occurrence…"
+msgstr ""
+
+#: src/controls/CalendarSidebar.qml:265
+msgid "Delete “%1” and its events? This action cannot be undone."
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:1633
+msgid "Description"
+msgstr ""
+
+#: src/code/main.cpp:44 src/code/main.cpp:45
+msgid "Developer"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:407
+msgid "Display name (optional)"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:1791
+msgid "Does not repeat"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:104
+msgid "Due"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:2385
+msgid "Due date"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:2436
+msgid "Due time"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:2700
+msgid "Edit Account"
+msgstr ""
+
+#: src/controls/CalendarSidebar.qml:67 src/controls/CalendarSidebar.qml:177
+msgid "Edit Calendar"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:1325 src/controls/AgendaDialogs.qml:2608
+msgid "Edit Event"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:2235 src/controls/AgendaDialogs.qml:2664
+msgid "Edit Task"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:2205
+msgid "Edit event"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:2167
+msgid "Edit task"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:1724
+msgid "Email"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:395 src/controls/AgendaDialogs.qml:690
+msgid "Enter a calendar URL."
+msgstr ""
+
+#: src/controls/CalendarSidebar.qml:131
+msgid "Enter a color in #RRGGBB format."
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:548
+msgid "Enter a unique name for this calendar."
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:589
+msgid "Enter any color in #RRGGBB format instead of a preset."
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:757
+msgid "Enter the account password"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:754
+msgid "Enter the account password."
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:733
+msgid "Enter the account username"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:730
+msgid "Enter the account username."
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:454
+msgid "Enter the feed password"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:433
+msgid "Enter the feed username"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:2198
+msgid "Event Details"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:1460
+msgid "Event title"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:1461
+msgid "Event title cannot be empty."
+msgstr ""
+
+#: src/controls/AgendaView.qml:49
+msgid "Events for this 31-day period"
+msgstr ""
+
+#: src/controls/DayView.qml:25
+msgid "Events for this day"
+msgstr ""
+
+#: src/controls/WeekView.qml:41
+msgid "Events for this week"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:1959
+msgid "Exclude start date"
+msgstr ""
+
+#: src/controls/CalendarSidebar.qml:186
+msgid "Export Calendar"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:387
+msgid "Feed URL"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:2452
+msgid "For an all-day task, the start and due dates must match."
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:425 src/controls/AgendaDialogs.qml:443
+msgid "For feeds requiring sign-in."
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:1809
+msgid "Fri"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:1850
+msgid "Friday"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:320
+msgid "Go"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:317 src/controls/main.qml:221
+msgid "Go to Date"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:28
+msgid "Gray"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:22
+msgid "Green"
+msgstr ""
+
+#: src/controls/CalendarSidebar.qml:170
+msgid "Hide Calendar"
+msgstr ""
+
+#: src/controls/main.qml:235
+msgid "Import calendar"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:109
+msgid "Incomplete"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:1283
+msgid "Keep local"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:901
+msgid "Keep this calendar synchronized automatically."
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:937
+msgid "Local calendars"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:72 src/controls/AgendaDialogs.qml:113
+#: src/controls/AgendaDialogs.qml:1593 src/controls/AgendaDialogs.qml:2460
+msgid "Location"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:931 src/controls/main.qml:367
+msgid "Manage Calendar Accounts"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:2671
+msgid "Mark Complete"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:2671
+msgid "Mark Incomplete"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:1809
+msgid "Mon"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:1850
+msgid "Monday"
+msgstr ""
+
+#: src/controls/CalendarSidebar.qml:32
+msgid "Month"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:1791
+msgid "Monthly"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:547 src/controls/AgendaDialogs.qml:1716
+#: src/controls/CalendarSidebar.qml:100
+msgid "Name"
+msgstr ""
+
+#: src/controls/CalendarSidebar.qml:101
+msgid "Name shown for this calendar."
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:408
+msgid "Name shown in the sidebar."
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:1890
+msgid "Never"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:477
+msgid "New Calendar"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:2644 src/controls/main.qml:207
+msgid "New Event"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:2235 src/controls/AgendaDialogs.qml:2651
+#: src/controls/main.qml:214
+msgid "New Task"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:972
+msgid "New calendar"
+msgstr ""
+
+#: src/controls/main.qml:313
+msgid "Next period"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:1324
+msgid "No Reminder"
+msgstr ""
+
+#: src/controls/SearchView.qml:51
+msgid "No date"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:107 src/controls/TasksView.qml:67
+msgid "No due date"
+msgstr ""
+
+#: src/controls/SearchView.qml:39
+msgid "No results"
+msgstr ""
+
+#: src/controls/TasksView.qml:35
+msgid "No tasks"
+msgstr ""
+
+#: src/controls/AgendaView.qml:66
+msgid "No upcoming events"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:1697
+msgid "Non participant"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:1663
+msgid "None"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:2468
+msgid "Notes"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:711 src/controls/AgendaDialogs.qml:743
+msgid "OAuth 2 access token"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:767
+msgid "OAuth 2 authorization endpoint"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:805
+msgid "OAuth 2 client ID"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:844
+msgid "OAuth 2 client secret"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:823
+msgid "OAuth 2 refresh token"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:786
+msgid "OAuth 2 token endpoint"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:1890
+msgid "On date"
+msgstr ""
+
+#: src/controls/TasksView.qml:24
+msgid "Open and completed tasks"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:1697
+msgid "Optional"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:743
+msgid "Password"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:442
+msgid "Password (optional)"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:744
+msgid "Password used to authenticate with the server."
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:757
+msgid "Paste the access token"
+msgstr ""
+
+#: src/controls/CalendarSidebar.qml:196
+msgid "Permissions"
+msgstr ""
+
+#: src/controls/main.qml:306
+msgid "Previous period"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:1182
+msgid "Principal"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:2576
+msgid "Priority"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:111 src/controls/TasksView.qml:68
+msgid "Priority %1"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:1189
+msgid "Read"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:388
+msgid "Read-only feed; webcal:// links are accepted."
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:24
+msgid "Red"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:2082
+msgid "Region"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:1604
+msgid "Reminder"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:1971 src/controls/AgendaDialogs.qml:2478
+msgid "Reminders"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:2770
+msgid "Remove"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:2707
+msgid "Remove Account"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:2764
+msgid "Remove CalDAV Account"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:2764
+msgid "Remove Calendar Subscription"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:2765
+msgid "Remove this CalDAV account?"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:2765
+msgid "Remove this calendar subscription and its events?"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:1780
+msgid "Repeat"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:1869
+msgid "Repeat every"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:1697
+msgid "Required"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:1809
+msgid "Sat"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:1850
+msgid "Saturday"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:1147 src/controls/AgendaDialogs.qml:1409
+#: src/controls/AgendaDialogs.qml:2276 src/controls/CalendarSidebar.qml:149
+msgid "Save"
+msgstr ""
+
+#: src/controls/SearchView.qml:27 src/controls/main.qml:339
+msgid "Search"
+msgstr ""
+
+#: src/controls/SearchView.qml:42
+msgid "Search event and task titles, descriptions, and locations."
+msgstr ""
+
+#: src/controls/main.qml:680
+msgid "Search events and tasks"
+msgstr ""
+
+#: src/controls/SearchView.qml:28
+msgid "Search events and tasks by title, description, or location."
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:845
+msgid "Secret registered with the provider."
+msgstr ""
+
+#: src/controls/CalendarSidebar.qml:170
+msgid "Show Calendar"
+msgstr ""
+
+#: src/controls/main.qml:359
+msgid "Show Work Week"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:1641
+msgid "Show advanced options"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:98
+msgid "Start"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:2355
+msgid "Start date"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:2419
+msgid "Start time"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:1658
+msgid "Status"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:369
+msgid "Subscribe"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:1104
+msgid "Subscribe to calendar"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:464
+msgid "Subscription failed"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:1809
+msgid "Sun"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:1850
+msgid "Sunday"
+msgstr ""
+
+#: src/controls/main.qml:228
+msgid "Synchronize Calendars"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:900
+msgid "Synchronize automatically"
+msgstr ""
+
+#: src/controls/SearchView.qml:51
+msgid "Task"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:2163
+msgid "Task Details"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:2307
+msgid "Task title"
+msgstr ""
+
+#: src/controls/CalendarSidebar.qml:32 src/controls/TasksView.qml:23
+#: src/controls/main.qml:42
+msgid "Tasks"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:26
+msgid "Teal"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:1663
+msgid "Tentative"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:879
+msgid "The OAuth authorization could not be started."
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:377
+msgid "The URL is invalid or credentials could not be stored."
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:2452
+msgid "The due date and time must not be earlier than the start."
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:1303
+msgid "The event \"%1\" changed remotely. Choose which copy to keep."
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:1472
+msgid "The event lasts the entire day."
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:1152
+msgid "The permission changes could not be sent to the CalDAV server."
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:1303
+msgid ""
+"The remote calendar changed while this calendar was being synchronized. "
+"Choose which copy to keep."
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:2765
+msgid "This action cannot be undone."
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:1809
+msgid "Thu"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:1850
+msgid "Thursday"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:2070
+msgid "Time zone"
+msgstr ""
+
+#: src/controls/AgendaView.qml:31 src/controls/main.qml:328
+msgid "Today"
+msgstr ""
+
+#: src/controls/main.qml:288
+msgid "Toggle sidebar"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:824
+msgid "Token used to refresh access when it expires."
+msgstr ""
+
+#: src/controls/AgendaView.qml:33
+msgid "Tomorrow"
+msgstr ""
+
+#: src/controls/SearchView.qml:41
+msgid "Try a different search."
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:1809
+msgid "Tue"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:1850
+msgid "Tuesday"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:415
+msgid "University timetable"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:1278
+msgid "Use remote"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:722
+msgid "Username"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:424
+msgid "Username (optional)"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:711
+msgid "Username and password"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:723
+msgid "Username used to authenticate with the server."
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:1021
+msgid "Username: %1"
+msgstr ""
+
+#: src/code/main.cpp:39
+msgid "View and organize your events"
+msgstr ""
+
+#: src/controls/CalendarSidebar.qml:304
+msgid "Views"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:25
+msgid "Violet"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:1809
+msgid "Wed"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:1850
+msgid "Wednesday"
+msgstr ""
+
+#: src/controls/CalendarSidebar.qml:32
+msgid "Week"
+msgstr ""
+
+#: src/controls/main.qml:37
+msgid "Week of %1 to %2"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:1831
+msgid "Weekday position"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:1791
+msgid "Weekly"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:1196
+msgid "Write"
+msgstr ""
+
+#: src/controls/CalendarSidebar.qml:32
+msgid "Year"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:1791
+msgid "Yearly"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:555 src/controls/CalendarSidebar.qml:103
+msgid "e.g. Work"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:692
+msgid "https://server.example.com/caldav"
+msgstr ""
+
+#: src/controls/AgendaDialogs.qml:1051
+msgid "iCal subscriptions"
+msgstr ""
+
+#: src/code/main.cpp:41
+msgid "© %1 Made by Nitrux | Built with MauiKit"
+msgstr ""

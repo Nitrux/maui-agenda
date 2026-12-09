@@ -1,9 +1,8 @@
-#
 # SPDX-FileCopyrightText: 2025 Xavier Besnard <xavier.besnard@kde.org>
 msgid ""
 msgstr ""
 "Project-Id-Version: maui-agenda\n"
-"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"Report-Msgid-Bugs-To: https://github.com/Nitrux/maui-agenda/issues\n"
 "POT-Creation-Date: 2025-11-17 11:51+0000\n"
 "PO-Revision-Date: 2025-01-15 16:40+0100\n"
 "Last-Translator: Xavier Besnard <xavier.besnard@kde.org>\n"
@@ -13,59 +12,2151 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 24.12.1\n"
+"X-Generator: TolkTolk\n"
 
-#: src/code/main.cpp:37
-#, kde-format
-msgid "View and organize your events"
-msgstr "Afficher et organiser vos évènements"
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["79fa056596110d60d31ed5a530302a5dd426933b2abe4f4e61a11146b0ecbe96",
+# "contextual:4b59bb219e639412130cd1a395e896f974cbb2d00683c3bf00e25e0a487939fe"]]
+#: src/controls/AgendaDialogs.qml:1324
+msgid "1 Day Before"
+msgstr "1 jour avant"
 
-#: src/code/main.cpp:42
-#, kde-format
-msgid "Developer"
-msgstr "Développeur"
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["e2a1bb9cf9450bc7d649e2309b597430fecb0728c84ddd81017ae02b525d18b9",
+# "contextual:4b59bb219e639412130cd1a395e896f974cbb2d00683c3bf00e25e0a487939fe"]]
+#: src/controls/AgendaDialogs.qml:1324
+msgid "1 Hour Before"
+msgstr "1 heure avant"
 
-#: src/code/main.cpp:50
-#, kde-format
-msgid "Kalendar Developers"
-msgstr "L'équipe de développement de Kalendar"
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["79fa056596110d60d31ed5a530302a5dd426933b2abe4f4e61a11146b0ecbe96",
+# "contextual:5e6c87798108972f0e8fd31434a91b79c33975b7b8502cb143021b0a25f9790c"]]
+#: src/controls/AgendaDialogs.qml:2005 src/controls/AgendaDialogs.qml:2513
+msgid "1 day before"
+msgstr "1 jour avant"
 
-#: src/controls/main.qml:22
-#, kde-format
-msgid "Cancel"
-msgstr "Annuler"
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["e2a1bb9cf9450bc7d649e2309b597430fecb0728c84ddd81017ae02b525d18b9",
+# "contextual:5e6c87798108972f0e8fd31434a91b79c33975b7b8502cb143021b0a25f9790c"]]
+#: src/controls/AgendaDialogs.qml:2005 src/controls/AgendaDialogs.qml:2513
+msgid "1 hour before"
+msgstr "1 heure avant"
 
-#: src/controls/main.qml:28
-#, kde-format
-msgid "Create"
-msgstr "Créer"
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["f541c7d3397c4d0fab875e5bc4e81ff8346c540879abdd105e5ce0eade45a579",
+# "contextual:4b59bb219e639412130cd1a395e896f974cbb2d00683c3bf00e25e0a487939fe"]]
+#: src/controls/AgendaDialogs.qml:1324
+msgid "10 Minutes Before"
+msgstr "10 minutes avant"
 
-#: src/controls/main.qml:92
-#, kde-format
-msgid "Settings"
-msgstr "Configuration"
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["f541c7d3397c4d0fab875e5bc4e81ff8346c540879abdd105e5ce0eade45a579",
+# "contextual:5e6c87798108972f0e8fd31434a91b79c33975b7b8502cb143021b0a25f9790c"]]
+#: src/controls/AgendaDialogs.qml:2005 src/controls/AgendaDialogs.qml:2513
+msgid "10 minutes before"
+msgstr "10 minutes avant"
 
-#: src/controls/main.qml:98
-#, kde-format
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["647d92b741d525ba60f48088d3d4662beb1ca8a95e401c32a2f4c0d4adbd90df",
+# "contextual:4b59bb219e639412130cd1a395e896f974cbb2d00683c3bf00e25e0a487939fe"]]
+#: src/controls/AgendaDialogs.qml:1324
+msgid "15 Minutes Before"
+msgstr "15 minutes avant"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["647d92b741d525ba60f48088d3d4662beb1ca8a95e401c32a2f4c0d4adbd90df",
+# "contextual:5e6c87798108972f0e8fd31434a91b79c33975b7b8502cb143021b0a25f9790c"]]
+#: src/controls/AgendaDialogs.qml:2005 src/controls/AgendaDialogs.qml:2513
+msgid "15 minutes before"
+msgstr "15 minutes avant"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["7d10ee4642497b62f45a7a4c151d31d30745f6ee2e34621e1352bfd32639d9ba",
+# "contextual:4b59bb219e639412130cd1a395e896f974cbb2d00683c3bf00e25e0a487939fe"]]
+#: src/controls/AgendaDialogs.qml:1324
+msgid "30 Minutes Before"
+msgstr "30 minutes avant"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["772c3d6b4720983bef9e4ed6fb178335a3a540bed3b805b873befc0d06e3ac9b",
+# "contextual:5e6c87798108972f0e8fd31434a91b79c33975b7b8502cb143021b0a25f9790c"]]
+#: src/controls/AgendaDialogs.qml:2005 src/controls/AgendaDialogs.qml:2513
+msgid "30 minutes before"
+msgstr "5 minutes avant"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["67c089c368aa71af9e21e9dcaa0f1d3b732fe79e7e431ba5933749de6fc8c37a",
+# "contextual:4b59bb219e639412130cd1a395e896f974cbb2d00683c3bf00e25e0a487939fe"]]
+#: src/controls/AgendaDialogs.qml:1324
+msgid "5 Minutes Before"
+msgstr "A calendar with this name already exists."
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["9e62fa9e584f920d3416c874eee2a4a799b38cf0886cca53f337afd415158769",
+# "contextual:5e6c87798108972f0e8fd31434a91b79c33975b7b8502cb143021b0a25f9790c"]]
+#: src/controls/AgendaDialogs.qml:2005 src/controls/AgendaDialogs.qml:2513
+msgid "5 minutes before"
+msgstr "Access token used to authenticate with the server."
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["32d9049e5b42ad2878ed06bc6a443dfe1553ce18ab78ec1557c9eff61cc7e2a3",
+# "contextual:84f52c50462b81dc2bb8480d37a043d93df421a8215094c97b83f252d5e6aed0"]]
+#: src/controls/AgendaDialogs.qml:535
+msgid "A calendar with this name already exists."
+msgstr "Add CalDAV account"
+
+#: src/controls/main.qml:376
 msgid "About"
 msgstr "À propos"
 
-#: src/controls/main.qml:119
-#, kde-format
-msgid "Empty!"
-msgstr "Vide !"
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["835d74f909103585c87ac13b5bffe5a407b1850f971de212720face86c2816f6",
+# "contextual:aa552f74c5f7987dfb44643984bb861a4cecd6ee23591aa10419056e662de27e"]]
+#: src/controls/AgendaDialogs.qml:744
+msgid "Access token used to authenticate with the server."
+msgstr "Add Event"
 
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["3a4b34039a039d608a904b40c57ba4698ed7b670f4d597c95d60afbdf1093a25",
+# "contextual:20fa47d836cc22ef8dbbc341b2d0303cfd2bb1301dd9f10f013d64206510662e"]]
+#: src/controls/CalendarSidebar.qml:401
+msgid "Accounts"
+msgstr "Comptes"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["5c92dffa7208eb0946db714610c4a831759ab3a89aab64bcf6d0bd30085efd1a",
+# "contextual:525909c2c0590267b14ba1d5ba461a62d427ddc4ee065bd3ac6249ba7e869998"]]
+#: src/controls/AgendaDialogs.qml:1044
+msgid "Add CalDAV account"
+msgstr "30 Minutes Before"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["717e22e145ef5dfe4a61d5555c1ee964649fc5accc68cfc261dc048b12267d89",
+# "contextual:e9cbcce4f0da0f3c25c6f84244f94363ab11889f325497ee8b9279cbe3b3ce73"]]
+#: src/controls/AgendaDialogs.qml:1325
+msgid "Add Event"
+msgstr "5 Minutes Before"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["3dfc1ee503260a27194b340f4404fe162381cc00a7f04ea9d54b1c0855b17909",
+# "contextual:d0d3e73b7ff9cb3eaba3226d452a80e51b0a4c667e48f828ff82a830edcf61d3"]]
+#: src/controls/AgendaDialogs.qml:1736
+msgid "Add Guest"
+msgstr "Ajouter un invité"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["dba36e520d9245261726f31ef7c4434064d1e945fbec03d4833ceb7fd46d9e6f",
+# "contextual:5aee90e69e264adec36920521aa379b04217fa4974589e4a4be2aadf731fa0c2"]]
+#: src/controls/AgendaDialogs.qml:1763
+msgid "Add Guests"
+msgstr "Ajouter des participants principaux"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["ae33d1e331ef45ad534a575043b655bddf640dfad201eca1550d55625f4efa83",
+# "contextual:f502111f81dac6e5707fead6530009076cc52fcbabd54deb1367c9f7b85e0383"]]
+#: src/controls/AgendaDialogs.qml:1218
+msgid "Add principal"
+msgstr "Ajouter un rappel"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["a4c6adec99c7d2329f2b08b7bdb61faface243085b61261e1f3889d1e0b9160c",
+# "contextual:491600d2499d2c53b05985db0b793b1be10ff066461c7de700bb3618f623dc5b"]]
+#: src/controls/AgendaDialogs.qml:2058 src/controls/AgendaDialogs.qml:2566
+msgid "Add reminder"
+msgstr "Adresse du serveur de calendrier CalDAV"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["79d7a92d9d47bc78d67d4585d2fcbb61aaad8b034f0732d83fe7c12afaa2d6f2",
+# "contextual:5ad8aea5eac2d66baa64d0b17b1b15b63aac79e94935ae47b41b2dc7dc90170b"]]
+#: src/controls/AgendaDialogs.qml:683
+msgid "Address of the CalDAV calendar server."
+msgstr "Adresse utilisée pour échanger les jetons d'autorisation"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["fe6f0777301251c2b834a20c0eb54a0d65308378b0412decc9046c6a99c539fd",
+# "contextual:79e2cdd91ec57d576326d3cc614d0c28a27e4b87f908d13b72984fdba8703c81"]]
+#: src/controls/AgendaDialogs.qml:787
+msgid "Address used to exchange authorization tokens."
+msgstr "Adresse utilisée pour démarrer l'autorisation auprès du fournisseur"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["2fadca6be3ae1fce12bbc93b44b2f6df8a5db5765127eb7df5fa4f8bfdf102ca",
+# "contextual:66c288c0c341b4adb129d6ab23f6635038aff05c6899b2c88d03e007b6ff7848"]]
+#: src/controls/AgendaDialogs.qml:768
+msgid "Address used to start provider authorization."
+msgstr "Après les occurrences"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["c75f2bba5e23311b9d059b75ef8b6b323ead5d79a3bc045e966bd94cd308ee11",
+# "contextual:53241b5ca117438461adf7416ce28512fe30e35cd4a677974dd13040c6dd146e"]]
+#: src/controls/AgendaDialogs.qml:1890
+msgid "After occurrences"
+msgstr "Le jour même"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["0fdf485f5bfd3762467100246df7a6ce45c3aa687c1645276e6e87240aa37199",
+# "contextual:79e8264dba84405ca5d6a31c9706c0c138985cd9bc80b364cd918d8314450361"]]
+#: src/code/main.cpp:37 src/controls/AgendaView.qml:48
+#: src/controls/CalendarSidebar.qml:32 src/controls/main.qml:18
+#: src/controls/main.qml:40
+msgid "Agenda"
+msgstr "Agenda"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["a0c9ab274df09d01f1c63964565b92c53acf06a9dd3f1f25cd50b934cc09e60d",
+# "contextual:dec409699febad71d97e776f1c59cc67321237f5225b4cf30515d94344be1a29"]]
+#: src/controls/AgendaDialogs.qml:64 src/controls/AgendaDialogs.qml:1471
+#: src/controls/AgendaDialogs.qml:2408 src/controls/AgendaView.qml:106
+#: src/controls/MonthView.qml:84
+msgid "All day"
+msgstr "Toute la journée"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["a5cccbcead7dcd65375ec6ea6ec28e3cd59af94417bbbee3276764c5d60ae5e9",
+# "contextual:c7a2e6738a38bf63e5139e334889e700da897148459c135f7c96b9218706c156"]]
+#: src/controls/AgendaDialogs.qml:23
+msgid "Amber"
+msgstr "Amber"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["dfed239870a1751004775f63cd7e74f972e6e39e465dcf43c27d6f3e877c54ae",
+# "contextual:cd65c5ae4a0b57b43027059becd17680194c7bbe08378c56e19700e18e3c005b"]]
+#: src/controls/AgendaDialogs.qml:1990 src/controls/AgendaDialogs.qml:2498
+msgid "At a specific time"
+msgstr "À une heure spécifique"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["0e27279b3302db0448a2acf5d923ffb09b75270c2e957bfb93f54815d2146aa4",
+# "contextual:a3d78c64b5eaf8913703b8d0863a9e4ab319d950dd38ee344c1e32f4e610c8a2"]]
+#: src/controls/AgendaDialogs.qml:1675
+msgid "Attendees"
+msgstr "Participants"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["e69f85a59a9e2149aaf51580053fe7564ac549d66a2312c8348d7af4a6e3abc2",
+# "contextual:e34b7f8c532074e3f10fcb12699dc7b143fcb4b614f864c4d7d2bc5063379cae"]]
+#: src/controls/AgendaDialogs.qml:703
+msgid "Authentication"
+msgstr "Authentification"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["13e6f233e742ee2a57a423e06c21f0d081ebe72459ce648fdc6120ed84e85f61",
+# "contextual:6f13522869bf37ea29e3a3a66214ed47bd42f50ed0b5b1df46c99088c75a9cea"]]
+#: src/controls/AgendaDialogs.qml:865
+msgid "Authorization"
+msgstr "Autorisation"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["5186e6aafc487157f50fa75c0f71d8e2189a4b121036fa57e754969aaa66c2c9",
+# "contextual:dae088c60ebd09b0ec816f434cd4fc2edf0d2cea93df103b4269b918972917c7"]]
+#: src/controls/AgendaDialogs.qml:1248
+msgid "Authorization completed. Save the account to continue."
+msgstr "Autorisation terminée. Enregistrez votre compte pour continuer."
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["94542bd1874c6fda502a86775bd5a1ec7901e4fc8c11d28c05b6564ad495c09a",
+# "contextual:b169c869e340d253c07f90a44b2b4aa99ca037fd9c6fe0a471507848af94b9d7"]]
+#: src/controls/AgendaDialogs.qml:877
+msgid "Authorization started in the web browser."
+msgstr "L'autorisation a commencé dans le navigateur web."
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["46ee15bae48028cdbaaa813c6c25f49c5027fe3e59f5d038b06be82d21a818fb",
+# "contextual:4c771a91926ccd9c8ef9b25e905a737503ac8a667ee4c60b685d584caa397a37"]]
+#: src/controls/AgendaDialogs.qml:873
+msgid "Authorize with provider"
+msgstr "Autoriser avec le fournisseur"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["89bd8db002892255b5b53ef1b23a57d6dadbd172758a338e60c4bee242d9ac32",
+# "contextual:79c84d9505c88978a02732325abed5f5f908a65aaf97eb9fd6075eddc540d360"]]
+#: src/controls/AgendaDialogs.qml:160
+msgid "Auto"
+msgstr "Automatique"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["4cbb2a538879fcbb7a6fada4e5d5ea4462a36a805b91933a69644a72fdd74c4d",
+# "contextual:c83f5b673b4d11f9af2f9fa43f7df2bcb47242ad67108f14eee097fd5740f2d2"]]
+#: src/controls/AgendaDialogs.qml:1990
+msgid "Before event"
+msgstr "Avant l'événement"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["7b13d56865c7e34423d8feb72c6c5aeea38a2b3e60e96458448fb06654c6fdcd",
+# "contextual:cd65c5ae4a0b57b43027059becd17680194c7bbe08378c56e19700e18e3c005b"]]
+#: src/controls/AgendaDialogs.qml:2498
+msgid "Before task"
+msgstr "Avant la tâche"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["573a30914f3e3150106ca617db88d2864194b1e17e397e74932571566975fc51",
+# "contextual:541550554c19fb8b909c6329cd677fec0b3933aac30495b06f61acaab8c6cca0"]]
+#: src/controls/AgendaDialogs.qml:21
+msgid "Blue"
+msgstr "Bleu"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["2719cdfc2132cae116f10d2d64e35a4e2596a1ec0b62c4d792fd05ab0046d296",
+# "contextual:2bb4b04c8222fa999d63433cbd2b375030dc575b63a363488e620a4362f2082c"]]
+#: src/controls/MonthView.qml:45
+msgid "Browse dates and events for this month."
+msgstr "Affichez les dates et événements de ce mois."
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["02bfbf5cc71ec07f8f1c827a4a1909fb7e4f19b3a39fb78c389b9132ef14c920",
+# "contextual:7947a9c793cf60fdf9e4308e15660272a27cafcf03b30783d004f32ac58e95d5"]]
+#: src/controls/YearView.qml:25
+msgid "Browse the months and select a date."
+msgstr "Parcourez les mois et sélectionnez une date."
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["6836bb63e1cd7bfeda990cdda21230263e6268b0a221faf47ff1ddd6a64e7fe2",
+# "contextual:ca81294e4b98157a45f1341cca0c95079c78951293b50003b9a76e54f212de6f"]]
+#: src/controls/AgendaDialogs.qml:639
+msgid "CalDAV Account"
+msgstr "Compte CalDAV"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["cd16faca86deb433c66910fb6ce05aada46d8b7ba23b228a2ca1ba34f180a649",
+# "contextual:d0d3e8ac1d15cd8b8ba2060f588ce44ffbc088811bbbb50c800dcbf6d47cdc97"]]
+#: src/controls/AgendaDialogs.qml:979
+msgid "CalDAV accounts"
+msgstr "Comptes CalDAV"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["b65d9008e899b623f856565410108f289f8ee03e26e09f45487e154963f008a5",
+# "contextual:2035b2509c29cd282b54ed1293a220bad49212a448fde984aab16a1bc37f5d3d"]]
+#: src/controls/AgendaDialogs.qml:1557 src/controls/AgendaDialogs.qml:2318
+msgid "Calendar"
+msgstr "Calendrier"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["7ea878b2d8ccea63552f85e4e1d88c286e15d7a1bc50c77ef4193b401eb3515d",
+# "contextual:b21d418232f5d2545b8a87e12a312eca3e223eb06da12d9ec40cc1e32406a72c"]]
+#: src/controls/AgendaDialogs.qml:1115
+msgid "Calendar Permissions"
+msgstr "Droits de calendrier"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["7cb8a0f1ff2afdac50d89f2d44f511a53330f5b26c0d257434a9e08b7de31f7d",
+# "contextual:102e3d7b243937c3399a26023cb3e9c0a2da7468ead516671931e494d864ce46"]]
+#: src/controls/AgendaDialogs.qml:1273
+msgid "Calendar Sync Conflict"
+msgstr "Conflit de synchronisation du calendrier"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["d9b72b4b4adfd5550bb2142626be713b11e2b8062a1abcbe9a795a583775f4bf",
+# "contextual:4eca2109514025b09c630f3b02d653cc9058c43a1f56fee7d935549d1c923539"]]
+#: src/controls/AgendaDialogs.qml:682
+msgid "Calendar URL"
+msgstr "URL du calendrier CalDAV"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["71b00e629e2b1c867ccda2e341f6c06e7a6b953949c83f3e1a633923dc2fce63",
+# "contextual:a98e76d557276397200affdcb0d0bd0fda4a8330502c5b9d940f095b3455027c"]]
+#: src/controls/CalendarSidebar.qml:331
+msgid "Calendars"
+msgstr "Calendriers"
+
+#: src/controls/AgendaDialogs.qml:319 src/controls/AgendaDialogs.qml:1144
+#: src/controls/AgendaDialogs.qml:1389 src/controls/AgendaDialogs.qml:1750
+#: src/controls/AgendaDialogs.qml:2270 src/controls/CalendarSidebar.qml:144
+msgid "Cancel"
+msgstr "Annuler"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["2029e3185c8b026721502d3609da69c7ce7e7d64dae4d4b2b9189ea1633fd633",
+# "contextual:fefaca8c053c15e642c2edba947f0721270818c22a62c921f326bd0cc140c2e6"]]
+#: src/controls/AgendaDialogs.qml:1697
+msgid "Chairperson"
+msgstr "Président"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["46ca47238abbaa2f846cd86eb15903abb71ad5f5fda1ac7358a9a0bcbf965ca8",
+# "contextual:6f86ec1f8724b2faae59b9b935453b85456f8fda3e28d183b0fc96d7c18d948d"]]
+#: src/controls/CalendarSidebar.qml:114
+msgid "Choose a preset or enter a custom color to identify this calendar."
+msgstr ""
+"Choisissez une préférence ou entrez une couleur personnalisée pour "
+"identifier ce calendrier."
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["cb985a0770691b68de61eec56c089fabd23263b53e11a68c3d3f3d6840947b01",
+# "contextual:673b7a435f1fecc4bdb27273477c257a3ed9f7897b5e65348fb516948fd0170a"]]
+#: src/controls/AgendaDialogs.qml:569
+msgid "Choose a preset to identify this calendar."
+msgstr "Choisissez un préréglage pour identifier ce calendrier"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["3ef0ac85954ecfeb50c50544b322df9b78aa429a50161ba6468c798dad8534e4",
+# "contextual:77b89bd117f75e3a8c3e1fc631ec2d9a2c7332964e6bc0adc92adab40fae67c6"]]
+#: src/controls/AgendaDialogs.qml:704
+msgid "Choose how to authenticate with the server."
+msgstr "Choisissez la manière de vous authentifier sur le serveur"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["0ebd25a341eadf08648721ee9bb9c672ff33fc82b54a6e5aae88b401e3745dd5",
+# "contextual:b1e0ea92b36cc94d0df08ad5de09c5d1f4e6ddf5ac01ce3dc8fa7aff31dc71b9"]]
+#: src/controls/AgendaDialogs.qml:2104
+msgid "City"
+msgstr "Ville"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["cb9420669d796644a3f794aa670b1fa001d10ed1d07261fec51b34bb44954a8e",
+# "contextual:6109c3f1bd8a3f6ef524071ca01c721a378a0c833c6b62df4885c97d6d714afa"]]
+#: src/controls/AgendaDialogs.qml:2400
+msgid "Clear due date"
+msgstr "Effacer la date d'échéance"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["f3736f2f05c17caa9f72babde53c737965b934aaf49752fa07422816d21618a1",
+# "contextual:ec70453579b44671c2c9289db106102b0768b38aceebacbb9a35743a2b91f318"]]
+#: src/controls/AgendaDialogs.qml:2370
+msgid "Clear start date"
+msgstr "Effacer la date de début"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["af10629fce2d7406f07b97f38a64b2ae3101e292c91a72dfcd076142ba2d874e",
+# "contextual:72311cf89790e0f97fc0046f6694964d6aa14367dc7c269432a1170e80d827c3"]]
+#: src/controls/AgendaDialogs.qml:806
+msgid "Client identifier registered with the provider."
+msgstr "Identifiant du client enregistré auprès du fournisseur"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["94dda2e5eabb05a6b25caecc3049b68187c5383b3879609d82db813ad4d33609",
+# "contextual:d4232735dbdde76f44e648f39cc845fcd9eb69d762802c152e933cac3c6f5719"]]
+#: src/controls/main.qml:339
+msgid "Close search"
+msgstr "Fermer la recherche"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["4550720a1879721ccdadfb6a201afeaa617faba03d91754a08269fcd95c70f1b",
+# "contextual:27d6cf754aa3a7755e04d4d03f1ee3fa8e99211bb52db31e5e8aa93a50e5ef0b"]]
+#: src/controls/AgendaDialogs.qml:568 src/controls/AgendaDialogs.qml:1576
+#: src/controls/AgendaDialogs.qml:2337 src/controls/CalendarSidebar.qml:113
+msgid "Color"
+msgstr "Couleur"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["f28acc85bfcb0e7da15bfe19070aceb61e8d1730237370ff0d21cf6563928192",
+# "contextual:0704b22ac340b0b8f362a088267eddeaa8120dd6fda98c70171aff2e57af5639"]]
+#: src/controls/AgendaDialogs.qml:109 src/controls/AgendaDialogs.qml:2591
+msgid "Completed"
+msgstr "Terminé"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["b887b4f7257c2d2fa9a3176e96637e433bf0c333c3308aa5bde3648a332116d4",
+# "contextual:2cf145da91d2f6860b4e1d6482a401f760cf98ac2e9312ebd765c898fa8df927"]]
+#: src/controls/AgendaDialogs.qml:1642
+msgid "Configure additional event options."
+msgstr "Configurer d'autres options d'événement"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["30a8b7846961bb6395e2739897db801f50d02c72c0ffea10595fdd01718757be",
+# "contextual:da935c76e689d774d2137fc30924abfa2875af741f8784d3217b2c40aa3640f3"]]
+#: src/controls/AgendaDialogs.qml:1663
+msgid "Confirmed"
+msgstr "Confirmer"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["2a10feebacc015831e700a9fe80bb9d4e291c46ecaa151c4fe80f9c95119ca1d",
+# "contextual:4735cf436f9e51a054b2ed0cfce37e066d856323ac976023b638a93c64492873"]]
+#: src/controls/AgendaDialogs.qml:644
+msgid "Connect"
+msgstr "Connecter"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["daef9ef8bcfc14f921b89feec853a2fe8cab0095308d18041b5453d9761e124b",
+# "contextual:448cbf82c5892cdbae76322b89a531bfa7fd6528fafd1e26d2ca67c7d9ca4e84"]]
+#: src/controls/AgendaDialogs.qml:364
+msgid "Connect iCal Subscription"
+msgstr "Connecter une abonnement iCal"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["56ac628a2f10b3b0ac611cc5adc8d9b497c78d6f771a343d1d6d5407bb1e92dd",
+# "contextual:3ed5e46aad0129e27e53b35b506b54ff8b8c1c6e4df57af04d0b549bab38f2ae"]]
+#: src/controls/AgendaDialogs.qml:27
+msgid "Coral"
+msgstr "Coral"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["df47332ea44ed9b9bbf5d3e66a909d499392dce83b5e1f2966007a734193f8b1",
+# "contextual:52b631c64d0ba978a9b2a9c81e779a15535517a41fcb341b470b92770d6cc5b1"]]
+#: src/controls/AgendaDialogs.qml:890
+msgid "Could not save the account"
+msgstr "Impossible de sauver le compte"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["805cf0d92636936027f864e627dd1a002ca7da5cdd55f83ca884ce85396378c6",
+# "contextual:24c05457fcca9480a7ffc3827500b5e5b869992f88bf6211a2bf23df73313aeb"]]
+#: src/controls/AgendaDialogs.qml:674
+msgid "Could not save the account. Check the URL and system keyring."
+msgstr ""
+"Il n’a pas été possible de sauvegarder le compte. Vérifiez l’URL et le "
+"porte-clés système."
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["e14871986c1df94027bbba420bd40ba925fe9b944fa69fa20889b86e0a70c9f5",
+# "contextual:ba86ac010ef0f5304b4965dee2dde9c2871d94c613a62da4447f6e1f5baa7d29"]]
+#: src/controls/CalendarSidebar.qml:87
+msgid ""
+"Could not save the calendar. Use a unique, non-empty name and a valid color."
+msgstr ""
+"Il n’a pas été possible de sauver le calendrier. Utilisez un nom unique et "
+"non vide ainsi qu’une couleur valide."
+
+#: src/controls/AgendaDialogs.qml:513 src/controls/AgendaDialogs.qml:1409
+msgid "Create"
+msgstr "Créer"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["274a1ae743cbd764d1bfe62d068431f8d1cd4e05ad22172d5d772468950e4963",
+# "contextual:e7abd71ab519728d891974bfeb0044cee92d18bd31a3d1545890144d5670659f"]]
+#: src/controls/TasksView.qml:36
+msgid "Create a task to keep track of things to do."
+msgstr "Créez une tâche pour suivre vos obligations."
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["39d1b4e39a2eece2144267a4d6bf330e3b53dedb858e7e9a7899d7040288ae0f",
+# "contextual:b7dad6d7c6708330b05aa8a321c8315544c7aa595450edf7ec86f0a0f7effa5c"]]
+#: src/controls/AgendaView.qml:67
+msgid "Create an event to see it in your schedule."
+msgstr "Créez un événement pour le voir dans votre calendrier."
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["502e6ba2e5ca9d7927758b95c3ebbfa093fd03bdd770e695ee28cd834dd47d58",
+# "contextual:673e8f32f3219c945e48ec061f200a5b3d55b3615eea0678f214a3c9d4f0b9bf"]]
+#: src/controls/AgendaDialogs.qml:2276
+msgid "Create task"
+msgstr "Créer une tâche"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["494ca78f7374e46fb2de9ad9f2dbd4aaae89b50b2ca044177a1566a59e06627e",
+# "contextual:4b59bb219e639412130cd1a395e896f974cbb2d00683c3bf00e25e0a487939fe"]]
+#: src/controls/AgendaDialogs.qml:1324
+msgid "Custom"
+msgstr "Custom"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["1bb2c4680ced1f11b84b62e855b8621ee9ba5925913f5fd56921bfa4db620d25",
+# "contextual:0e37e9899eba55ca72b4602611f8fa4aba38321e3e05f9a9c2b415738c31daee"]]
+#: src/controls/AgendaDialogs.qml:588 src/controls/CalendarSidebar.qml:130
+msgid "Custom color"
+msgstr "Couleur personnalisée"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["b36c2611dcdfa190ede846948d9aba8f39581de0177cbd98586506019f979b75",
+# "contextual:94f9dc3e9d81fee7b3d0ec1301ad26d80e93d2f3cfe02c9bea9dd436dbaddcf5"]]
+#: src/controls/AgendaDialogs.qml:1791
+msgid "Daily"
+msgstr "Daily"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["b134aabee00369a574a8e580e3eff2b89bff6557b6408e7e62b70f03050e717a",
+# "contextual:ed8229aa558eacf58df41b81157996483a44accfbc79b00f8550f43b7eece0c1"]]
+#: src/controls/AgendaDialogs.qml:1529
+msgid "Date end"
+msgstr "Date de fin"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["980472432f98cd89da5560ad5ea92747832727f21fb555f277b3570fb54e9dd9",
+# "contextual:f16ac34634f8a3900b93eefa4034572cea7ce7b9590fe6d289e664962e20971a"]]
+#: src/controls/AgendaDialogs.qml:1505
+msgid "Date start"
+msgstr "Date de début"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["3eb0f64015faca7bcca75c4fb495b992445f36e06c776a9b4a6cf1db92d393a0",
+# "contextual:c639a87bafbb17959a076f9fdd7a724c50201bd486f347fa2232870499c6e878"]]
+#: src/controls/CalendarSidebar.qml:32
+msgid "Day"
+msgstr "Jour"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["5fe28b2fb927b0a77b881a2d47d8e9b7483d82c7a8f9118f4abb77957fafe234",
+# "contextual:54ce032d205e811c120606e2a66d36ab144c2cca9922957491796f5f89ba6645"]]
+#: src/controls/AgendaDialogs.qml:1831
+msgid "Day of month"
+msgstr "Jour du mois"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["291b4fc834dc08c6476873f6c062a43e3abb8d36220207002baf0a65490a3762",
+# "contextual:70cc18cfb1b9f2bc01650e7922f2b0df36ae02c8984d02c0afe3d55196f6442a"]]
+#: src/controls/AgendaDialogs.qml:20
+msgid "Default"
+msgstr "Par défaut"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["5e5d0216ce0b5b9ef8c015800730294a0ae3fb3f153f3015423b908dbe579d63",
+# "contextual:173e8648a43ab7738bc3d560c1a6161a85c5f941d3b4a1f70010a72e26451373"]]
+#: src/controls/AgendaDialogs.qml:1395 src/controls/AgendaDialogs.qml:2204
+#: src/controls/AgendaDialogs.qml:2621 src/controls/AgendaDialogs.qml:2770
+#: src/controls/CalendarSidebar.qml:270
+msgid "Delete"
+msgstr "Supprimer"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["f84410e11ea66f3787849419da9d0002552ada178030575b8317a046bd16b6e8",
+# "contextual:370503d9f4bb8cb38ca2d883fdc513665f3a58b2b0066f547a15302e51b9eaa3"]]
+#: src/controls/CalendarSidebar.qml:217 src/controls/CalendarSidebar.qml:264
+msgid "Delete Calendar"
+msgstr "Supprimer le calendrier"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["8ec184141013476e730fc0b96b585444857066ef40d93c5d3f3d475e8901d351",
+# "contextual:6e405be985c03de41a42d4524e93f2503117813ddd3d68279914008b4b5f6f0b"]]
+#: src/controls/AgendaDialogs.qml:2764
+msgid "Delete Event"
+msgstr "Supprimer l'événement"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["4ea313123ff6291a357f5aff63f3367b6c33e0bcdea01b211f6cbf9b91db06fb",
+# "contextual:566b92d14739e5f3facbdc52456e0af536414bd8bb870acbb380424e1ea05118"]]
+#: src/controls/AgendaDialogs.qml:2621
+msgid "Delete Series…"
+msgstr "Supprimer la série…"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["fab5ccb20ba5cbbc68095059963f66d403e8a6d25a97aaacb7d9d600904b13cc",
+# "contextual:6e405be985c03de41a42d4524e93f2503117813ddd3d68279914008b4b5f6f0b"]]
+#: src/controls/AgendaDialogs.qml:2681 src/controls/AgendaDialogs.qml:2764
+msgid "Delete Task"
+msgstr "Supprimer la tâche"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["55824506c74d9f956320924443924f6a27a4484b2deb6d6f23d89796f4e8c990",
+# "contextual:566b92d14739e5f3facbdc52456e0af536414bd8bb870acbb380424e1ea05118"]]
+#: src/controls/AgendaDialogs.qml:2621
+msgid "Delete This Occurrence…"
+msgstr "Supprimer cette occurrence…"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["9439bc8e9eb003689406b11f6b72ad5595f6813fba706a8692dd1a45b45140a5",
+# "contextual:804f920981e67b2355b09493901b52c0e87fe4dd46c2dd8f91013511b32c830e"]]
+#: src/controls/CalendarSidebar.qml:265
+msgid "Delete “%1” and its events? This action cannot be undone."
+msgstr ""
+"Supprimer « %1 » et ses événements ? Cette action ne peut pas être annulée."
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["526e0087cc3f254d9f86f6c7d8e23d954c4dfda2b312efc29194ae8a860106ba",
+# "contextual:ca0e06a2382edc44ddd5ffee0792275a5b3a27d40540c8b73b5b9a3a23f8bfc9"]]
+#: src/controls/AgendaDialogs.qml:1633
+msgid "Description"
+msgstr "Description"
+
+#: src/code/main.cpp:44 src/code/main.cpp:45
+msgid "Developer"
+msgstr "Développeur"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["39a09746d509174014dbe0298cd22921aa5a18b9e665c4aa1c6c2d9b843d77a7",
+# "contextual:54f0ae531d476d8f2a386dfbef624410ca21289b47b0575e8b62f3082e01a38e"]]
+#: src/controls/AgendaDialogs.qml:407
+msgid "Display name (optional)"
+msgstr "Nom d'affichage (optionnel)"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["d7669b59e98898ff03018ac0326b3733c1e4849c6d2ead0b63151186c5ed0f41",
+# "contextual:94f9dc3e9d81fee7b3d0ec1301ad26d80e93d2f3cfe02c9bea9dd436dbaddcf5"]]
+#: src/controls/AgendaDialogs.qml:1791
+msgid "Does not repeat"
+msgstr "Ne se répète pas"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["9071738f145962a67ca1f1db834560031606ced93aa9161f48c493afe31d0a7c",
+# "contextual:0baa1f97aa51c2ddd90d4bcfc25468385fb507a4597d1aeb04786e2bb37fefd6"]]
+#: src/controls/AgendaDialogs.qml:104
+msgid "Due"
+msgstr "Due"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["e94c69ad6ed8c8078cae47ca43060d9d27ed9836b0aab18e8057f324e4eac6bf",
+# "contextual:03ff13810ef3c20300f571688382f26b9955544d8fb1bd2953607a336a7cacbd"]]
+#: src/controls/AgendaDialogs.qml:2385
+msgid "Due date"
+msgstr "Date d'échéance"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["71ca717b8c42cf6f8aee7fd849028882facf9c361568a5c75d57f3a6bb6a18d1",
+# "contextual:7909883b0b6e5372860af13a0f8dd38a88b3d96f20ddbe255c54ee0a79ae0f50"]]
+#: src/controls/AgendaDialogs.qml:2436
+msgid "Due time"
+msgstr "Heure d'échéance"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["1915995d4b16bd0582c0c6182c326a70e1c6ae9676e056b9143863a0d52f7fbf",
+# "contextual:cf5fc7cabd54713cfc59b997d9140230bf40954d1a0d312f6562c5dcded3e585"]]
+#: src/controls/AgendaDialogs.qml:2700
+msgid "Edit Account"
+msgstr "Edit Account"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["bf95bb335d6ce805ee3a2a804f4057869ecb9224da391618b3b6fd790edfdd3f",
+# "contextual:a643743473948211b9c5b4818858d22954855d27fa0e1d6181d338e8753d605a"]]
+#: src/controls/CalendarSidebar.qml:67 src/controls/CalendarSidebar.qml:177
+msgid "Edit Calendar"
+msgstr "Modifier le calendrier"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["98057916eba6caf0e59e9c64289b2f73cb986b52fb1af412fec88dff88fa10aa",
+# "contextual:be3c26d88580c46195a8938d727fa47dd4f89157e2480aa25e75564db4e6e613"]]
+#: src/controls/AgendaDialogs.qml:1325 src/controls/AgendaDialogs.qml:2608
+msgid "Edit Event"
+msgstr "Edit Event"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["aa4157d2eeabd9522c1d66647bd5d2175890ca31241abf1b250ac95de1b6eeff",
+# "contextual:bc5c714faef29349c97f6975e4485b34e799294103d0be59dbddfa8b51977e59"]]
+#: src/controls/AgendaDialogs.qml:2235 src/controls/AgendaDialogs.qml:2664
+msgid "Edit Task"
+msgstr "Editer de tâche"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["7a4106e38097e9de814695b36b5856e7fb69f4cbe4fa5c1197ee36eadff65885",
+# "contextual:a1bf96588ebf5424e156afa4b87f687f49429ab761910eb2c07f35583cf22276"]]
+#: src/controls/AgendaDialogs.qml:2205
+msgid "Edit event"
+msgstr "Editer l'événement"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["6dd6b16c1c6c1aa17ce664f8dac37ac1714b8ff40d8ee5970dbb08f56ceefe60",
+# "contextual:37e4302ddf0ff12092f3235ac7af7a5750d4b957f4aced27a68fcd8f8e93f944"]]
+#: src/controls/AgendaDialogs.qml:2167
+msgid "Edit task"
+msgstr "Editer une tâche"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["2550d962e536e7c0889f563a957c5389c97aa7507881efe2b754769b814d8256",
+# "contextual:84fa31a6f1000f4271d0d0be935a6c0630fe3134a16a193fc0c702afc33f977e"]]
+#: src/controls/AgendaDialogs.qml:1724
+msgid "Email"
+msgstr "E-mail"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["eb2ea77da1b1c2458638003253ef93e96769511c271572a8a721bd798096831d",
+# "contextual:48ef978388035a39b904cec7241d2fa30f5e56ffc71742caeef15ae0eedbd591"]]
+#: src/controls/AgendaDialogs.qml:395 src/controls/AgendaDialogs.qml:690
+msgid "Enter a calendar URL."
+msgstr "Saisissez une URL de calendrier"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["69e480b8dc9b3e59add75b9cf63da1e34daa790c4d95fe8454aca2eb2c6040b0",
+# "contextual:2e867dc7615e66acbbf4496bedd7ac108709836a91544a61b49e3c7328a32ffa"]]
+#: src/controls/CalendarSidebar.qml:131
+msgid "Enter a color in #RRGGBB format."
+msgstr "Sélectionnez une couleur au format #RRGGBB."
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["1ade7f723f5dadf373063c7a22f9f44131289353f59b872a7b1b4258ddb3dc00",
+# "contextual:6dcdea248f8d4c2371c70badf0ad4fb7fdc0e0873e55846003459425e6919ad1"]]
+#: src/controls/AgendaDialogs.qml:548
+msgid "Enter a unique name for this calendar."
+msgstr "Saisissez un nom unique pour ce calendrier"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["dfb1b310bd9c6292d7ef3c80f77badeef70af636973e188d8a17dd84b422153d",
+# "contextual:cdfe07290e5cf916295d3a12b3f1ddacd6d59905d230677ab7ed039db1a47c89"]]
+#: src/controls/AgendaDialogs.qml:589
+msgid "Enter any color in #RRGGBB format instead of a preset."
+msgstr "Saisissez une couleur sous le format #RRGGBB"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["ab05c06818c3267ef653981bf4f354790ee167572056a7f38c8f324219861b40",
+# "contextual:e7a4e60e13d878b28656dde48e6253714b77fa94bf179c95cd4b398656853a25"]]
+#: src/controls/AgendaDialogs.qml:757
+msgid "Enter the account password"
+msgstr "Saisissez le mot de passe de votre compte"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["dce9d5cbabdbc3efa18d728c085a60b7b40201da7921f52ead571df178bd8939",
+# "contextual:7e5422362d7514a08c5710fd460824227206df67282bc843851bebda407f6b6f"]]
+#: src/controls/AgendaDialogs.qml:754
+msgid "Enter the account password."
+msgstr "Saisissez le mot de passe de votre compte."
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["d9bbbb8808fcb70842cb80c7b84753303c1ab7d289e3dd5c0599eda1e502752e",
+# "contextual:4b85363576b5ed470a70212bc63c22b98cf0f6cf12a14cc79d1adcf765366d6b"]]
+#: src/controls/AgendaDialogs.qml:733
+msgid "Enter the account username"
+msgstr "Saisissez le nom d'utilisateur de votre compte."
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["d9bbbb8808fcb70842cb80c7b84753303c1ab7d289e3dd5c0599eda1e502752e",
+# "contextual:21821218fbbb12cc5e9cfbc3ab67e53e86269380dfb538a38306b56eaa88079b"]]
+#: src/controls/AgendaDialogs.qml:730
+msgid "Enter the account username."
+msgstr "Saisissez le nom d'utilisateur de votre compte."
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["e23f244718c0f41bd257d0c0faaaa4b2f9a38d3f5fed1bd657b889cf89d15004",
+# "contextual:87ef8bd77afd3258168a7d3b265d1826fd1a9976fefd8f8629b8f2d9bd9c2992"]]
+#: src/controls/AgendaDialogs.qml:454
+msgid "Enter the feed password"
+msgstr "Saisissez le mot de passe de votre feed."
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["e58c24d9b873b73e9e5546d9736acbdc43acc02cf8421c95bb9f9cae391f1208",
+# "contextual:178fa505056aee5f05303f9210fa1be4cbfbefa3d8b77c0fe2b8275ab978b8dd"]]
+#: src/controls/AgendaDialogs.qml:433
+msgid "Enter the feed username"
+msgstr "Saisissez le nom d'utilisateur de votre feed."
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["dba426e95195cb957e7558a23443f54ed4710150547541fd3aef5119f0c140eb",
+# "contextual:89fe99475d1e52f8b598dc6f4b96f44a3955d226811555669f84a1bc638ddd8a"]]
+#: src/controls/AgendaDialogs.qml:2198
+msgid "Event Details"
+msgstr "Détails de l'événement"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["176534a414e753634156ce035e0316ca884d711f793af07c96efc771ad1cb76a",
+# "contextual:09000b97e02bb013457e90402f7655055c9efea1738deb46c1653b29556265d9"]]
+#: src/controls/AgendaDialogs.qml:1460
+msgid "Event title"
+msgstr "Titre de l'événement"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["83884ddceee2ff2751e9654d4f93d921fe3292d81dcd38ba8a989d71ebbf36a5",
+# "contextual:1f22a9f4edc9d1d17b550872fbefb3d63e71fc71bf9b2f9ede424436ac00f4ef"]]
+#: src/controls/AgendaDialogs.qml:1461
+msgid "Event title cannot be empty."
+msgstr "Le titre de l'événement ne peut pas être vide."
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["4d0f8f90d884e319f366163fa8a6d7a59b760042c5291a27fbc3f1d8ca03aa6f",
+# "contextual:c408881090c43768f8f3eabae1466503d909b12feb2c4de7fff930b2379b8618"]]
+#: src/controls/AgendaView.qml:49
+msgid "Events for this 31-day period"
+msgstr "Événements pour cette période de 31 jours"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["babfdf3daef665102502fb7fea5790e8b22556310d947548a72764ac8d91e4d5",
+# "contextual:7a8191d27269c0125aa91855ad9c90467fe1cc5bb5e11e7c55192b9468529558"]]
+#: src/controls/DayView.qml:25
+msgid "Events for this day"
+msgstr "Événements de la journée"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["e0561b4e18fa1575a3112c357b0480350a4267eddf239e0e4ebec21ff9ebfb83",
+# "contextual:817250b2a71ce7f46ceeae49b47641415fde6f8598e0685b8fa4d2e365c9ade2"]]
+#: src/controls/WeekView.qml:41
+msgid "Events for this week"
+msgstr "Événements de la semaine"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["633ca90e9544a658fde695a5e9e19c555740c2014968cb9fe6649b60f802399c",
+# "contextual:83dc729fb1648f90ba3126c23be75c604b2f5573d1ab4f5e175976fbaa7d126b"]]
+#: src/controls/AgendaDialogs.qml:1959
+msgid "Exclude start date"
+msgstr "Exclure la date de début"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["ca5c864aff0a5984faa04392b96c6943d94dec78ec0803c25723f70bc41a3579",
+# "contextual:c49c40c57a7267d2f88aa8d173b6eeb5de86720d770eefa5e94f27105c2e17db"]]
+#: src/controls/CalendarSidebar.qml:186
+msgid "Export Calendar"
+msgstr "Exportez le calendrier."
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["d9576ece92e3d96b23d4e151e6d26a91beb37b241f9b318093e754cb54e89a32",
+# "contextual:b3e07aed03f454e00b54af81d00ec6338e2dd3d60502ff69f2ac20117fdb4deb"]]
+#: src/controls/AgendaDialogs.qml:387
+msgid "Feed URL"
+msgstr "URL de flux de données"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["6d8c3544ad61c33d8eefa923aba08f36832d9c2761bf6b7874306f3a8d5fe78a",
+# "contextual:2cb808247aff51c40b4850e79169aec8184a8532211e3e3cb6bc1cf2816eb7e5"]]
+#: src/controls/AgendaDialogs.qml:2452
+msgid "For an all-day task, the start and due dates must match."
+msgstr ""
+"Pour une tâche d'une journée entière, la date de début et celle d'échéance "
+"doivent correspondre."
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["2039b704739b632a391bf7de3c93f65f2d460998d5f010ac0677407f96d61590",
+# "contextual:8af3b610186b280b321544010b3619b0e5736d01c1cda21680147298c75bebb1"]]
+#: src/controls/AgendaDialogs.qml:425 src/controls/AgendaDialogs.qml:443
+msgid "For feeds requiring sign-in."
+msgstr "Pour les flux de données qui nécessitent un identifiant d'utilisateur"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["1fbbc09b617557086ef16450ef769d59bea30a9f139fd75c56c4051211028e9c",
+# "contextual:390774b9f67732eab0d0efa7d141514fa69192280f0fda47de1183b8341352be"]]
+#: src/controls/AgendaDialogs.qml:1809
+msgid "Fri"
+msgstr "Vendredi"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["1fbbc09b617557086ef16450ef769d59bea30a9f139fd75c56c4051211028e9c",
+# "contextual:4994f3785c9ec3f47befec40bcd9568b87e9b6e4590b570e4755373dfcf48570"]]
+#: src/controls/AgendaDialogs.qml:1850
+msgid "Friday"
+msgstr "Vendredi"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["9e3df88a709a559a4556e347d7d4b12a0b119fa9fed610ec55635604cbfea0fe",
+# "contextual:3f19bf94d7792de4c7dc435671b9fcc30bd0e539376b190c695385fb156d3a4e"]]
+#: src/controls/AgendaDialogs.qml:320
+msgid "Go"
+msgstr "Aller"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["c480c6b2c47406b0ed3fc64011b1cc7820a75d8261e337b4edd1993fdb263585",
+# "contextual:fcca39e68c968aff6a92c76ad2497932a200e54807a0b21f395d24de0d3f8cbf"]]
+#: src/controls/AgendaDialogs.qml:317 src/controls/main.qml:221
+msgid "Go to Date"
+msgstr "Aller à la date"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["e8650efbfda55fe8f665a868cf00377da67340e6e99f649ca469369b2c77dfe2",
+# "contextual:8f65e798c2dd9281bc8cff50aaf8fb1766080589003e19ef938fa08ca4683b85"]]
+#: src/controls/AgendaDialogs.qml:28
+msgid "Gray"
+msgstr "Gris"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["ccd3bc7eac6cd28291e24afbf7b8902fdd460f0cc6ef9941ea3d0bbe0b595eb0",
+# "contextual:134c645b06657c623a02c88a0f8c9a156b10ffe67d7fc0e045928a0c7172c3ab"]]
+#: src/controls/AgendaDialogs.qml:22
+msgid "Green"
+msgstr "Vert"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["6861652305e469b8a899008ee390cede0e5e2279288ff5d3bb0a18922409c7a9",
+# "contextual:38546320459f0d3ad0d25f17470f5b32074051999874b186ee9658092b28029e"]]
+#: src/controls/CalendarSidebar.qml:170
+msgid "Hide Calendar"
+msgstr "Cacher le calendrier."
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["2157b5e21343b95a8d5111a4e1771241ac0a83a14c653248a7b44b82f062c749",
+# "contextual:540c9eaf0d80e5c16363b6c88a0bd738b63cd9d142fa7b7c504ab5f33e22b35e"]]
 #: src/controls/main.qml:235
-#, kde-format
-msgid "Previous Year"
-msgstr "Année précédente"
+msgid "Import calendar"
+msgstr "Importer le calendrier"
 
-#: src/controls/main.qml:243
-#, kde-format
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["8ce11b92b5ef63a23a3ecc8ccdd9d6b233091db424556973a829027da2808732",
+# "contextual:f14cdbd3c4bfe5d0c1bd889a4b437e35c1080d4bb143d8f2e1a79c25fa784030"]]
+#: src/controls/AgendaDialogs.qml:109
+msgid "Incomplete"
+msgstr "Incomplet"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["b7021609dc68a61bf009c3e281ab8e8545fcef03f6fa3e2602e64597604d4364",
+# "contextual:80c73f7ce0afe2d0f3e88397e218868aefbdba8947b07bbe6c25a253c79dc09f"]]
+#: src/controls/AgendaDialogs.qml:1283
+msgid "Keep local"
+msgstr "Conserver localement"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["e75665ad63967134c37330871f3074d02ce5371b519ea6c8cd4c2cb9d82c8613",
+# "contextual:6d94b473a59960bb95706b32a0a56cbfc782cf4632fef17fef66b2fe38a956fc"]]
+#: src/controls/AgendaDialogs.qml:901
+msgid "Keep this calendar synchronized automatically."
+msgstr "Conserver ce calendrier synchronisé automatiquement."
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["2bb21f1d07cf06492abf10977674f2a05d4e26df207f0d0733ec667c7ad4ba79",
+# "contextual:78bc1cb2cda9bfd3a418722e3ede0f9ecaa9329e5b9c5321d3c75f573b1d27ac"]]
+#: src/controls/AgendaDialogs.qml:937
+msgid "Local calendars"
+msgstr "Calendriers locaux"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["bd92a6db9ba87fc87f38eede26f9f31bf1b48bd287731966c696137844ef39f0",
+# "contextual:4b30d686c58a3574bd351df573502858970760ba12c1e9177d0b25b41e37e40d"]]
+#: src/controls/AgendaDialogs.qml:72 src/controls/AgendaDialogs.qml:113
+#: src/controls/AgendaDialogs.qml:1593 src/controls/AgendaDialogs.qml:2460
+msgid "Location"
+msgstr "Emplacement"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["3839aca8d6d6a9e9bb3fbfff9131a0d3524442f88a3b52baea3e490ac9e2014f",
+# "contextual:57f827cfc10aba3397045803a4f891d97b2317e3f4805b89a69a42cf249f1535"]]
+#: src/controls/AgendaDialogs.qml:931 src/controls/main.qml:367
+msgid "Manage Calendar Accounts"
+msgstr "Gérer les comptes de calendrier"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["21687c22fc7fd784a8f3faaf6cb1b5b1ae0685d4208d7a69f5ba5f2279d62a47",
+# "contextual:079482d46c63a6803a9d31be27a9f53dc3d0da6ca7b15ba88d5342a77d6ff0c9"]]
+#: src/controls/AgendaDialogs.qml:2671
+msgid "Mark Complete"
+msgstr "Marquer comme complété"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["4bfb205b641bc8a4ed582975c469d5b3885f20fd85cb19adac9e6e181e6e7d91",
+# "contextual:079482d46c63a6803a9d31be27a9f53dc3d0da6ca7b15ba88d5342a77d6ff0c9"]]
+#: src/controls/AgendaDialogs.qml:2671
+msgid "Mark Incomplete"
+msgstr "Marquer comme inachevé"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["2a7f3d396ccb0e5a63cded1d9965aa6bd98ac766d5b96170a6f0835fe0e283f9",
+# "contextual:390774b9f67732eab0d0efa7d141514fa69192280f0fda47de1183b8341352be"]]
+#: src/controls/AgendaDialogs.qml:1809
+msgid "Mon"
+msgstr "Lundi"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["2a7f3d396ccb0e5a63cded1d9965aa6bd98ac766d5b96170a6f0835fe0e283f9",
+# "contextual:4994f3785c9ec3f47befec40bcd9568b87e9b6e4590b570e4755373dfcf48570"]]
+#: src/controls/AgendaDialogs.qml:1850
+msgid "Monday"
+msgstr "Lundi"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["709ceef6d9f80871b27e4a87437aad54cced1f31aa9702d8552edd51e114529d",
+# "contextual:c639a87bafbb17959a076f9fdd7a724c50201bd486f347fa2232870499c6e878"]]
+#: src/controls/CalendarSidebar.qml:32
+msgid "Month"
+msgstr "Mois"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["269588ce444727d705a5d02b2b4835632edc71b74843420d678322f54f9407df",
+# "contextual:94f9dc3e9d81fee7b3d0ec1301ad26d80e93d2f3cfe02c9bea9dd436dbaddcf5"]]
+#: src/controls/AgendaDialogs.qml:1791
+msgid "Monthly"
+msgstr "Mensuel"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["b2c124536d218059c091750c0a8e7d30b55563164f478147fa4cafdf549545d8",
+# "contextual:517c4745a5b2c10778cd419bf8517151821a1f2a6e7320abb37e9fcceeb8ee6a"]]
+#: src/controls/AgendaDialogs.qml:547 src/controls/AgendaDialogs.qml:1716
+#: src/controls/CalendarSidebar.qml:100
+msgid "Name"
+msgstr "Nom"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["5afd8ea3220cc25ce0b80a030f88e638120c047ea40d3aac3177f5033c57d170",
+# "contextual:56e096bb97b2d11d9a5651cb5b34e1ff1ad27a40b3dd1b4a533c633d3b8cd3dc"]]
+#: src/controls/CalendarSidebar.qml:101
+msgid "Name shown for this calendar."
+msgstr "Nom affiché pour ce calendrier."
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["b5aae2e49fa9ebd39f11d739132248109c029715e794ae2c13fbf73217eaa403",
+# "contextual:4010cd2d5312c1af6002cda6ec81f0f0e424f5dfdec317b1e100a1c7034d93c5"]]
+#: src/controls/AgendaDialogs.qml:408
+msgid "Name shown in the sidebar."
+msgstr "Nom affiché dans la barre latérale"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["a3f6f2fe545ca9a0719fec3c6c47c528fa96ab48ede685beacd3e7630a86a1c2",
+# "contextual:53241b5ca117438461adf7416ce28512fe30e35cd4a677974dd13040c6dd146e"]]
+#: src/controls/AgendaDialogs.qml:1890
+msgid "Never"
+msgstr "Jamais"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["49cb387877d7316e1101c447d6c9fcd782344938b2aa388e08f846bfb6cfde78",
+# "contextual:443531523b2dcaf282babe44a64f3e8136d7130ed92187ffbeb1485223274ad8"]]
+#: src/controls/AgendaDialogs.qml:477
+msgid "New Calendar"
+msgstr "Nouveau Calendrier"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["f8b2f939e6c32875399b8c9401fa7e47bc418c784cdf5555fbc825fd40eddeae",
+# "contextual:44c861b29847f65deaea385c4e461ac2cc080f6cfe2a91b4df9e1d0da49caa64"]]
+#: src/controls/AgendaDialogs.qml:2644 src/controls/main.qml:207
+msgid "New Event"
+msgstr "Nouvel Événement"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["2c85c4167baabf094ff0b1cfa9526f6066a3d878cde4d1f0c35b672842dc82a7",
+# "contextual:36d5360d75bb5ea36268001cebb5b5212954fdc50c8570cbf5d1260e0dc89ef7"]]
+#: src/controls/AgendaDialogs.qml:2235 src/controls/AgendaDialogs.qml:2651
+#: src/controls/main.qml:214
+msgid "New Task"
+msgstr "Nouvelle Tâche"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["49cb387877d7316e1101c447d6c9fcd782344938b2aa388e08f846bfb6cfde78",
+# "contextual:11450586e2270e13a265a513d54e8fda1a4b2d65184b66cfff4e6c47814f8959"]]
+#: src/controls/AgendaDialogs.qml:972
+msgid "New calendar"
+msgstr "Nouveau Calendrier"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["fe1e4f707a6d6daf337493252f94441e5ddd4ccf58c413d1f56d11c914202eed",
+# "contextual:e5369c3243bfabe9bd6ec776e6fce85e64b8d2296fd118c88ada2ed0ccea3766"]]
+#: src/controls/main.qml:313
+msgid "Next period"
+msgstr "Période suivante"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["2498365c1b59dda4b2daba38b72f827646fb00d83be0d950565c5438bd473eb4",
+# "contextual:4b59bb219e639412130cd1a395e896f974cbb2d00683c3bf00e25e0a487939fe"]]
+#: src/controls/AgendaDialogs.qml:1324
+msgid "No Reminder"
+msgstr "Aucun Rappel"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["1f2648bbeee2d3d40d244298a4091d5c78da3227dc70e6a9449f31ce31bca5cc",
+# "contextual:3ec207b6a1774c5481103881430d8e7e81508926b1a6498380a8888dde8008ba"]]
+#: src/controls/SearchView.qml:51
+msgid "No date"
+msgstr "Aucun résultat"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["d08d46cfb479cd23fca3ab48ae9f5ef805418dc18758e2d1b629204fe85ea839",
+# "contextual:3b8a9735a06ac2d748831c04502a314a895353a521c14a9760d6d147e11e24ef"]]
+#: src/controls/AgendaDialogs.qml:107 src/controls/TasksView.qml:67
+msgid "No due date"
+msgstr "Aucune Date D'échéance"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["f07bcfac053cf591bac7b3e25c004e046aa8e521abb9e5a3e96f95e7ee28cf4d",
+# "contextual:8569bf06968cc6610f3ed931200b45a653d0055ad2775beca7133e7f39837d35"]]
+#: src/controls/SearchView.qml:39
+msgid "No results"
+msgstr "Aucun résultat trouvé"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["ec61979a88334b52e1caae112aec52e79ef8f295fba2d71e57ec5304a1ab1788",
+# "contextual:0ac55d508e132e5e024b4fdc17bcb405967ec84559ccca46a48fff02b8559631"]]
+#: src/controls/TasksView.qml:35
+msgid "No tasks"
+msgstr "Aucune tâche disponible."
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["bb7aec3882d0f172d779e259a1d29a04d45845c924261900af57fac918966e5a",
+# "contextual:bf63e3ae103cbac375fdc7928e055725c7c36fbb53ffc96386c8af1912ec1f28"]]
+#: src/controls/AgendaView.qml:66
+msgid "No upcoming events"
+msgstr "Aucun événement à venir"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["0f975d1c2c2a1d098b020a4d0402b4338379a67c6ef995187ae6b48c20a5629f",
+# "contextual:fefaca8c053c15e642c2edba947f0721270818c22a62c921f326bd0cc140c2e6"]]
+# TolkTolk records:
+# [["0f975d1c2c2a1d098b020a4d0402b4338379a67c6ef995187ae6b48c20a5629f",
+# "contextual:fefaca8c053c15e642c2edba947f0721270818c22a62c921f326bd0cc140c2e6"]]
+# TolkTolk records:
+# [["0f975d1c2c2a1d098b020a4d0402b4338379a67c6ef995187ae6b48c20a5629f",
+# "contextual:fefaca8c053c15e642c2edba947f0721270818c22a62c921f326bd0cc140c2e6"]]
+# TolkTolk records:
+# [["0f975d1c2c2a1d098b020a4d0402b4338379a67c6ef995187ae6b48c20a5629f",
+# "contextual:fefaca8c053c15e642c2edba947f0721270818c22a62c921f326bd0cc140c2e6"]]
+#: src/controls/AgendaDialogs.qml:1697
+#, fuzzy
+msgid "Non participant"
+msgstr "Non participant"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["4679b3b12de0b53ab1cf09d1072580aac0e1f6e16b1185d109c3a70565b006bb",
+# "contextual:da935c76e689d774d2137fc30924abfa2875af741f8784d3217b2c40aa3640f3"]]
+#: src/controls/AgendaDialogs.qml:1663
+msgid "None"
+msgstr "Aucun"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["8a7525b1492fb84833f5c4a69b30f4bfbb134f9b666b61a2c1872d63d234c085",
+# "contextual:7ca928d55c9b776369642a9582098e9d467e76f399aad336461af089f7db133c"]]
+#: src/controls/AgendaDialogs.qml:2468
+msgid "Notes"
+msgstr "Notes"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["033d3ecb24e5602ffdb8839751fac6ae539a16ca8f2a129f46b5d405149354ba",
+# "contextual:138cd18174ed5b58c4a15b2df9d03d215b25195c33f72dfd263b56046657b6a2"]]
+#: src/controls/AgendaDialogs.qml:711 src/controls/AgendaDialogs.qml:743
+msgid "OAuth 2 access token"
+msgstr "Token d'accès OAuth 2"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["14855e01a11603cea52842769224429e121dd5a62ad7b45d5a8bc2e98e21d5c2",
+# "contextual:394a97e46c9fbb3ffe5523a65bef017aa21de49a952b6312d16ac0007772b006"]]
+#: src/controls/AgendaDialogs.qml:767
+msgid "OAuth 2 authorization endpoint"
+msgstr "Pointe de terminaison d'autorisation OAuth 2"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["0aaa38dc3e0770a8cb6a459ebc5d4cd8545eab2fa741538a4aa1130a83688400",
+# "contextual:e8726b2205e01ab6de6e92eea60cc5dcd6d69c1e5ba1e073daa2e1d3024d2336"]]
+#: src/controls/AgendaDialogs.qml:805
+msgid "OAuth 2 client ID"
+msgstr "ID de client OAuth 2"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["3b3f43a48d9500f395c639d17246c72cc05e84eecb818619c125e2dd4e350e56",
+# "contextual:c7fd7f3e52eaf2c8cbe96001481e86132e673c3f04760a9d7ade9c4eecd3c4e3"]]
+#: src/controls/AgendaDialogs.qml:844
+msgid "OAuth 2 client secret"
+msgstr "Clé secrète du client OAuth 2"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["fe7c20c9f6774f7ba24f61e15d8d6e9ee596f3cf9ff8f66b7c6e6797992ccb0f",
+# "contextual:a38d0bd48ec1cd1fdbbc9132ed2e6fbdbf4677906fff9736ca52e61910ce253f"]]
+#: src/controls/AgendaDialogs.qml:823
+msgid "OAuth 2 refresh token"
+msgstr "Token de renouvellement OAuth 2"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["e982b212db205865192505cf3807c3b272e20dad60ff129211f312214cbd008b",
+# "contextual:80ab1fa91ba0f186ff8765acde96a2995071f6d455738388871ecdc946d951d8"]]
+#: src/controls/AgendaDialogs.qml:786
+msgid "OAuth 2 token endpoint"
+msgstr "Pointe de terminaison du jeton OAuth 2"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["c75f2bba5e23311b9d059b75ef8b6b323ead5d79a3bc045e966bd94cd308ee11",
+# "contextual:53241b5ca117438461adf7416ce28512fe30e35cd4a677974dd13040c6dd146e"]]
+#: src/controls/AgendaDialogs.qml:1890
+msgid "On date"
+msgstr "Le jour même"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["5b1a08cc206303291f32ec7cb042be9381bd29606ff42fe8ddbc53b3a73505f3",
+# "contextual:dd82864b37ca7e6bb8dfb3ea3201e659bf7ca2f8cdac7600c68886a35db5693e"]]
+#: src/controls/TasksView.qml:24
+msgid "Open and completed tasks"
+msgstr "Tâches ouvertes et terminées."
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["a6e63474985fa1909ca3889c9d0f3e3ffa43fa08e424c3aa4ba4b9ec12d5a53f",
+# "contextual:fefaca8c053c15e642c2edba947f0721270818c22a62c921f326bd0cc140c2e6"]]
+#: src/controls/AgendaDialogs.qml:1697
+msgid "Optional"
+msgstr "Opcional"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["ff9c8b8c0677c3d05a018508b29783af6de561164b9f8ecd64a6cdbdcf3e48f5",
+# "contextual:138cd18174ed5b58c4a15b2df9d03d215b25195c33f72dfd263b56046657b6a2"]]
+#: src/controls/AgendaDialogs.qml:743
+msgid "Password"
+msgstr "Mot de passe"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["396fc27799ce7ce92da3d713afba27780483d0674a5e5448513e367f2b25e800",
+# "contextual:f33fbfb87477c785749fc6d9a779c616b1e8d4771a0f4997bc668b019ad42251"]]
+#: src/controls/AgendaDialogs.qml:442
+msgid "Password (optional)"
+msgstr "Mot de passe (opcional)"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["617d64279e7d76b2ab5071512841ea076d84396226e42284eae818ba2e0d05c4",
+# "contextual:aa552f74c5f7987dfb44643984bb861a4cecd6ee23591aa10419056e662de27e"]]
+#: src/controls/AgendaDialogs.qml:744
+msgid "Password used to authenticate with the server."
+msgstr "Mot de passe utilisé pour se connecter au serveur."
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["6e5a5f4e5143fc07ad3c0a6a51cce6f22276092aeb774b6a3b60bedf649348ae",
+# "contextual:e7a4e60e13d878b28656dde48e6253714b77fa94bf179c95cd4b398656853a25"]]
+#: src/controls/AgendaDialogs.qml:757
+msgid "Paste the access token"
+msgstr "Coller le jeton d'accès"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["d888c7a8977baa681ec7f5bc9aaa6617d53826f6af01a637da85de48e4da5942",
+# "contextual:a73ac058db5ff9a4a0ce16e2c4f07d4c50602324355a394c635dbafeb1530e11"]]
+#: src/controls/CalendarSidebar.qml:196
+msgid "Permissions"
+msgstr "Droits d'accès"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["db0cf48856719dd3a9cfe15975e214c17412def7e4777d208e2265d9f6cb9a46",
+# "contextual:c832a1375e943ce4a5f807a63ebfad0087e1c387789722e87b446c0e5845a888"]]
+#: src/controls/main.qml:306
+msgid "Previous period"
+msgstr "Période précédente"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["afc19f1734c1d195bd8ba741b795a57120beb0a837ceddc2654ed7c486a6ea72",
+# "contextual:effa4128e536dd660b9c0330b8e4a0e617f2db43c17fe100373ca8a5edbf0b1e"]]
+#: src/controls/AgendaDialogs.qml:1182
+msgid "Principal"
+msgstr "Principal"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["26c18a313d586c4a3e62583ee33b255a924e741442b50fd77b1bc338e487312b",
+# "contextual:7f451fcadcac4f8f68beb2fb5dd6def6c4c1111c04b87b76418cfd2752432971"]]
+#: src/controls/AgendaDialogs.qml:2576
+msgid "Priority"
+msgstr "Priorité"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["4e3df9c5d1356d10b47b2830c31e3d06c2fcde19c6be60f351b211a53a291e51",
+# "contextual:e5c47736f6c39af93635dffd8c46b994239a3e76fd2cdd99448470867fb6d68d"]]
+#: src/controls/AgendaDialogs.qml:111 src/controls/TasksView.qml:68
+msgid "Priority %1"
+msgstr "Priorité %1"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["af845394ff39283bf8210d4048a10d5ba8e7fcf37aa4d728966053cd59d9d290",
+# "contextual:cb889ac2632900c5ac6cc364cc35f0294477ef71a256a12ed29a8df49a5843d4"]]
+#: src/controls/AgendaDialogs.qml:1189
+msgid "Read"
+msgstr "Lire"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["4afe897939cc1268d583d53c63597e614e554fb9b391959c50fde1d04c2ac58e",
+# "contextual:79b77d180e471b86827ac84aa8ce4f4eba2fe459a6b5e0c116989c00e6e25a80"]]
+#: src/controls/AgendaDialogs.qml:388
+msgid "Read-only feed; webcal:// links are accepted."
+msgstr "Feuille de lecture uniquement ; les liens webcal:// sont acceptés."
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["31c2afaf8ba87d89cadb3b095af9c2f1185d65cd2ce653693c76040dad49b1d9",
+# "contextual:2ad2985adfb6c12729351f6f6705b81c8fb3bf5b4bb1d02facf64085e0314dfe"]]
+#: src/controls/AgendaDialogs.qml:24
+msgid "Red"
+msgstr "Rouge"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["3553f8c0304e14a9b7f6c9c261cac177b0f389f1cff69c5bb64d5871b166f539",
+# "contextual:f0ea71b12a2688adfcc7df34d281cb4329923011bb2dfd500ebc80bafbb3ccfd"]]
+#: src/controls/AgendaDialogs.qml:2082
+msgid "Region"
+msgstr "Région"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["d0253816ee6277b49f8b00574c31a0ecfe09b9664af185e55ab915636659b901",
+# "contextual:bf4a8eb5ef702404f1c6dd33b3acf89521c86f23aa55b52390ca4d238f849f04"]]
+#: src/controls/AgendaDialogs.qml:1604
+msgid "Reminder"
+msgstr "Réminérateur"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["85ba4aeda1059c66598c2732c14856410eabfa7dc9d9dbb18af2bd3f864ddbc9",
+# "contextual:05124fd0f9fdec6d6affaa73f048fcc23c9c7524c3e854f120eef8cca8aca95f"]]
+#: src/controls/AgendaDialogs.qml:1971 src/controls/AgendaDialogs.qml:2478
+msgid "Reminders"
+msgstr "Réminérateurs"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["5e5d0216ce0b5b9ef8c015800730294a0ae3fb3f153f3015423b908dbe579d63",
+# "contextual:93b41816f51ccdcdcf5a8940eace9be418f42908b66a94773195a6c331910b6f"]]
+#: src/controls/AgendaDialogs.qml:2770
+msgid "Remove"
+msgstr "Supprimer"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["d2d80f8122e67dca7e80f28e37ce53bcaec63e705455d993ce4f6d10a33dcd2b",
+# "contextual:5395602f9a63fd7c224eab790a68e1d27a4d39dc896e0d7d3a5291f1af51c1e9"]]
+#: src/controls/AgendaDialogs.qml:2707
+msgid "Remove Account"
+msgstr "Supprimer le compte"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["1661e5afc8f912f6e9d4829e9f0e6e6e86e478298aebe7b46e8dc139c0c2eaaf",
+# "contextual:6e405be985c03de41a42d4524e93f2503117813ddd3d68279914008b4b5f6f0b"]]
+#: src/controls/AgendaDialogs.qml:2764
+msgid "Remove CalDAV Account"
+msgstr "Supprimer le compte CalDAV"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["6b2e8b325da064f784dd3f9e418db853c5833dbea2c14f718544ee22229da56f",
+# "contextual:6e405be985c03de41a42d4524e93f2503117813ddd3d68279914008b4b5f6f0b"]]
+#: src/controls/AgendaDialogs.qml:2764
+msgid "Remove Calendar Subscription"
+msgstr "Supprimer cette abonnement au calendrier"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["5d2f862476179ee9f441649bf5520c36967681177a5d64102a32ce7dd3aa9f35",
+# "contextual:7f6b0b69f769fd20e1d2162d59abb5321944e93d658ad6d46d4660cd4b1e848d"]]
+#: src/controls/AgendaDialogs.qml:2765
+msgid "Remove this CalDAV account?"
+msgstr "Supprimer ce compte CalDAV ?"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["7a461a920258861e1a25d7173613ad2a7b5513cb025d608ef70498b0413f0771",
+# "contextual:7f6b0b69f769fd20e1d2162d59abb5321944e93d658ad6d46d4660cd4b1e848d"]]
+#: src/controls/AgendaDialogs.qml:2765
+msgid "Remove this calendar subscription and its events?"
+msgstr "Supprimer cette abonnement au calendrier et ses événements ?"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["3b0221e060e26d4bcc9f68e5c67d3f971240feceec5a1f01830d77b72ff9cf1f",
+# "contextual:1ccd809faed5f58157c979974f4a4215c0af4df01dea1900d2f1826ac1e86618"]]
+#: src/controls/AgendaDialogs.qml:1780
+msgid "Repeat"
+msgstr "Répéter"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["27706ffa2046ed01d76b4da9e763269dc2bfdaa35a67d6d8c8398b2415d3efc0",
+# "contextual:3e1a9e32608242d01297966b58b4d872b9c896d1686c2946d2c79757be1f661a"]]
+#: src/controls/AgendaDialogs.qml:1869
+msgid "Repeat every"
+msgstr "Chaque..."
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["c8883d25bd5d29d73c14c9aae451aae3a1e59d3f1bb0ba24e1bdeee9349b0781",
+# "contextual:fefaca8c053c15e642c2edba947f0721270818c22a62c921f326bd0cc140c2e6"]]
+#: src/controls/AgendaDialogs.qml:1697
+msgid "Required"
+msgstr "Obligatoire"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["8b870e81d4a25bf6eca5d07074c0bc3d6c6a2496258f49390e066a4e672b669e",
+# "contextual:390774b9f67732eab0d0efa7d141514fa69192280f0fda47de1183b8341352be"]]
+#: src/controls/AgendaDialogs.qml:1809
+msgid "Sat"
+msgstr "Samedi"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["8b870e81d4a25bf6eca5d07074c0bc3d6c6a2496258f49390e066a4e672b669e",
+# "contextual:4994f3785c9ec3f47befec40bcd9568b87e9b6e4590b570e4755373dfcf48570"]]
+#: src/controls/AgendaDialogs.qml:1850
+msgid "Saturday"
+msgstr "Samedi"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["71dc74873e23107dfda512ec806b4cf4b98270b4937e2bcc4202b8a79359d6b5",
+# "contextual:82081e44009ddcadab725748acf4293ff77530b9616cba54d5b4f465b5741da3"]]
+#: src/controls/AgendaDialogs.qml:1147 src/controls/AgendaDialogs.qml:1409
+#: src/controls/AgendaDialogs.qml:2276 src/controls/CalendarSidebar.qml:149
+msgid "Save"
+msgstr "Enregistrer"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["99e882c25e51ef963834aa19807eaee7eb16e5c5350b9ca0dce9163f6b342c53",
+# "contextual:28fe5d4f251e9ea3cf6f48ea0a65da2cd0c3b56284f094afd460c4a4bb040c99"]]
+#: src/controls/SearchView.qml:27 src/controls/main.qml:339
+msgid "Search"
+msgstr "Rechercher par titre, description ou emplacement"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["a29b5745c8e63b8fc29e7519ed2d0aca327a156436a388fefb7082856d526fd2",
+# "contextual:d549d22a6e0caaaccaf94adced539abdfddfb99ae1ee18582b3b4cd7b4662ce6"]]
+#: src/controls/SearchView.qml:42
+msgid "Search event and task titles, descriptions, and locations."
+msgstr ""
+"Rechercher les titres, descriptions et emplacements des événements et tâches"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["e9a8350ab5c448b2e9b9a7e31e69ad02212da95f43c154266166de9a1bf68a27",
+# "contextual:719ece4b4a55d64154169f81f4f0423563add9838e97230401bc6d106c9cb5e8"]]
+#: src/controls/main.qml:680
+msgid "Search events and tasks"
+msgstr "Rechercher des événements et des tâches"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["99e882c25e51ef963834aa19807eaee7eb16e5c5350b9ca0dce9163f6b342c53",
+# "contextual:d49f5cfd56ca56f39e045b14b84744a013077cd59910660cc28f1c1288e7136b"]]
+#: src/controls/SearchView.qml:28
+msgid "Search events and tasks by title, description, or location."
+msgstr "Rechercher par titre, description ou emplacement"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["d608f64754eb6c5cc2ad25d0b93a46a89ee2778a5425cd9b64f30d05387901d5",
+# "contextual:69f6135ebdc2e9dce08ee66de106c9f5cccc7a5fe25c9ea3bc7af912eae075f5"]]
+#: src/controls/AgendaDialogs.qml:845
+msgid "Secret registered with the provider."
+msgstr "Le secret a été enregistré auprès du fournisseur."
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["85bc3db51938003ee87245edee71be367f8b8c702b187c432939d5ec91009190",
+# "contextual:38546320459f0d3ad0d25f17470f5b32074051999874b186ee9658092b28029e"]]
+#: src/controls/CalendarSidebar.qml:170
+msgid "Show Calendar"
+msgstr "Afficher le calendrier"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["9b69333b4f59efc171cc79765eeea4fce05f7cfd9af54cc2b92f9381485d594a",
+# "contextual:573d844c7a5d44215959aa53d33bfdd11c2afe8c34c5bd0e896ff69b35a261ea"]]
+#: src/controls/main.qml:359
+msgid "Show Work Week"
+msgstr "Afficher la semaine de travail"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["a0ca59ca215dd2aa4fe43b7ef3f03f0f77ac131b68644e41d17506cb30a440fe",
+# "contextual:4449047811f43e1414652f9471a9a29275fceee4b63f6b26376af971ece80489"]]
+#: src/controls/AgendaDialogs.qml:1641
+msgid "Show advanced options"
+msgstr "Afficher les options avancées"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["3c48aa2bdf769fd342f85fb0367fc3d6a3c403b5e590c5893aa39ac93290e8bb",
+# "contextual:34f580dac7ea5a8ee39dbf3436328e607491ad910ac216bc955192eedd7fc5c2"]]
+#: src/controls/AgendaDialogs.qml:98
+msgid "Start"
+msgstr "Début"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["980472432f98cd89da5560ad5ea92747832727f21fb555f277b3570fb54e9dd9",
+# "contextual:ef3ceaf82ae23b9f78ece774630922ab0390156bf9ffd57629ae66e7363ae2a9"]]
+#: src/controls/AgendaDialogs.qml:2355
+msgid "Start date"
+msgstr "Date de début"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["bfc3bb331d0030e5b2b0a3a891b5d406fd95dca1e9a5c78bd6affa399bebf7b7",
+# "contextual:28bf0fc60d682cdfc55aa7e4c08cfa5a3a1997abf824e143f98cfb95257faae4"]]
+#: src/controls/AgendaDialogs.qml:2419
+msgid "Start time"
+msgstr "Heure de début"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["dee377cfd8cddfb8db49d63a6f80174955c594a7cb995d4a70c2f6f305286786",
+# "contextual:b97c7231ebbe3f8f3b4c81dd25925938d634bd1f0c1b0b32ebe28f2328273d46"]]
+#: src/controls/AgendaDialogs.qml:1658
+msgid "Status"
+msgstr "Statut"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["18fbed0141f7bfcd4b40d38db6dbf5ea5e7717a408765fd22a4a0b7be79fc6c0",
+# "contextual:9f51836e2a8c3662e6972331bafe7d5c16bd00851ab499d9b1c66522d5ab0271"]]
+#: src/controls/AgendaDialogs.qml:369
+msgid "Subscribe"
+msgstr "S'abonner"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["f1b13b6ef786407c5d8fa75f55bfb87b83617e65ef3eda4bf182697728802798",
+# "contextual:4da2a8f5941f1bd8f00a47f0edb4ac759abe1936731267b0daef0c0828f79c86"]]
+#: src/controls/AgendaDialogs.qml:1104
+msgid "Subscribe to calendar"
+msgstr "S'abonner au calendrier"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["18200608ccc35c7975ccbea428bfd02cb7563be71c0ac0072e8c19559b3ee9f5",
+# "contextual:f7a0378fdc8a1378d472d1ebb621c5be7f388630a4819326e05430510cf5ea78"]]
+#: src/controls/AgendaDialogs.qml:464
+msgid "Subscription failed"
+msgstr "Abonnement échoué"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["2813b1cab4d1f5cb74a072125c71a48e08df07cfd1cfed23247fea718320e2ff",
+# "contextual:390774b9f67732eab0d0efa7d141514fa69192280f0fda47de1183b8341352be"]]
+#: src/controls/AgendaDialogs.qml:1809
+msgid "Sun"
+msgstr "Dimanche"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["2813b1cab4d1f5cb74a072125c71a48e08df07cfd1cfed23247fea718320e2ff",
+# "contextual:4994f3785c9ec3f47befec40bcd9568b87e9b6e4590b570e4755373dfcf48570"]]
+#: src/controls/AgendaDialogs.qml:1850
+msgid "Sunday"
+msgstr "Dimanche"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["a04bdd120e7104dc450b58d0081140c340e713f767ffa7254a4d2b9b3eb380d8",
+# "contextual:0943fd15e07a0ccc57d6f98f8a4a511ca57a5413d3e2b622bdcc0182a0646375"]]
+#: src/controls/main.qml:228
+msgid "Synchronize Calendars"
+msgstr "Synchroniser les calendriers"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["f6b4d183812bc419d05a28f864c3eab45d27848a89ab1a28609b9ba2338760ad",
+# "contextual:5c0365d0c3234506fbc471691736892012c2174a299c7df3b598fd0fb884fccf"]]
+#: src/controls/AgendaDialogs.qml:900
+msgid "Synchronize automatically"
+msgstr "Synchroniser automatiquement"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["e4c05d29dfb36953ddd6261a306f12eaa593150550e596815cacc738e41b9c05",
+# "contextual:3ec207b6a1774c5481103881430d8e7e81508926b1a6498380a8888dde8008ba"]]
+#: src/controls/SearchView.qml:51
+msgid "Task"
+msgstr "Tâche"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["94cc96694979bd4fc2b114d5b64863cf58daaed2bb9cd177e49bbba369ad5ad5",
+# "contextual:fbb6b442a45e72c76967fa51fc3b21ee263416e13363885ae3e92fb71a72f5bb"]]
+#: src/controls/AgendaDialogs.qml:2163
+msgid "Task Details"
+msgstr "Détails de la tâche"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["ce8b6d545cb6ca5982e0eac4206208073da12e284dc0402330b8e0627333d0fa",
+# "contextual:96ba124ef2a2611c14a4c6ed45eddd5b4014fa8aa23c12f89510d1a5097661cf"]]
+#: src/controls/AgendaDialogs.qml:2307
+msgid "Task title"
+msgstr "Titre de la tâche"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["8c7e07ce9d89c682557c0973efe79ceb170dc562f4f9430df25cf77aaaa9f48b",
+# "contextual:9cdc0a6e80605d432429a0f613ff596677d921f9170af1cbcacca9727b720259"]]
+#: src/controls/CalendarSidebar.qml:32 src/controls/TasksView.qml:23
+#: src/controls/main.qml:42
+msgid "Tasks"
+msgstr "Tâches"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["fa15a5c1d61010553974997a19c7baef52cedd7f7ba0042d9cdf03aec5105c3d",
+# "contextual:9f545db7dcd592b33fc629dd42b271d60b0cc448d91d53d6bff2c919648835cf"]]
+#: src/controls/AgendaDialogs.qml:26
+msgid "Teal"
+msgstr "Teal"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["2ad48012d6afd5f9090b7ae435483f860969e60a26a700481720d29daace1169",
+# "contextual:da935c76e689d774d2137fc30924abfa2875af741f8784d3217b2c40aa3640f3"]]
+#: src/controls/AgendaDialogs.qml:1663
+msgid "Tentative"
+msgstr "Tentative"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["4bcff81d9038602837e2ce12931356a22e0fa2093ed804fadefe5279f1e6c740",
+# "contextual:d25e2e8ac6fd786f0f62fe0e15f20557bc05e0e3a8b5ed8d14eadf90d9851be6"]]
+#: src/controls/AgendaDialogs.qml:879
+msgid "The OAuth authorization could not be started."
+msgstr "L'autorisation OAuth n'a pas pu être lancée."
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["310dc1e1d0a05ba01f3a0047be0a7184bea5d8ac717f33129c6b89fad31e3afb",
+# "contextual:b68ffb154a277e901ddc578825db81d87933f43f2c51ac8409b599aff00cc249"]]
+#: src/controls/AgendaDialogs.qml:377
+msgid "The URL is invalid or credentials could not be stored."
+msgstr ""
+"L'URL est invalide ou les informations d'identification ne ont pas pu être "
+"enregistrées."
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["4d59206a500f364f0383ae9ee8b2a4a13dd9f3925dbec94013baa0dc15831716",
+# "contextual:2cb808247aff51c40b4850e79169aec8184a8532211e3e3cb6bc1cf2816eb7e5"]]
+#: src/controls/AgendaDialogs.qml:2452
+msgid "The due date and time must not be earlier than the start."
+msgstr ""
+"La date et l'heure de fin ne doivent pas être antérieures à la date de "
+"début."
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["876defe1076219ad3a057ae97b9427d3903baf311354ea67674bc079609be98d",
+# "contextual:40dc0ac6d74c2fa3c6920f8914fee9eefecccdd86dc21d8cf2171dbdad4691f7"]]
+#: src/controls/AgendaDialogs.qml:1303
+msgid "The event \"%1\" changed remotely. Choose which copy to keep."
+msgstr ""
+"L'événement 「%1」 a été modifié à distance. Choisissez quelle copie "
+"conserver."
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["64b3035917a1ecbffc49b9c5b9e6b0cd71ebb21c14816ca5088df74e8a09c79c",
+# "contextual:3f967cff2c58b605d031ca2ee46ccbf813d37b32fdd0004ae97bd4b4c1fe4bff"]]
+#: src/controls/AgendaDialogs.qml:1472
+msgid "The event lasts the entire day."
+msgstr "L'événement dure toute la journée."
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["50e47489de41c906991764fbf0007a9b6b7912c6fc29f51c0ddc9701d0e645cd",
+# "contextual:1d7e77bbba1360f14a345b353d5b565aa999c9207862923dc72033c6e7bc77ad"]]
+#: src/controls/AgendaDialogs.qml:1152
+msgid "The permission changes could not be sent to the CalDAV server."
+msgstr ""
+"Les modifications de permissions n'ont pas pu être envoyées au serveur "
+"CalDAV."
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["b9de0986ac9c9afde20c14c8faf648160f35507788218a30995353b5f2d30f0e",
+# "contextual:40dc0ac6d74c2fa3c6920f8914fee9eefecccdd86dc21d8cf2171dbdad4691f7"]]
+#: src/controls/AgendaDialogs.qml:1303
+msgid ""
+"The remote calendar changed while this calendar was being synchronized. "
+"Choose which copy to keep."
+msgstr ""
+"Le calendrier distant a été modifié pendant la synchronisation de ce "
+"calendrier. Choisissez quelle copie conserver."
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["c6c385f881e587f2068efaaaaaf7bb9c13b210c4427a068eda41a2044a03907a",
+# "contextual:7f6b0b69f769fd20e1d2162d59abb5321944e93d658ad6d46d4660cd4b1e848d"]]
+#: src/controls/AgendaDialogs.qml:2765
+msgid "This action cannot be undone."
+msgstr "Cette action ne peut pas être annulée."
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["a9691b35a8dee3649c81b86897f5adee68cadbf74f9bc8bbf6ac2287a7e3a718",
+# "contextual:390774b9f67732eab0d0efa7d141514fa69192280f0fda47de1183b8341352be"]]
+#: src/controls/AgendaDialogs.qml:1809
+msgid "Thu"
+msgstr "Jeudi"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["a9691b35a8dee3649c81b86897f5adee68cadbf74f9bc8bbf6ac2287a7e3a718",
+# "contextual:4994f3785c9ec3f47befec40bcd9568b87e9b6e4590b570e4755373dfcf48570"]]
+#: src/controls/AgendaDialogs.qml:1850
+msgid "Thursday"
+msgstr "Jeudi"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["d2cc92daef949647d4aea4971884abc58f43a050ec920505949ef5f2ba8879df",
+# "contextual:ac0917837aa7976c1865c7989380804619eaf30947c0513b39871b1517ba78dd"]]
+#: src/controls/AgendaDialogs.qml:2070
+msgid "Time zone"
+msgstr "fuseau horaire"
+
+#: src/controls/AgendaView.qml:31 src/controls/main.qml:328
 msgid "Today"
 msgstr "Aujourd'hui"
 
-#: src/controls/main.qml:250
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["cc0b1e629314dd1d56eedbdf1faee593932a22a2a1436dd091f06ef3158e97d5",
+# "contextual:c05c062696d0d4135fc3e8b69407b42a81bf6fe2de23d31becdfad52ac00d616"]]
+#: src/controls/main.qml:288
+msgid "Toggle sidebar"
+msgstr "Activer/désactiver la barre latérale"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["9b85659249383d4c346e57b2f67a83a622293376e0a279fc588832e8910b2838",
+# "contextual:a9e00b3876f62458a4b19855ae7d47687f10e0c7d3d57e74cc70e53184ddc7f9"]]
+#: src/controls/AgendaDialogs.qml:824
+msgid "Token used to refresh access when it expires."
+msgstr "Le jeton est utilisé pour renouveler l’accès lorsque celui-ci expire."
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["e4c15e0b197d58c468589f5ba8b4b1d505bfdad83029ee005bee109b891f16c7",
+# "contextual:d7bc73db9d509731c57fc70d658d9a96d87a9c82f4373672a1e01422f73a7561"]]
+#: src/controls/AgendaView.qml:33
+msgid "Tomorrow"
+msgstr "Demain"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["508de741cefc5af862533191160f9c93ae5affe715aa1c4b86c27f82cb28306a",
+# "contextual:791f4345e0d0a9dc2ee0b9558a4fa29b8b090675c58e7b756835cbf525624f92"]]
+#: src/controls/SearchView.qml:41
+msgid "Try a different search."
+msgstr "Essayez une autre recherche"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["b906bf1dcf3d5c4eeaf2e12fe1079f6f9bb44b7528c8cd37d02c4b01247e1e07",
+# "contextual:390774b9f67732eab0d0efa7d141514fa69192280f0fda47de1183b8341352be"]]
+#: src/controls/AgendaDialogs.qml:1809
+msgid "Tue"
+msgstr "Mardi"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["b906bf1dcf3d5c4eeaf2e12fe1079f6f9bb44b7528c8cd37d02c4b01247e1e07",
+# "contextual:4994f3785c9ec3f47befec40bcd9568b87e9b6e4590b570e4755373dfcf48570"]]
+#: src/controls/AgendaDialogs.qml:1850
+msgid "Tuesday"
+msgstr "Mardi"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["8289a61db95eaa8d016c5ae9bbd919ee977c1e38073d0fa6718db122d24dd0dc",
+# "contextual:26421397cc3cb22f86ae3224da8111f36b87324fff09f4b0c11b271c332b8e41"]]
+#: src/controls/AgendaDialogs.qml:415
+msgid "University timetable"
+msgstr "Horaire universitaire"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["54fa32c25ec2e15553fcfcf07f4fba19143848f79c9ddd486ce90d20fded5ef4",
+# "contextual:e55b43086f30b6525f6057660a1a13d62ba6aae030b2f7532a90e96f74a9ec47"]]
+#: src/controls/AgendaDialogs.qml:1278
+msgid "Use remote"
+msgstr "Utiliser à distance"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["8517645f88520a8bfa112f740665e09de642fab7016fc6c6d360838332caf89f",
+# "contextual:194914bc5cef8254428adbeb8a3da718abd72ceb11f0fb64431f175bec8abac6"]]
+#: src/controls/AgendaDialogs.qml:722
+msgid "Username"
+msgstr "Nom d'utilisateur"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["757e36ad1619422a59b09f8390ab119f540a9bf759a52ccc90e6c1b43cc22742",
+# "contextual:102419b52b8cc781e208b489fabc2a0d2ea3c695663b2808cbe5d0c07e5c9bf9"]]
+#: src/controls/AgendaDialogs.qml:424
+msgid "Username (optional)"
+msgstr "Nom d'utilisateur (facultatif)"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["be9640e81867c8f827b4b7124d6e82aab55dad9be0b9c5099b5ae96ad5ba01f8",
+# "contextual:afee2852772e4501e8b54ae41c2104420f74b29c7e55a6a88d2aad7171742f28"]]
+#: src/controls/AgendaDialogs.qml:711
+msgid "Username and password"
+msgstr "Nom d'utilisateur et mot de passe"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["ce9d56686d447772846d21afb23daa49b178d51f71a27fe8d859acceb1c75e2f",
+# "contextual:c1caef4649511f68ae2b57a47bdf0f58ae295d4cf25ca29ec6cc314e9537f617"]]
+#: src/controls/AgendaDialogs.qml:723
+msgid "Username used to authenticate with the server."
+msgstr "Nom d'utilisateur utilisé pour se connecter au serveur"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["2e3f66608e4e07122c84232b4efd13840233c05bfd2cf0f7b4efcb28c0d3eb54",
+# "contextual:5138359c841d81f77cb87bbc3e304f1bf57e4424d07cbea8c7b638d1fd0e27d4"]]
+#: src/controls/AgendaDialogs.qml:1021
+msgid "Username: %1"
+msgstr "Nom d'utilisateur : %1"
+
+#: src/code/main.cpp:39
+msgid "View and organize your events"
+msgstr "Afficher et organiser vos évènements"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["2470a94a94069cd01a6e24452287f7f7106974b993aa60e9084370e25f6bec1d",
+# "contextual:2cb6174b14d119f19a174ebf9265d74e8360a72ad89ec41849ee4fc2e1e0a6eb"]]
+#: src/controls/CalendarSidebar.qml:304
+msgid "Views"
+msgstr "Vues"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["2a36428839a37e680cdce701c1100a695cf2cac101f81f594ba4ec8c8c8a8d3b",
+# "contextual:6eb34f3ce75f9f253535a65d3b19e307803afe3db128668d8712dee135575475"]]
+#: src/controls/AgendaDialogs.qml:25
+msgid "Violet"
+msgstr "Violet"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["2d5f175141bc2adbd8edb3f3607f539632faa9da2861ad12a0c343c2eee76bfa",
+# "contextual:390774b9f67732eab0d0efa7d141514fa69192280f0fda47de1183b8341352be"]]
+#: src/controls/AgendaDialogs.qml:1809
+msgid "Wed"
+msgstr "Mercredi"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["b906bf1dcf3d5c4eeaf2e12fe1079f6f9bb44b7528c8cd37d02c4b01247e1e07",
+# "contextual:4994f3785c9ec3f47befec40bcd9568b87e9b6e4590b570e4755373dfcf48570"]]
+#: src/controls/AgendaDialogs.qml:1850
+msgid "Wednesday"
+msgstr "Mardi"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["0934d42938492db46f5f936e5a2f94e74e314c7f054c6af4bb1c100deca005d6",
+# "contextual:c639a87bafbb17959a076f9fdd7a724c50201bd486f347fa2232870499c6e878"]]
+#: src/controls/CalendarSidebar.qml:32
+msgid "Week"
+msgstr "Semaine"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["49104dacdfe4127dd43d6a53e7732108d2f2b1fe782d048f8700c2363b52902a",
+# "contextual:8257926fb72f97e8b340ab8c7bf6164a2a14db73b2266a62cf8392d895c9e94c"]]
+#: src/controls/main.qml:37
+msgid "Week of %1 to %2"
+msgstr "Semaine du %1 au %2"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["4d8e5537b52e26777276f5cda1ecb69d219c94e8d75247086d4c8d09ac804fba",
+# "contextual:54ce032d205e811c120606e2a66d36ab144c2cca9922957491796f5f89ba6645"]]
+#: src/controls/AgendaDialogs.qml:1831
+msgid "Weekday position"
+msgstr "Position du jour de la semaine"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["0934d42938492db46f5f936e5a2f94e74e314c7f054c6af4bb1c100deca005d6",
+# "contextual:94f9dc3e9d81fee7b3d0ec1301ad26d80e93d2f3cfe02c9bea9dd436dbaddcf5"]]
+#: src/controls/AgendaDialogs.qml:1791
+msgid "Weekly"
+msgstr "Semaine"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["caaacb865b9cbf8f2a4de142372d3795f27963db79d61815cf15bff8cfc4ab74",
+# "contextual:134384ce32da75e250626f627dc0d28d0296ea539a0d746869eda4f9d9225dc3"]]
+#: src/controls/AgendaDialogs.qml:1196
+msgid "Write"
+msgstr "Écrire"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["561408ffca77b32b2c313ed5a97c6da5e45f93948dde12bbbbc9a61a3f790292",
+# "contextual:c639a87bafbb17959a076f9fdd7a724c50201bd486f347fa2232870499c6e878"]]
+#: src/controls/CalendarSidebar.qml:32
+msgid "Year"
+msgstr "Année"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["a2fe8e999e38ed3016d848721d6372030185b570a7d5b123f4bde36c4fbada71",
+# "contextual:94f9dc3e9d81fee7b3d0ec1301ad26d80e93d2f3cfe02c9bea9dd436dbaddcf5"]]
+#: src/controls/AgendaDialogs.qml:1791
+msgid "Yearly"
+msgstr "Annuel"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["1cc3a07a02ac9a44250675f24f917def611be7929b375204bd05239a21277fe1",
+# "contextual:b71ebcc13b87ef27bda7f8426741d1e5ae75781f60dd4285908ceecc5e65ea20"]]
+#: src/controls/AgendaDialogs.qml:555 src/controls/CalendarSidebar.qml:103
+msgid "e.g. Work"
+msgstr "Par exemple, Travail"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["1b555aed3ae2d90cc35d192ffebc3eb7c4264a39c34723b23da2fb523291798f",
+# "contextual:0a5ba2e836ac96bd7213d68912623611523f711f05c5e4d90531ff23aaedbc5f"]]
+#: src/controls/AgendaDialogs.qml:692
+msgid "https://server.example.com/caldav"
+msgstr "https://server.example.com/caldav"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["55e99fb43416e55273598f9a45fa48259e8cb26362dda43175395f5fa8749ebb",
+# "contextual:76472735140e5320c0de1302775c0343022083bc98abec02577b82f766c7d53f"]]
+#: src/controls/AgendaDialogs.qml:1051
+msgid "iCal subscriptions"
+msgstr "Abonnements iCal"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["58888b99b892cc1ef327952f9c2e2abd23ecc69af7d0173ae6599a34d6b11c91",
+# "contextual:6e0f2618655a8760ae3976352a0165c0ff866f3fa5a0277e938163c7d31de857"]]
+#: src/code/main.cpp:41
+msgid "© %1 Made by Nitrux | Built with MauiKit"
+msgstr "© %1 Créé par Nitrux | Construit avec MauiKit"
+
 #, kde-format
-msgid "Next Year"
-msgstr "Année suivante"
+#~ msgid "Kalendar Developers"
+#~ msgstr "L'équipe de développement de Kalendar"
+
+#, kde-format
+#~ msgid "Settings"
+#~ msgstr "Configuration"
+
+#, kde-format
+#~ msgid "Empty!"
+#~ msgstr "Vide !"
+
+#, kde-format
+#~ msgid "Previous Year"
+#~ msgstr "Année précédente"
+
+#, kde-format
+#~ msgid "Next Year"
+#~ msgstr "Année suivante"

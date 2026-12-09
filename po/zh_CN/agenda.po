@@ -1,7 +1,8 @@
+#
 msgid ""
 msgstr ""
 "Project-Id-Version: kdeorg\n"
-"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"Report-Msgid-Bugs-To: https://github.com/Nitrux/maui-agenda/issues\n"
 "POT-Creation-Date: 2025-11-17 11:51+0000\n"
 "PO-Revision-Date: 2025-01-14 19:44\n"
 "Last-Translator: \n"
@@ -11,63 +12,2126 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Crowdin-Project: kdeorg\n"
-"X-Crowdin-Project-ID: 269464\n"
-"X-Crowdin-Language: zh-CN\n"
 "X-Crowdin-File: /kf6-trunk/messages/maui-agenda/agenda.pot\n"
 "X-Crowdin-File-ID: 57126\n"
+"X-Crowdin-Language: zh-CN\n"
+"X-Crowdin-Project: kdeorg\n"
+"X-Crowdin-Project-ID: 269464\n"
+"X-Generator: TolkTolk\n"
 
-#: src/code/main.cpp:37
-#, kde-format
-msgid "View and organize your events"
-msgstr "查看和组织您的活动"
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["c23e62ece6489c46a484b4587e763140b656243a02ceb919dce28fce054346b8",
+# "contextual:facd710c61a6fb09de2416708346016cdf76ff1f89025cfa7ebc02e64bc9be16"]]
+#: src/controls/AgendaDialogs.qml:1324
+msgid "1 Day Before"
+msgstr "1天前"
 
-#: src/code/main.cpp:42
-#, kde-format
-msgid "Developer"
-msgstr "开发人员 "
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["330284137ff1784373dd0e502a7019039441013469ed5cfe8f5b11343efbaac4",
+# "contextual:facd710c61a6fb09de2416708346016cdf76ff1f89025cfa7ebc02e64bc9be16"]]
+#: src/controls/AgendaDialogs.qml:1324
+msgid "1 Hour Before"
+msgstr "1小时前"
 
-#: src/code/main.cpp:50
-#, kde-format
-msgid "Kalendar Developers"
-msgstr "Kalendar 开发者"
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["c23e62ece6489c46a484b4587e763140b656243a02ceb919dce28fce054346b8",
+# "contextual:4d48d601cd795546696513f40c86807f40c8554f17a0fb741066da326c196533"]]
+#: src/controls/AgendaDialogs.qml:2005 src/controls/AgendaDialogs.qml:2513
+msgid "1 day before"
+msgstr "1天前"
 
-#: src/controls/main.qml:22
-#, kde-format
-msgid "Cancel"
-msgstr "取消"
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["330284137ff1784373dd0e502a7019039441013469ed5cfe8f5b11343efbaac4",
+# "contextual:4d48d601cd795546696513f40c86807f40c8554f17a0fb741066da326c196533"]]
+#: src/controls/AgendaDialogs.qml:2005 src/controls/AgendaDialogs.qml:2513
+msgid "1 hour before"
+msgstr "1小时前"
 
-#: src/controls/main.qml:28
-#, kde-format
-msgid "Create"
-msgstr "创建"
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["1c01535c9ee9bb9bcce60abdff5d8f1d970ba2606b2a851445b51e257c070544",
+# "contextual:facd710c61a6fb09de2416708346016cdf76ff1f89025cfa7ebc02e64bc9be16"]]
+#: src/controls/AgendaDialogs.qml:1324
+msgid "10 Minutes Before"
+msgstr "10分钟前"
 
-#: src/controls/main.qml:92
-#, kde-format
-msgid "Settings"
-msgstr "设置"
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["1c01535c9ee9bb9bcce60abdff5d8f1d970ba2606b2a851445b51e257c070544",
+# "contextual:4d48d601cd795546696513f40c86807f40c8554f17a0fb741066da326c196533"]]
+#: src/controls/AgendaDialogs.qml:2005 src/controls/AgendaDialogs.qml:2513
+msgid "10 minutes before"
+msgstr "10分钟前"
 
-#: src/controls/main.qml:98
-#, kde-format
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["f7baf09c217f50ce68f47b2e7c4cb0b76ebe485cb5f7bea7ef2c2e25ebddad48",
+# "contextual:facd710c61a6fb09de2416708346016cdf76ff1f89025cfa7ebc02e64bc9be16"]]
+#: src/controls/AgendaDialogs.qml:1324
+msgid "15 Minutes Before"
+msgstr "15分钟前"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["f7baf09c217f50ce68f47b2e7c4cb0b76ebe485cb5f7bea7ef2c2e25ebddad48",
+# "contextual:4d48d601cd795546696513f40c86807f40c8554f17a0fb741066da326c196533"]]
+#: src/controls/AgendaDialogs.qml:2005 src/controls/AgendaDialogs.qml:2513
+msgid "15 minutes before"
+msgstr "15分钟前"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["457b8430be12985e037fe63795ea11d6a550af7d6f1d52176a44189fd3c6f01d",
+# "contextual:facd710c61a6fb09de2416708346016cdf76ff1f89025cfa7ebc02e64bc9be16"]]
+#: src/controls/AgendaDialogs.qml:1324
+msgid "30 Minutes Before"
+msgstr "30分钟前"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["457b8430be12985e037fe63795ea11d6a550af7d6f1d52176a44189fd3c6f01d",
+# "contextual:4d48d601cd795546696513f40c86807f40c8554f17a0fb741066da326c196533"]]
+#: src/controls/AgendaDialogs.qml:2005 src/controls/AgendaDialogs.qml:2513
+msgid "30 minutes before"
+msgstr "30分钟前"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["2561772ef6381bd8e3a4b2c3ab202868e938424a009bf5614142dead11171281",
+# "contextual:facd710c61a6fb09de2416708346016cdf76ff1f89025cfa7ebc02e64bc9be16"]]
+#: src/controls/AgendaDialogs.qml:1324
+msgid "5 Minutes Before"
+msgstr "5分钟前"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["2561772ef6381bd8e3a4b2c3ab202868e938424a009bf5614142dead11171281",
+# "contextual:4d48d601cd795546696513f40c86807f40c8554f17a0fb741066da326c196533"]]
+#: src/controls/AgendaDialogs.qml:2005 src/controls/AgendaDialogs.qml:2513
+msgid "5 minutes before"
+msgstr "5分钟前"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["ca353f4d6195f5e58ddd9ebcd1e951ed9c2ca8f99be57628d357fc095f523701",
+# "contextual:8eaaaadfda1ad60830274ceb6be9002256cf6b8b505d9ea7cfdf0efb0ec35aa7"]]
+#: src/controls/AgendaDialogs.qml:535
+msgid "A calendar with this name already exists."
+msgstr "已经存在一个名称为这个的日历。"
+
+#: src/controls/main.qml:376
 msgid "About"
 msgstr "关于"
 
-#: src/controls/main.qml:119
-#, kde-format
-msgid "Empty!"
-msgstr "空! "
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["19db75d92e23b46c490363f1fd989ce1ca1ab55c50e1b74b6426da5fa1eee5bf",
+# "contextual:a1298898d4d168c7e8675d11df8bde70302c4701ed800d72df279e21ee57b6ba"]]
+#: src/controls/AgendaDialogs.qml:744
+msgid "Access token used to authenticate with the server."
+msgstr "用于与服务器进行身份验证的访问令牌。"
 
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["061246bd31e084a7d6ccab434e3afc5abca7b50311fbc6f1872c3ee95e5b456b",
+# "contextual:e2121fb50f6b68007a2ed5fafdc12dedb54ab112809025cb4e3eea45a8cf1685"]]
+#: src/controls/CalendarSidebar.qml:401
+msgid "Accounts"
+msgstr "账户"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["d370044de300f03609dc5a5585fa0399a5b25739dde506e3d89554a126234f2c",
+# "contextual:def3771b743879aacaa1b2f65ad42950bab7d78067f9ba414e2c0f50cddc5227"]]
+#: src/controls/AgendaDialogs.qml:1044
+msgid "Add CalDAV account"
+msgstr "添加CalDAV账户"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["e72f87d8066bfeaec5601554071e512af6fc37c449ed404733e1b25efdfa22dc",
+# "contextual:ccd86971df810dbe51d217c56be443cab7e70855532d76755723c4e255c3c781"]]
+#: src/controls/AgendaDialogs.qml:1325
+msgid "Add Event"
+msgstr "添加事件"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["6f189d41755f885e5ad087c96bd1f16b57d8f19198e5e21eceffa88ded476b12",
+# "contextual:0cc85539332bb664e06e978ebbe8b31217cbc1552bc28656c3d3225c5559137f"]]
+#: src/controls/AgendaDialogs.qml:1736
+msgid "Add Guest"
+msgstr "添加宾客"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["6f189d41755f885e5ad087c96bd1f16b57d8f19198e5e21eceffa88ded476b12",
+# "contextual:abfa38ab5efbdb6e495f6e003620824f4ddd08eec06f0c62c423264a81736afc"]]
+#: src/controls/AgendaDialogs.qml:1763
+msgid "Add Guests"
+msgstr "添加宾客"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["b533e5f5dbb7192ea78fefba6a0ccaf094baa9b9c28276ee11966dee25d72c2d",
+# "contextual:8f90134a2ad3648adcef9337756a00e08a4a9ffdb2e031e8c879c276fda17ec8"]]
+#: src/controls/AgendaDialogs.qml:1218
+msgid "Add principal"
+msgstr "添加负责人"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["b7c81c816413775182efcf46e6f747ad3fad977a7f057d92e0e74d5b5b1a84d3",
+# "contextual:79abe39ce361624f8258dc8c17cb6993410d95c32ce5662e851a69b211d5cb54"]]
+#: src/controls/AgendaDialogs.qml:2058 src/controls/AgendaDialogs.qml:2566
+msgid "Add reminder"
+msgstr "添加提醒"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["499e394209a7ac7a5450e7867edbe4e4c940ea63eba7f996f36abc30e612019b",
+# "contextual:09494ab8fbe7dd03e9ad882acb9c9bec1b2717692d050e7e6eb8b29343b92be0"]]
+#: src/controls/AgendaDialogs.qml:683
+msgid "Address of the CalDAV calendar server."
+msgstr "CalDAV日历服务器的地址。"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["334c50c5bbeb2885228db20ebb42ee5c157cc2b7c88b3badaef26e36a30b1fb9",
+# "contextual:c6b775256f22bd199b19d99a1f2d4be305567879243a652be6eeb67f6993a27e"]]
+#: src/controls/AgendaDialogs.qml:787
+msgid "Address used to exchange authorization tokens."
+msgstr "用于交换授权令牌的地址。"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["b3a8d6068fbb3894e04c77ee1c3ab1219ca0ebe28dc5847518e6a297fa03df33",
+# "contextual:f33d98c20c92109186c6f0cce3de595f3ac152778436c85e7ca5630ad1bb42c3"]]
+#: src/controls/AgendaDialogs.qml:768
+msgid "Address used to start provider authorization."
+msgstr "用于启动提供者授权的地址。"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["bdbd4c3ec30b0b7998027344fab356c97561a6186c4d44dedc9c12a0a1637292",
+# "contextual:ae2405c88c54655e032fc4e0fb5b6d7dac57f9f1124778ce063064b844ad3921"]]
+#: src/controls/AgendaDialogs.qml:1890
+msgid "After occurrences"
+msgstr "之后发生"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["0fdf485f5bfd3762467100246df7a6ce45c3aa687c1645276e6e87240aa37199",
+# "contextual:4978da88cedf945e82f5e3471de8e9ce6839c122e0cd392b98ef8eb0746d3905"]]
+#: src/code/main.cpp:37 src/controls/AgendaView.qml:48
+#: src/controls/CalendarSidebar.qml:32 src/controls/main.qml:18
+#: src/controls/main.qml:40
+msgid "Agenda"
+msgstr "Agenda"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["0b97c851e4a7738669ccb55fda702ea8744a8eacf6a9e07c691532ababd263d2",
+# "contextual:6414a4ce41208a3f742306d9d2e540b442f5d9b8931d9d2644e3b01cceab9060"]]
+#: src/controls/AgendaDialogs.qml:64 src/controls/AgendaDialogs.qml:1471
+#: src/controls/AgendaDialogs.qml:2408 src/controls/AgendaView.qml:106
+#: src/controls/MonthView.qml:84
+msgid "All day"
+msgstr "全天"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["d5234258fd8482e19ad3f1dfd27dbf3e775d29e14460ee3de4a1d6b51cd0b459",
+# "contextual:948d0c58919e5427b49031acd806d0963729a6117ead706ba29b54ad2b845a0f"]]
+#: src/controls/AgendaDialogs.qml:23
+msgid "Amber"
+msgstr "琥珀色"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["df218114580a9588959b3b9b69a5d29c758eb060ffc51823efa13ae882e95d4b",
+# "contextual:acfea75026820af0328d145ab1677d8aae8047c6e11e14b1450f5749b0fd066d"]]
+#: src/controls/AgendaDialogs.qml:1990 src/controls/AgendaDialogs.qml:2498
+msgid "At a specific time"
+msgstr "在特定时间"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["35e7bf5aecefba32c374c84783f23225af74d9f819dd6c995d2191556c85f66a",
+# "contextual:fe317113510eec906976b44f23374d2851ec9e0b424c2c1eb7be3d800bb41981"]]
+#: src/controls/AgendaDialogs.qml:1675
+msgid "Attendees"
+msgstr "参会人员"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["6c422a32fa7a07abeae01c7e15a66576eaea8db2c0bcaa59622ff07bad014e57",
+# "contextual:942f1916f06fa45a49d6e6b6b8691e24ff784f1079d23d2a6022129aba02bfd4"]]
+#: src/controls/AgendaDialogs.qml:703
+msgid "Authentication"
+msgstr "身份验证"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["6cf2531ab1119b67ad2010040ae1ac73f817785684fccc26111b3b70ef5fcbe5",
+# "contextual:75989d0ef3cbbfd39253e47044e323b3f8fb248de7ac2cbdc4cd16830d266f78"]]
+#: src/controls/AgendaDialogs.qml:865
+msgid "Authorization"
+msgstr "授权"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["ae11521ed4b324fa3ca967ea5f25ae6b382a436be5eff191f16b984b7d34f220",
+# "contextual:05174803cf44e3e299d47efe9e1e831a230257d8f36789a03e542ae41e619a04"]]
+#: src/controls/AgendaDialogs.qml:1248
+msgid "Authorization completed. Save the account to continue."
+msgstr "授权已完成。保存账户以继续使用。"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["35fe9fd151785ec5b4ce4a4f1c1d7d9aa3bd1cbe1268bef4e8c82c18ce030282",
+# "contextual:81a7329f1a050a405c52c6c3d9cfb660918015ffe541a9ea27f71f2a2b43194a"]]
+#: src/controls/AgendaDialogs.qml:877
+msgid "Authorization started in the web browser."
+msgstr "授权已在网页浏览器中启动。"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["945c0c02de4bb0390478833f101a6f10b5a27e85ee72ce52d5401ebb7457522d",
+# "contextual:180e608e49e517022e616e641ba68351929f16a7ba63fdd8e23f95ef8f6b91a5"]]
+#: src/controls/AgendaDialogs.qml:873
+msgid "Authorize with provider"
+msgstr "使用提供商进行授权"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["7eb336e42cb5076b0eac0305418ecd8ff2833ad84645aedbe0d315ac017c798b",
+# "contextual:940d2cf74a400272ae64a848a22403c1d403be62e920e72fc21881f763060edc"]]
+#: src/controls/AgendaDialogs.qml:160
+msgid "Auto"
+msgstr "自动"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["fb924839fbc8045bcdd69f9f0dab2a4c089b130ba67cb59934eb76033c258703",
+# "contextual:7ef51f274495d98310d2a3b3614e08086aa1d07417688f498e2e9ab863a83c5d"]]
+#: src/controls/AgendaDialogs.qml:1990
+msgid "Before event"
+msgstr "活动开始前"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["3237ad1be5d2defda7f2ff0bf56d74c7569062db07649da990ea2228269aac22",
+# "contextual:acfea75026820af0328d145ab1677d8aae8047c6e11e14b1450f5749b0fd066d"]]
+#: src/controls/AgendaDialogs.qml:2498
+msgid "Before task"
+msgstr "任务开始前"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["67035e6b7f82acdb9ab43bb4925f377f4a7e5a5a3cc61b8eb3db2038364c3cf3",
+# "contextual:db5a60ada2a1d0d74febb3f0bd7a20c9d6e34ec0987c22d5ca675dcb6daf5e69"]]
+#: src/controls/AgendaDialogs.qml:21
+msgid "Blue"
+msgstr "蓝色"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["0b74045f21706f88d7bcfa80318909162f1953e3ac2a5290b61d4c3c4c24444b",
+# "contextual:50e8cbf05b4905e9d56243039cd8ecdc2d6a879802606d77600509e704b37199"]]
+#: src/controls/MonthView.qml:45
+msgid "Browse dates and events for this month."
+msgstr "浏览本月的日期和事件。"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["5e4e335e26276ae8ac0a871a407624d0f1e8fc81f7e00f7dd3309135482b94d6",
+# "contextual:90746750430f3d95b263acf4643ff6dbdb0d3beeac5fdd753c62428c0d1ecdb9"]]
+#: src/controls/YearView.qml:25
+msgid "Browse the months and select a date."
+msgstr "浏览月份并选择一个日期。"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["3f1fad4da191164e8d8fc3d415286ee7b1852541fa33a290088c8db9948a493d",
+# "contextual:36b798764ff8cef90617ec6f6a4d1f618bcd860ae76c26bc6371c2fead0330aa"]]
+#: src/controls/AgendaDialogs.qml:639
+msgid "CalDAV Account"
+msgstr "CalDAV账户"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["3f1fad4da191164e8d8fc3d415286ee7b1852541fa33a290088c8db9948a493d",
+# "contextual:5f412b1595ef8613d328ad33185a2fd19b043e60dbc79dc13d2c6eac43f417c5"]]
+#: src/controls/AgendaDialogs.qml:979
+msgid "CalDAV accounts"
+msgstr "CalDAV账户"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["a00f295cfbb0b1b3cb12ee87f2a0529da73839215f66ec758797a4d867e449fd",
+# "contextual:7c82b197eca4d112f9369a4a3ca260dc5e5d6f0d01b41bc0f0d2fef5eb6ed8b2"]]
+#: src/controls/AgendaDialogs.qml:1557 src/controls/AgendaDialogs.qml:2318
+msgid "Calendar"
+msgstr "日历"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["31778c393a390fb8ccd29fc401660506e2cff53d25afc7fabe0200d4a5b91d79",
+# "contextual:710440980258c10a6718f8a5115c8ea1b146b6454858cc2b63b074028d9189a4"]]
+#: src/controls/AgendaDialogs.qml:1115
+msgid "Calendar Permissions"
+msgstr "日历权限"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["6fddabe86fc171140c60a5e598739214f2ef9b0c375c2603eefd882294dd5acf",
+# "contextual:dec5feae3ac98ad52c7f66bdc06df9d2a078652afa1d5b7111ce63697754c613"]]
+#: src/controls/AgendaDialogs.qml:1273
+msgid "Calendar Sync Conflict"
+msgstr "日历同步冲突"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["7cdec8261680a757341e6c7dafbb3724e99eb736cf1d90e950abedea4e4d63fb",
+# "contextual:7b0ef1b7f3942a0ee01aed604b875b42a147be0b95b20d27a5c0a52623fc25c3"]]
+#: src/controls/AgendaDialogs.qml:682
+msgid "Calendar URL"
+msgstr "日历网址"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["a00f295cfbb0b1b3cb12ee87f2a0529da73839215f66ec758797a4d867e449fd",
+# "contextual:423fc11c82a2bd3f716d0a937839e93c4dc7de07e01c345779531d557a592740"]]
+#: src/controls/CalendarSidebar.qml:331
+msgid "Calendars"
+msgstr "日历"
+
+#: src/controls/AgendaDialogs.qml:319 src/controls/AgendaDialogs.qml:1144
+#: src/controls/AgendaDialogs.qml:1389 src/controls/AgendaDialogs.qml:1750
+#: src/controls/AgendaDialogs.qml:2270 src/controls/CalendarSidebar.qml:144
+msgid "Cancel"
+msgstr "取消"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["f6ed44ed7a95b06e53444ad1a2cea67fb11356a9cc0cf6e05d4901cd3887226f",
+# "contextual:60bf9e18a149ea116872e8381183750cc395d4d65562f200a7a6a5385227c503"]]
+#: src/controls/AgendaDialogs.qml:1697
+msgid "Chairperson"
+msgstr "主持人"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["0047b89365d991aa68d93afa6be5d3352d492d5f815cfd5f78cb9bed70c60427",
+# "contextual:fec045d5bdbae54dd6c6804910f1f6f10533baa981f973158a98581a68d473ba"]]
+#: src/controls/CalendarSidebar.qml:114
+msgid "Choose a preset or enter a custom color to identify this calendar."
+msgstr "选择一个预设颜色或输入自定义颜色来标识这个日历。"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["60d18a631fa15fa526470b7949ee2b9a6d2863894cbe590b66c377f0accffca5",
+# "contextual:1cae8302d2cf5d4ff468b52599052d5923947b30faaaf7d2cb35624d51504b0e"]]
+#: src/controls/AgendaDialogs.qml:569
+msgid "Choose a preset to identify this calendar."
+msgstr "选择一个预设来标识这个日历。"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["13c887c481e2e7471c948ad289b8a90a8e596d48770789183e3d3c5db88b7d26",
+# "contextual:e5191f174ff11a6bdfa9af98b6a4d7d7955563792ac8ca9cff529b30d7440d5f"]]
+#: src/controls/AgendaDialogs.qml:704
+msgid "Choose how to authenticate with the server."
+msgstr "选择如何与服务器进行身份验证。"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["ed84a1665f79b6ca43e821a4f81a050fb3a32f6a283a1df5ec69e09301ce2a4b",
+# "contextual:8c7a318dca081210f0a5917dc5bf5c4d21b8c6a1576944afd92aa71893b62fa3"]]
+#: src/controls/AgendaDialogs.qml:2104
+msgid "City"
+msgstr "城市"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["c5753de08c47e4beaa68a4a95bd76a1a2de1acb613e028d58efc6446a2281dfc",
+# "contextual:5c3875a3421837404827c144db78f36be2258a9826c24d3a51435294ca0c56d4"]]
+#: src/controls/AgendaDialogs.qml:2400
+msgid "Clear due date"
+msgstr "清除截止日期"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["0cafdc982f2c1aeefb3ca1755dc95f4b1b61d1b5d2e6f7362d02d9fdaabea5e2",
+# "contextual:a3a3f63a7a75ca53bf6c53faafdee098618e5bd94607c34146198787de2b9bd8"]]
+#: src/controls/AgendaDialogs.qml:2370
+msgid "Clear start date"
+msgstr "清除开始日期"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["fb1142bb85a343e41938a284970c7084893d3864fc8a45a1d093e4f9ed3dcc17",
+# "contextual:c2bf7d8f087ddfd4cb2c8cf0f5da31c61aa268d149656c0bd1668314724e930d"]]
+#: src/controls/AgendaDialogs.qml:806
+msgid "Client identifier registered with the provider."
+msgstr "在提供商处注册的客户端标识符。"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["ab008ef18dac8f830cfd4c58c9003e17c4cd4dc4689b44fbf5b81df1d65deb7c",
+# "contextual:e09cbb55b6165ad144bfc35e63a39cb39801f0f5e75288161cf1cccaddde8218"]]
+#: src/controls/main.qml:339
+msgid "Close search"
+msgstr "关闭搜索"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["070a8016fcc3dffbefd26e4d0c26cf5b7f46590ae9f1b65f0e2636581d05ffef",
+# "contextual:66cc7873798817f17a5789974900822e7d621dc8201bbe48f211b81a49a75480"]]
+#: src/controls/AgendaDialogs.qml:568 src/controls/AgendaDialogs.qml:1576
+#: src/controls/AgendaDialogs.qml:2337 src/controls/CalendarSidebar.qml:113
+msgid "Color"
+msgstr "颜色"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["f28461bb49c8564716309d575f90f72cf15b5c4667e40c2d037434bedb54a01a",
+# "contextual:9e0f62269857e4aa0678546ff148215d7ee7b645b02cf2af0d845b22c743ac85"]]
+#: src/controls/AgendaDialogs.qml:109 src/controls/AgendaDialogs.qml:2591
+msgid "Completed"
+msgstr "已完成"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["974d098ca3f8be628a2057392149d75762100f8570acec036df041e2a672bb95",
+# "contextual:69bf4fc1afce06eb508b83f1e79d8c6107a4d766a98edd39787696e2814042b2"]]
+#: src/controls/AgendaDialogs.qml:1642
+msgid "Configure additional event options."
+msgstr "配置额外的事件选项。"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["d56a511f498f7e734563da6418ee613b2a808fb6eac047f8877e3e94f22293eb",
+# "contextual:9058f44fa79f9f74ecd3de61c68280dc11ff8b2ddb788cb8a00f7c804f936d2b"]]
+#: src/controls/AgendaDialogs.qml:1663
+msgid "Confirmed"
+msgstr "已确认"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["a5574109f0208e899feb6b620feb3f1f686aded4ec939631420afc1bec51c400",
+# "contextual:ef7b9a52b1cf24f1a60073a0c656738b9219e4cf7679a99282c142b9bd2f27da"]]
+#: src/controls/AgendaDialogs.qml:644
+msgid "Connect"
+msgstr "连接"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["0e023b58a574fc997b74799e25300770cc57724d4f7705e26f6c5432040653cd",
+# "contextual:baf5b05279f3fa19fa8bf626f9893a51fd7ce9edb0f0626a37ca52a4e2cdddf7"]]
+#: src/controls/AgendaDialogs.qml:364
+msgid "Connect iCal Subscription"
+msgstr "连接iCal订阅"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["87af97154b23bd86c9934ed24df908d3233e82afa65fb1c2e93808eb1962a208",
+# "contextual:a5bd1a2d1fa7cb899b2f99a02323477784545c7da3cea0a2e430905be120135e"]]
+#: src/controls/AgendaDialogs.qml:27
+msgid "Coral"
+msgstr "珊瑚"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["5a510cb45d9b8f7bb57a4bfdde68be12ad49f5148afbbe236f6d2bcf1777f497",
+# "contextual:f27d744d223a5182cf8e1f2ab6397b29f91ba9058ef323142141e3bf262928cb"]]
+#: src/controls/AgendaDialogs.qml:890
+msgid "Could not save the account"
+msgstr "无法保存账户"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["deaa0e2e729d320fdb6615c9ea9f34dd07927b4933b9b490ac493ba2486e876d",
+# "contextual:03493b3221723e1748b6f230adaaf70ff10cdf1749a2190fd9f8894aaa179b2b"]]
+#: src/controls/AgendaDialogs.qml:674
+msgid "Could not save the account. Check the URL and system keyring."
+msgstr "无法保存账户。请检查URL和系统密钥环。"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["4519e7b1abc423ef5e1c306a42299644147577c7e33a0bceb4640b39ecd9d9eb",
+# "contextual:cc4fc4b5f3a3efc45ce400a6955ffe0977d031de9e49fe6a965d8c31bc0ddd92"]]
+#: src/controls/CalendarSidebar.qml:87
+msgid ""
+"Could not save the calendar. Use a unique, non-empty name and a valid color."
+msgstr "无法保存日历。请使用唯一且非空的名称以及有效的颜色。"
+
+#: src/controls/AgendaDialogs.qml:513 src/controls/AgendaDialogs.qml:1409
+msgid "Create"
+msgstr "创建"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["480103938cb0490df516d4bc2eaaa991a2cd89fb5f52fff9aedad0e35f98f0a7",
+# "contextual:07d7acc756ddba61971c9c4e6975c9f28626c401d6739d27b5d27425178ce6be"]]
+#: src/controls/TasksView.qml:36
+msgid "Create a task to keep track of things to do."
+msgstr "创建一个任务来记录待办事项。"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["08e9675213275d974777f9e39786327f9bde0cb3c7bea7ef77c2cceafa594803",
+# "contextual:8c4d93c78acbc49ca200ec1dc5100a575f525ffb73b54ec9418f86f7d375990e"]]
+#: src/controls/AgendaView.qml:67
+msgid "Create an event to see it in your schedule."
+msgstr "创建一个事件，以便在您的日程中查看它。"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["d2ff17f44817a3d71c26398c4aa52002d5b15f36a35751d34f0960690b3479f8",
+# "contextual:230c41e809fc8b0d553d10a02c9af3cbd3e86d667bf3a80b323f8046869811a9"]]
+#: src/controls/AgendaDialogs.qml:2276
+msgid "Create task"
+msgstr "创建任务"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["4eafa9e925b30bcdc99faefeb4a833b47194b0d4f6d7753cecfebea31a61d01a",
+# "contextual:facd710c61a6fb09de2416708346016cdf76ff1f89025cfa7ebc02e64bc9be16"]]
+#: src/controls/AgendaDialogs.qml:1324
+msgid "Custom"
+msgstr "自定义"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["781b07fdcb56b56af4cf96722ebefe3bbd445c897ad62f6e7bd8e7ac4488bf4f",
+# "contextual:833257116605ce6f9db85e6ac433164a050e698b49c4e9d7ff0e8f78db3b25d0"]]
+#: src/controls/AgendaDialogs.qml:588 src/controls/CalendarSidebar.qml:130
+msgid "Custom color"
+msgstr "自定义颜色"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["fd7b67c923cd4b3eee674729a32af80181fc58a52c8008198843db7cb03f7f58",
+# "contextual:ef34cabd618122f00cc95786f140952c65a0f73104fe87bbed599f46e228ef16"]]
+#: src/controls/AgendaDialogs.qml:1791
+msgid "Daily"
+msgstr "每日"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["895cd52fbbb64cd430f1099d5bda428d7a3547a2c524cc6c717c17b68a7869e5",
+# "contextual:228d3287a2359054ef5d7603ac0274734b33b98ccb094936b898720019925486"]]
+#: src/controls/AgendaDialogs.qml:1529
+msgid "Date end"
+msgstr "结束日期"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["760506491eef14679fd921a6f18c6dcc7970cda802e567d0ea692da69c7709a6",
+# "contextual:daa0fc0d7f339b652fc279e4a4938a45b218efdf8fe503f2f1968b2d28206719"]]
+#: src/controls/AgendaDialogs.qml:1505
+msgid "Date start"
+msgstr "开始日期"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["70d0c1b33626ba4be4e1d36dd7caaff6fda083f227da2728f9afebff0c500659",
+# "contextual:f90fb4e94cbcfea1698eec9d1054bc9d31a0b83fadecc48aad107125a817dcb4"]]
+#: src/controls/CalendarSidebar.qml:32
+msgid "Day"
+msgstr "日期"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["6be81027e007419ce8ec2211bed7f92fcfd2bc6b6dbe80e83d16caee0c9293be",
+# "contextual:5ce651f5f4c314f836877222674ef08580d77d82ca4d169186a0bdf644d23c15"]]
+#: src/controls/AgendaDialogs.qml:1831
+msgid "Day of month"
+msgstr "月日"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["844b8cc8dff7c1d87b0f840c0a1271b227b332288a1a947f24fd376bfd12c1c9",
+# "contextual:e8b6b7d7ce4e993c9aa3275812c5b92b36954aa7e0aa85c676254592312f4ae6"]]
+#: src/controls/AgendaDialogs.qml:20
+msgid "Default"
+msgstr "默认"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["2f9daa828907b93ff8a00d41a16828e0c6388bf3a95dadf816c8ee9c3bdac37d",
+# "contextual:dc8b66691296ec2971be04b29d4b5c276c2f37957066ed16ac4b36e0d550b303"]]
+#: src/controls/AgendaDialogs.qml:1395 src/controls/AgendaDialogs.qml:2204
+#: src/controls/AgendaDialogs.qml:2621 src/controls/AgendaDialogs.qml:2770
+#: src/controls/CalendarSidebar.qml:270
+msgid "Delete"
+msgstr "删除"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["dd9ac9eb8186dfd82e2ec1a8d53ce67aef38af3cc8f510b06be697e405dd314d",
+# "contextual:8b3b12764c5dfdf9d8e08abfdc2687f22384bde77e4b9ca12c4e7445ba876bcc"]]
+#: src/controls/CalendarSidebar.qml:217 src/controls/CalendarSidebar.qml:264
+msgid "Delete Calendar"
+msgstr "删除日历"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["7d4fcc1c8d9e5a468168cec0eb05b21cbe9a32a54a72a9e5272aa302032811d8",
+# "contextual:98a3e7d91d914d973b2967643ecf5b597eadd020ec243fd42b23e7027dad2a61"]]
+#: src/controls/AgendaDialogs.qml:2764
+msgid "Delete Event"
+msgstr "删除事件"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["442a12edd8ca6461391d08ab54aec4abf6d5d38ca28cd8aadf9458d68b6da8b2",
+# "contextual:96ea301098bd2684fe1d693dd6af9bc024e4fbee19beac84a9042ba324b9c411"]]
+#: src/controls/AgendaDialogs.qml:2621
+msgid "Delete Series…"
+msgstr "删除系列…"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["29dfebea0fdac1f6f358efd38d736a80603baabfb67b527073f78a29b89711c5",
+# "contextual:98a3e7d91d914d973b2967643ecf5b597eadd020ec243fd42b23e7027dad2a61"]]
+#: src/controls/AgendaDialogs.qml:2681 src/controls/AgendaDialogs.qml:2764
+msgid "Delete Task"
+msgstr "删除任务"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["41b418d89c728b7b53cf0bfc9c97b2d855fd5801c812d9184a28309ce389e84b",
+# "contextual:96ea301098bd2684fe1d693dd6af9bc024e4fbee19beac84a9042ba324b9c411"]]
+#: src/controls/AgendaDialogs.qml:2621
+msgid "Delete This Occurrence…"
+msgstr "删除此事件…"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["f8f7daa797abbfccd3e6f045d11428edea1a56c2f428f46b62e3a0a490d424c4",
+# "contextual:0200059adc4661799ff012eea87b10d6c968cedabf7ecbcaa141cf63f2054304"]]
+#: src/controls/CalendarSidebar.qml:265
+msgid "Delete “%1” and its events? This action cannot be undone."
+msgstr "删除“%1”及其事件？此操作不可撤销。"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["dc2ba467fc7ac96247845dffd59b5ee8c479e039e398c07e39b293f81a21c040",
+# "contextual:19e1921098f56c76dd9d6c4247ce391657bcd9f5b44e8eee47cf1ef03851be04"]]
+#: src/controls/AgendaDialogs.qml:1633
+msgid "Description"
+msgstr "描述"
+
+#: src/code/main.cpp:44 src/code/main.cpp:45
+msgid "Developer"
+msgstr "开发人员 "
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["7eb0a3254bf5691bfb2fcdfb125d7eac658903d0b3481f6bdaa64f166b830697",
+# "contextual:06a089693dc743783a929659d0a1ae35057f4477abd12947e26b83aecf5f2f1c"]]
+#: src/controls/AgendaDialogs.qml:407
+msgid "Display name (optional)"
+msgstr "显示名称（可选）"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["ebdc3594be5c41f326904e3473f52cbcdab5b2dff50e7afe427322db4718d562",
+# "contextual:ef34cabd618122f00cc95786f140952c65a0f73104fe87bbed599f46e228ef16"]]
+#: src/controls/AgendaDialogs.qml:1791
+msgid "Does not repeat"
+msgstr "不重复"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["7589d263a38db3247ca6715645927b38e9b70aacfe9a2213ac5daff7c65276a6",
+# "contextual:9b6af00eb2d05f8e1480f7fc64983b54c3014cdd1f56329f5112add0d56e065e"]]
+#: src/controls/AgendaDialogs.qml:104
+msgid "Due"
+msgstr "到期日期"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["31802424217f51b030512cf9a6a8392c52e844b367f7e809e581f7391bad229c",
+# "contextual:a7994b987465115649bcf2b5b9e2d4e9ea0b4825fab428e6a99d8b4010a5d6da"]]
+#: src/controls/AgendaDialogs.qml:2385
+msgid "Due date"
+msgstr "截止日期"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["15f26621cdce96553e1906ec8b74ad2872f8f55f486ead3220f73ac62173b18f",
+# "contextual:ab10646a4c0a7d1dec695fad7b3485c86310b6a8d0aa2593fdcd99ad35f7398d"]]
+#: src/controls/AgendaDialogs.qml:2436
+msgid "Due time"
+msgstr "截止时间"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["8d9792bc0110d150949f820077c1f9f9b3e414bb5bd00039c478c457d7d26775",
+# "contextual:b8c230eb851bc1614114f234e6d5fa1c7514a830d243dea450b3f4308a7709c4"]]
+#: src/controls/AgendaDialogs.qml:2700
+msgid "Edit Account"
+msgstr "编辑账户"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["db3a77d44f55d9f8a83681c878bb4e69b6a10eb7d4d57792a56fa559b693d9e8",
+# "contextual:a94cc1183ccf191ac3b4a1306fa69dedcb0961067b35dcf987ff6d0526bba285"]]
+#: src/controls/CalendarSidebar.qml:67 src/controls/CalendarSidebar.qml:177
+msgid "Edit Calendar"
+msgstr "编辑日历"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["fbbb7494088c0da1720c065cd15caa0659dac302f1373cc4939310cb5ed2d3f3",
+# "contextual:d3c3fdf3290bc9eea978ff14b50427a9562c1298e6fdea7d7e89e1b33894e330"]]
+#: src/controls/AgendaDialogs.qml:1325 src/controls/AgendaDialogs.qml:2608
+msgid "Edit Event"
+msgstr "编辑事件"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["1f8732f1de5491b2392fffd8ea4cd81f079fc35081214981706992ffb0650d81",
+# "contextual:a0627660f1a976d627263c7107e308cf9e31f4d2cd6f99f2d69a2afbd0561aae"]]
+#: src/controls/AgendaDialogs.qml:2235 src/controls/AgendaDialogs.qml:2664
+msgid "Edit Task"
+msgstr "编辑任务"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["fbbb7494088c0da1720c065cd15caa0659dac302f1373cc4939310cb5ed2d3f3",
+# "contextual:43680b9282b6fb9b35fea31a7ffec39702ea7342c5f0ebcb8e4f9d83cf711e7a"]]
+#: src/controls/AgendaDialogs.qml:2205
+msgid "Edit event"
+msgstr "编辑事件"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["1f8732f1de5491b2392fffd8ea4cd81f079fc35081214981706992ffb0650d81",
+# "contextual:eee97a2ae5738cc0a38c309baa56b3fdab71c80fae18ba57e7cabe15f51e3a11"]]
+#: src/controls/AgendaDialogs.qml:2167
+msgid "Edit task"
+msgstr "编辑任务"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["1b2714b812d42f77857cb5112675890886f9bb03622b8714d5bd3174b077ce8c",
+# "contextual:e61b06ac05ec3770cf9b12c172bbd6981c6a3080f6ede1deeb05ad3ce4c37677"]]
+#: src/controls/AgendaDialogs.qml:1724
+msgid "Email"
+msgstr "电子邮件"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["6d33a1119ec42738277be76b441d1e54446ea4666cb62f36027811ec8c9db96b",
+# "contextual:2a304dd2555f214f4435d2407681f49d68eba3e44bb61fda64e84a871ec13d44"]]
+#: src/controls/AgendaDialogs.qml:395 src/controls/AgendaDialogs.qml:690
+msgid "Enter a calendar URL."
+msgstr "输入日历网址。"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["61d2196da78ee9c557c1cd5027450a1fa2b5ed879b585aa8e89eb2713ff5715d",
+# "contextual:1a70d222c690b37721a351955e77868524d0eb8c7ab6592096f397c0414708d6"]]
+#: src/controls/CalendarSidebar.qml:131
+msgid "Enter a color in #RRGGBB format."
+msgstr "请输入#RRGGBB格式的颜色。"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["b08eff6a4643656074ef4bb2924a231066909be930517d60b86cbe0fe3565e66",
+# "contextual:bae9c8fbeb7af05714c38847a03a1e6878bccb68ec65603183cfa08626549e85"]]
+#: src/controls/AgendaDialogs.qml:548
+msgid "Enter a unique name for this calendar."
+msgstr "为这个日历输入一个唯一的名称。"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["5cd6f1a80d7a5d6254bac2da944ba5f7a2997a7fa9de1a510d300dc89f0f8979",
+# "contextual:5374ef50fb85dc7f04f34a7e66f648d8aa077432a7300859ac38884521f7d9aa"]]
+#: src/controls/AgendaDialogs.qml:589
+msgid "Enter any color in #RRGGBB format instead of a preset."
+msgstr "请使用#RRGGBB格式输入任意颜色，而非使用预设值。"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["971c59ef323b633571421fe50c139994031e65483c8629892b8b2e628c12df91",
+# "contextual:e30c405a196db8c8d5f9d8dc9bf9f99432e560d87d0ed6c874d9614364b60cc9"]]
+#: src/controls/AgendaDialogs.qml:757
+msgid "Enter the account password"
+msgstr "输入账户密码"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["3c364191c66ae751f0733bf98d1a061e67ed6e77d6c0272516da90e2c32579f4",
+# "contextual:fe49e1c81565c795ec201f9fa55281a41f3111069a5f7a68d86260e3819b3705"]]
+#: src/controls/AgendaDialogs.qml:754
+msgid "Enter the account password."
+msgstr "输入账户密码。"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["d1e6216c1e6b41342890e78a5321925c3dcd3bc3e92e5bce9cee96dbf680b983",
+# "contextual:7b87245d79f849e2063a933e1283ec4303e5ef17647c4eb215fa9043f9857fe7"]]
+#: src/controls/AgendaDialogs.qml:733
+msgid "Enter the account username"
+msgstr "输入账户用户名"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["92bc3d4ab6f67fc83dd6026e24b6157a09ce01088f1b26e5f7aac35f8f430f14",
+# "contextual:fc6926e9dbd98f222957137052a6f43dd5fe1cfd0e3aa6c6d63cfa613698346b"]]
+#: src/controls/AgendaDialogs.qml:730
+msgid "Enter the account username."
+msgstr "输入账户用户名。"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["1aec7125a984d82cee285b015ca03decdfa69560a163bda4c8af72eb663c276b",
+# "contextual:4bfde635e67cc69391f730f4ad649c62fbd32d31a2a5ccbe19cf9d0e9efbfaf8"]]
+#: src/controls/AgendaDialogs.qml:454
+msgid "Enter the feed password"
+msgstr "输入订阅密码"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["1d8c0e2fc0a344ddd7a416f6cbb19a0bf97ff8706bfff63bbdb856157e50c081",
+# "contextual:189bee655c44650c0f4f31bdeb223e3d14d79ad3ecbc0d3bbf78a38a8638783b"]]
+#: src/controls/AgendaDialogs.qml:433
+msgid "Enter the feed username"
+msgstr "输入订阅用户名"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["c039ca857a5b638d76d515cbee03e2efb0cf4f53ac2261f7144a009bef9a4bf9",
+# "contextual:3225d68b5c78cb10b7623c45bd39c4484147510c3a39b36c1dd87ec08ef78a77"]]
+#: src/controls/AgendaDialogs.qml:2198
+msgid "Event Details"
+msgstr "事件详情"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["ee1099ddf29ba33c3230ba6ccf8032f7a53f5ad519b2ee14301122aad4bf73d8",
+# "contextual:f557d723b40d605175c8d1f173b86128aba9af2258f9e3875bbbe08380773e6a"]]
+#: src/controls/AgendaDialogs.qml:1460
+msgid "Event title"
+msgstr "事件标题"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["b807cf9c3b7125af35e4862b9c1d799be9ebe13c7916daf998b2ea6ab1cd6765",
+# "contextual:fa1e6066049d3e0a902ffdabbd811429a5248377d0f46cd1ac0fb30eea20e94a"]]
+#: src/controls/AgendaDialogs.qml:1461
+msgid "Event title cannot be empty."
+msgstr "事件标题不能为空。"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["a8062decb28682cf365f3d0685b18829771070ea0292162f9e219bfb897fed0a",
+# "contextual:29ae3feedf4ca3c1a8e7156982723abf8c4db465779f56617aec8fd89d130bc4"]]
+#: src/controls/AgendaView.qml:49
+msgid "Events for this 31-day period"
+msgstr "此31天内的活动"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["9c59dbc5f2f815615c3eb450b42eb46d415e93ee31ad3acf55f4ae9ba6609c39",
+# "contextual:5fbe61930af17036b31783c2d0667bf2dbb7461ecfa0f12f8981f9f33f6e2840"]]
+#: src/controls/DayView.qml:25
+msgid "Events for this day"
+msgstr "今天的活动"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["f3afd958f9f22e170bb9522851de69d6ff3d8759b5c3828f0a5d6a3b633a3bbf",
+# "contextual:2315e5b65842a9059689e64f3f35e2543bcf88fc9b4a20f2532f175f598150d5"]]
+#: src/controls/WeekView.qml:41
+msgid "Events for this week"
+msgstr "本周的活动"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["3f2cb20f37c866dcf7c104abed666f624fcaebfcbf2e119a55f55939441828e5",
+# "contextual:7c013b32bbdae3288788ae352fcb8215953bd43f91bdbdf108d5b38fb2652a1b"]]
+#: src/controls/AgendaDialogs.qml:1959
+msgid "Exclude start date"
+msgstr "排除开始日期"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["91e428737f323649a269052691cbb9e6595ed4a9740bc9dcb4931a66bbfbc5da",
+# "contextual:a24428807d83c02494ed587ce509f6cf4bd59d70f30c82581f3429d1801873f5"]]
+#: src/controls/CalendarSidebar.qml:186
+msgid "Export Calendar"
+msgstr "导出日历"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["efde7b18713937255760a134be8c698aaebd2d917d666c1339877436cdf656cc",
+# "contextual:377269d33d7697f15e214905e97c2d7fa3608343f5e3ac64b673fff950c45015"]]
+#: src/controls/AgendaDialogs.qml:387
+msgid "Feed URL"
+msgstr "订阅地址"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["3be840ddb0b08feef493be6ad2c73520b26278e3e9e50d3e1ad27b5089a18215",
+# "contextual:86e2ebcf94597c183d1a83d6f06d4e82438f79f863ab00d1f45d18a251d32430"]]
+#: src/controls/AgendaDialogs.qml:2452
+msgid "For an all-day task, the start and due dates must match."
+msgstr "对于全天任务，开始日期和截止日期必须一致。"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["d03841f3d913866d62fdf5c3119d7b52ae665c936e1bf7a870349e5fe0dc3fd8",
+# "contextual:4cc4d04ff69dd6642c9514b0bddbb59c017a04ac8348e9633e76fcbcba8e1732"]]
+#: src/controls/AgendaDialogs.qml:425 src/controls/AgendaDialogs.qml:443
+msgid "For feeds requiring sign-in."
+msgstr "对于需要登录的订阅源。"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["572388f3b096b8174a6b6704f43f37d6e7a100b9b75dc6ddb273ea843f9ab601",
+# "contextual:348f4992fae286d8d8d6c7032e0fc2c7e121a01cc52372c3c93adda9a85ab056"]]
+#: src/controls/AgendaDialogs.qml:1809
+msgid "Fri"
+msgstr "周五"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["6e5969e50e4df390c1a7d1954cdcf377f3d78d0dbadf489d8fda0e7ecdf48c09",
+# "contextual:a2657f735f18238bba754e3649e3a52f96df13918d4cac97f0339497a0bca82f"]]
+#: src/controls/AgendaDialogs.qml:1850
+msgid "Friday"
+msgstr "星期五"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["fa96079c3b2f73415ff50926506e7b280233a068ef902aa1ae7009947cb3d723",
+# "contextual:f1b47f7eaccff569251ef0def68fd052f4d8af2ea8fe0c8b6d93bf7405f29704"]]
+#: src/controls/AgendaDialogs.qml:320
+msgid "Go"
+msgstr "前往"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["9f87d2ee1d57e002c9875de97caa5b54d692d63a9c035686d86ab2a0a05abe05",
+# "contextual:feaaea778bedd7def0da86ed11d8eccd143d520fe7ed61fb158a7ec5f170d37e"]]
+#: src/controls/AgendaDialogs.qml:317 src/controls/main.qml:221
+msgid "Go to Date"
+msgstr "前往日期"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["051e67d913f4a72ed2c58b25acecf2a27a4796c98b7b1c6f740783a4c3e0ff40",
+# "contextual:4d23e0df2424a10baa921eb9cba8f7bc795cb752a0629edef4cda5c5c8bf93ac"]]
+#: src/controls/AgendaDialogs.qml:28
+msgid "Gray"
+msgstr "灰色"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["30c83dc25b12c32c466f0e53d832734caacf0474ebf33c63cdf92e9e8895e092",
+# "contextual:5a539761ab8520d61310d75a5a25d14a37ca88a743e89de10f3b8a47a561f390"]]
+#: src/controls/AgendaDialogs.qml:22
+msgid "Green"
+msgstr "绿色"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["59edbff6f4ed9ba1b5a7daba621f229fbc2bb94d6954bca9c2802ca29cda11de",
+# "contextual:f81b532ed3bc3c129122e23bfa57e1d40ddad10123fecc25be8e3731dd7b4e8d"]]
+#: src/controls/CalendarSidebar.qml:170
+msgid "Hide Calendar"
+msgstr "隐藏日历"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["33ad070ac24f58e43b4bbfdecd7443814dd819f860ac49f3db723c4f7ed2ab03",
+# "contextual:900399bd0ba70ad223caa6180f88cc3e8d9c81f520821d84ba7b0c73bea2d187"]]
 #: src/controls/main.qml:235
-#, kde-format
-msgid "Previous Year"
-msgstr "上一年 "
+msgid "Import calendar"
+msgstr "导入日历"
 
-#: src/controls/main.qml:243
-#, kde-format
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["6707de42c29ddf4e778897f923f1aa645ac2859141345ce375df6baa39f42c72",
+# "contextual:f8240219e763550f20964caf6af9981872dd46fd593962eeb691be3f43596d31"]]
+#: src/controls/AgendaDialogs.qml:109
+msgid "Incomplete"
+msgstr "未完成"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["2f3330cba7e8bc521d990338b7e5018f2e6dcb5a6786ee77fded80ad0ea14352",
+# "contextual:f384b177ade782bce27356902e012a1259325658956a3c71c1c5252437c6aa57"]]
+#: src/controls/AgendaDialogs.qml:1283
+msgid "Keep local"
+msgstr "保持本地"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["18743f8e5e0fa883e7143ad976aa921f0701e4d0b9298eb0b34ea7a86f41ada5",
+# "contextual:02a4a232f851f1e1a2a25985d582a7d99a7a3db6fff42ba6716612fdabdff89e"]]
+#: src/controls/AgendaDialogs.qml:901
+msgid "Keep this calendar synchronized automatically."
+msgstr "保持此日历自动同步。"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["fe54014bf32e3d7c7092170d84bbb2270f2770c22b0014152b9a3d7045c3cace",
+# "contextual:a30eb50e2e30ce1773cb7f8440073479dcbccfa99fc5293412a2403abeed5969"]]
+#: src/controls/AgendaDialogs.qml:937
+msgid "Local calendars"
+msgstr "本地日历"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["1fb4d574da92f1c182183f205b77a1fcfc538ab438a04f2399ceac29687a7a56",
+# "contextual:911621449506e452fb73767040a96d88a0adb44ce0ea576619bd110b76d36825"]]
+#: src/controls/AgendaDialogs.qml:72 src/controls/AgendaDialogs.qml:113
+#: src/controls/AgendaDialogs.qml:1593 src/controls/AgendaDialogs.qml:2460
+msgid "Location"
+msgstr "位置"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["4a177860af4226340aadcb4334448e9e8acd879ec855c4bf8f66ed8d2594b960",
+# "contextual:2f7318d85a135a8782f574446cdac7e2d65af6f24319ff46b72f016b4839ccbe"]]
+#: src/controls/AgendaDialogs.qml:931 src/controls/main.qml:367
+msgid "Manage Calendar Accounts"
+msgstr "管理日历账户"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["dd2ef4b358cd5f4bc09873d19086e69c8b64d48d8d8393c7ee58247fe84a7277",
+# "contextual:7c41094bbf04e648e2a17f996c8dabc1015a0fcaa46b95949de79e18037a2b08"]]
+#: src/controls/AgendaDialogs.qml:2671
+msgid "Mark Complete"
+msgstr "标记为已完成"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["554b08fed5b364867105a9076ab5f0c2d1d52b352c20fbdb19e5a0c10e6f7974",
+# "contextual:7c41094bbf04e648e2a17f996c8dabc1015a0fcaa46b95949de79e18037a2b08"]]
+#: src/controls/AgendaDialogs.qml:2671
+msgid "Mark Incomplete"
+msgstr "标记为未完成"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["c430f4c12eaa146a615bb25c68b47ed19a30f24bb2e6af0f847752ae99157566",
+# "contextual:348f4992fae286d8d8d6c7032e0fc2c7e121a01cc52372c3c93adda9a85ab056"]]
+#: src/controls/AgendaDialogs.qml:1809
+msgid "Mon"
+msgstr "周一"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["56451fdf19c23fb6d70849293cb84781285db593a0129c6567fabaf584cde0f3",
+# "contextual:a2657f735f18238bba754e3649e3a52f96df13918d4cac97f0339497a0bca82f"]]
+#: src/controls/AgendaDialogs.qml:1850
+msgid "Monday"
+msgstr "星期一"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["a27822d1350647af7258dea57ed2d49aca1f48436bc156c560c35f72b245fa57",
+# "contextual:f90fb4e94cbcfea1698eec9d1054bc9d31a0b83fadecc48aad107125a817dcb4"]]
+#: src/controls/CalendarSidebar.qml:32
+msgid "Month"
+msgstr "月份"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["68b21af949decffb23d26143f641f08d40fe4f75d78a1c1ca58e13a4849cd896",
+# "contextual:ef34cabd618122f00cc95786f140952c65a0f73104fe87bbed599f46e228ef16"]]
+#: src/controls/AgendaDialogs.qml:1791
+msgid "Monthly"
+msgstr "每月"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["d44e9b3d3b31d37b4f0cd94f7861383519f9ec0cf59b953596627a3e7706bfbc",
+# "contextual:d8128d5c0cb145695e2d4d7775e4ad97ce86a80b68a0a6ea86a24793c9176eb3"]]
+#: src/controls/AgendaDialogs.qml:547 src/controls/AgendaDialogs.qml:1716
+#: src/controls/CalendarSidebar.qml:100
+msgid "Name"
+msgstr "名称"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["8b977ea89375b5334e6d5d5e2ee94531f86b4495b2427c90c7fb440c473f36d7",
+# "contextual:9c3e9ea788f319e80fa44a1b06f190386c499df31e0c1381f28ad85ea02ba6c3"]]
+#: src/controls/CalendarSidebar.qml:101
+msgid "Name shown for this calendar."
+msgstr "此日历显示的名称。"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["c72736739a21f1fcf6c891c021ea9c92e8fc6e19a9a63b6fe647faca190ca540",
+# "contextual:2ca8ff5d5f3914273e4d4e80b9b7ba3866fd6a32f8623a93d2e9772e0b1da7e2"]]
+#: src/controls/AgendaDialogs.qml:408
+msgid "Name shown in the sidebar."
+msgstr "在侧边栏中显示的名称。"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["ab27425161a8da8433ce2e0e01d40b8d9c6ea0059e999ab38a84cead212c6cf2",
+# "contextual:ae2405c88c54655e032fc4e0fb5b6d7dac57f9f1124778ce063064b844ad3921"]]
+#: src/controls/AgendaDialogs.qml:1890
+msgid "Never"
+msgstr "从不"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["2caf9147d896873c2507a1d5197a188d68dd6bd47a70451fae6e6ac6a12e7587",
+# "contextual:ef9fac3490afff8508a6b2678970e1a5cb5cd10d98ac29350ebb746a4421ea4a"]]
+#: src/controls/AgendaDialogs.qml:477
+msgid "New Calendar"
+msgstr "新日历"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["8b92d286b0c11485c565ee7ce36aeaa27dc2c2c30512c7dd5eea0e836d9c7d7f",
+# "contextual:88523e7d53d34139db2aa2f7a142ce56d8d9a4402164da3f133cf16e85239fbb"]]
+#: src/controls/AgendaDialogs.qml:2644 src/controls/main.qml:207
+msgid "New Event"
+msgstr "新建事件"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["6bee2372805a2fd73ff12149f28844dea40e194a0a074087c421d67c53ae3515",
+# "contextual:bf86742e63d229cce3506f4e681ac62bf6d6f8b824d267c504031594cd7306cb"]]
+#: src/controls/AgendaDialogs.qml:2235 src/controls/AgendaDialogs.qml:2651
+#: src/controls/main.qml:214
+msgid "New Task"
+msgstr "新建任务"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["62f45c889ae8f5fa49757b68aad33d54081c09f4dfae1a0c1342d8ae88c6874e",
+# "contextual:f2818b6942cc9a8db40d25502910f072d508e6a44b79af3c52d153263cee465c"]]
+#: src/controls/AgendaDialogs.qml:972
+msgid "New calendar"
+msgstr "新建日历"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["812103283bb73278b1ed9edfc603c638ab05ff6271bb25f5398b8ac9b779038d",
+# "contextual:e1271125dc978ff8fe3c23136c5ba34efc2603ef6c3d098b84b2a4b291e93421"]]
+#: src/controls/main.qml:313
+msgid "Next period"
+msgstr "下个周期"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["fc7a98a68bf62a4da5d89dd444c467f63c83106d2c42ef07e26b70393424e2ac",
+# "contextual:facd710c61a6fb09de2416708346016cdf76ff1f89025cfa7ebc02e64bc9be16"]]
+#: src/controls/AgendaDialogs.qml:1324
+msgid "No Reminder"
+msgstr "无提醒"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["8f5e2b1dc48e53bc5c44237e044610b334c7542c6731cf47204585eeae742698",
+# "contextual:58ec6ea7563426724d15ad96524930db711c14bcc7cf17fd836ebb8f5bdf99f5"]]
+#: src/controls/SearchView.qml:51
+msgid "No date"
+msgstr "无日期"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["2c6bb89ed457d263e8f91714b04b917128716d3a55c4291df8f32cd6c71bb440",
+# "contextual:420453b0ffa062e2dbdfca2c21b2f77ae6593df912f2e2f21389c71fcd574c43"]]
+#: src/controls/AgendaDialogs.qml:107 src/controls/TasksView.qml:67
+msgid "No due date"
+msgstr "无到期日期"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["88d91fa49b2c19a9cdf80599cfbaf6ed33fd679f365f1e9b9ef585531207592f",
+# "contextual:c75c4429c87468b49574b57c7feda3f8892b18aa706281b2f7e3012744f0bb22"]]
+#: src/controls/SearchView.qml:39
+msgid "No results"
+msgstr "没有结果"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["b94b26df6aeeea824fcd71ca171f6c97d53dd4aae135bbe89fbb8b70b9c0bf32",
+# "contextual:4f17ffcbe4e268a859ec503c227aba59ffe747384b9e2443bbf3a718cd7c815a"]]
+#: src/controls/TasksView.qml:35
+msgid "No tasks"
+msgstr "没有任务"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["0f5d5d8b8c0d8a64a11d074b9b7751f0a986db801f33b0b8182aef2cdc08283a",
+# "contextual:045d4fb1684a1f624b6eda45c2decf793f88857319e9da2e1906c8acd35e2ef8"]]
+#: src/controls/AgendaView.qml:66
+msgid "No upcoming events"
+msgstr "没有即将到来的活动"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["218a1ca671624db1ace46a261d7e72277bec2317db1b35b1eb4b6074e01151e4",
+# "contextual:60bf9e18a149ea116872e8381183750cc395d4d65562f200a7a6a5385227c503"]]
+#: src/controls/AgendaDialogs.qml:1697
+msgid "Non participant"
+msgstr "非参与者"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["484d55613910eb8c0917fe308b499d474115ced993cd002a17d7cc75254330a4",
+# "contextual:9058f44fa79f9f74ecd3de61c68280dc11ff8b2ddb788cb8a00f7c804f936d2b"]]
+#: src/controls/AgendaDialogs.qml:1663
+msgid "None"
+msgstr "无"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["daede9881787abe74c94e686be78a4eabc85a09688433027ea55ac583919bc1e",
+# "contextual:54119c57e79aa46ffe4b669b2246b9a438ab2cd32e30ed74420d1a39f717644c"]]
+#: src/controls/AgendaDialogs.qml:2468
+msgid "Notes"
+msgstr "备注"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["314798fd95686e8ccbf23230ec3d7b6cc5bce365c01df35b04acde72a95f9198",
+# "contextual:fd800f4cad2b3d3e6292f87a66cb1231ed8912773437154f277292dc91019e1b"]]
+#: src/controls/AgendaDialogs.qml:711 src/controls/AgendaDialogs.qml:743
+msgid "OAuth 2 access token"
+msgstr "OAuth 2访问令牌"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["5d1c20f9541bcc84709a83478ced00e3e8ae890503becf435b7652b626700f47",
+# "contextual:dd3b38dc6b37e39c35f379aec284bacbfb045ff39340a22d3aa3968afc6d25da"]]
+#: src/controls/AgendaDialogs.qml:767
+msgid "OAuth 2 authorization endpoint"
+msgstr "OAuth 2授权端点"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["f03cbe97a5b380260ee257c99c129bad2cbeadbffd2cf9b9ee63f7692ec6184e",
+# "contextual:a88d3826d703fb537d53ba701b7c5ddcc3ff02490317cb4de17eeffa6e63c56f"]]
+#: src/controls/AgendaDialogs.qml:805
+msgid "OAuth 2 client ID"
+msgstr "OAuth 2客户端ID"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["edae20dcf587fbcec624160c11a994faf7cd5057c5f48249b27c107190393644",
+# "contextual:dac64c85b3beec8b96cbb89c120910cddb1302024408daa8930a408bb44c412a"]]
+#: src/controls/AgendaDialogs.qml:844
+msgid "OAuth 2 client secret"
+msgstr "OAuth 2客户端密钥"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["292aba708056eaa01bdabf1adcc07c7102b5b33a55951539be85c6b15e0d95e9",
+# "contextual:143385c3f32a5dd0228368dd9ff14cacfdd5ec3ecc263656195de4555cb298e0"]]
+#: src/controls/AgendaDialogs.qml:823
+msgid "OAuth 2 refresh token"
+msgstr "OAuth 2刷新令牌"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["b170097a29c94f3f3d2e3e8ea468b3c78969b67c42e9aaf0a572fa1e84bb8e49",
+# "contextual:db17f04c20fdb2602bccf7c6e5611e9806c0596fdbcd0bc76d6984bc1d9bf9c6"]]
+#: src/controls/AgendaDialogs.qml:786
+msgid "OAuth 2 token endpoint"
+msgstr "OAuth 2令牌端点"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["7951523a6ccba167f1d1e26986a1a4b8a285e50166a4c58eaacd1d85af20a4e5",
+# "contextual:ae2405c88c54655e032fc4e0fb5b6d7dac57f9f1124778ce063064b844ad3921"]]
+#: src/controls/AgendaDialogs.qml:1890
+msgid "On date"
+msgstr "在指定日期"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["87cb1c71d8c39f93a5a9a2bf847e904aa7cf9d2406df0607794dbb7025e2407d",
+# "contextual:49d078a29f8b4ad9511dc9066e3c4e44dd1faae398650df506384388e4d32723"]]
+#: src/controls/TasksView.qml:24
+msgid "Open and completed tasks"
+msgstr "已完成的任务"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["537352400c495fb8f6d5fcd03d17aeb8f5b97c54090c8790f08d597eb782a0ad",
+# "contextual:60bf9e18a149ea116872e8381183750cc395d4d65562f200a7a6a5385227c503"]]
+#: src/controls/AgendaDialogs.qml:1697
+msgid "Optional"
+msgstr "可选"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["a621ab606db2a11f63edc576a729843b8269250dc324206871d90635ac5e531c",
+# "contextual:fd800f4cad2b3d3e6292f87a66cb1231ed8912773437154f277292dc91019e1b"]]
+#: src/controls/AgendaDialogs.qml:743
+msgid "Password"
+msgstr "密码"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["44733c95379ca123a195ead9864a80f067cb552e0007c675675b69d244dc1263",
+# "contextual:8148fbd5114d43d3565854207a2d7d642d2c88e38d7e63e9f13858156a915dfd"]]
+#: src/controls/AgendaDialogs.qml:442
+msgid "Password (optional)"
+msgstr "密码（可选）"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["d1e41772ca60abc4a13ff0cfb82d82a3a08c01df55ce694dced4fa7a23d36a83",
+# "contextual:a1298898d4d168c7e8675d11df8bde70302c4701ed800d72df279e21ee57b6ba"]]
+#: src/controls/AgendaDialogs.qml:744
+msgid "Password used to authenticate with the server."
+msgstr "用于与服务器进行身份验证的密码。"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["448f8f9807fce0c355edbfdf273f4fdfc65c32e0aa543e0208972c82267d9882",
+# "contextual:e30c405a196db8c8d5f9d8dc9bf9f99432e560d87d0ed6c874d9614364b60cc9"]]
+#: src/controls/AgendaDialogs.qml:757
+msgid "Paste the access token"
+msgstr "粘贴访问令牌"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["978cbca6265d1af23a61e6390ca0d9af602bf54aebd4cbb782e6e782e06edc35",
+# "contextual:5919382b72369ca5e127d9bd613d841be736e7ca1bd08ec71b99f53d66886c6f"]]
+#: src/controls/CalendarSidebar.qml:196
+msgid "Permissions"
+msgstr "权限"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["2823616a99f2bcb6c947aaacd10959f1f0e20efe3bb0c3dc2781cb3923d3efd4",
+# "contextual:c1216fea2a819821929acca39cd0143a65a99d479ad1f282d47c33f5b33aea69"]]
+#: src/controls/main.qml:306
+msgid "Previous period"
+msgstr "上期"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["a525346277ed54bd52d3cd3cd128174e3a99decdd474364256a4b4ad014c378a",
+# "contextual:d7c6f5ae44ca5abc237acc184b4528b8666bd720cfacd85f3817a033ddbed339"]]
+#: src/controls/AgendaDialogs.qml:1182
+msgid "Principal"
+msgstr "负责人"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["565d64601d4d174f24d1a9126000574a3634b54bef0fbbc046df03bc44a344da",
+# "contextual:fba2320ae7a7571bcefaf92eab6f9593dc78b677e2cae137ec45b3d040928381"]]
+#: src/controls/AgendaDialogs.qml:2576
+msgid "Priority"
+msgstr "优先级"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["d6ac53c2c9a0511f41154b45d4eeeef5210ab9a5d199c720b6c1c179f8978d74",
+# "contextual:143fe03b82887a8aca40a0c05f89f13c3c92b19e14d09750025d265fdfc24574"]]
+#: src/controls/AgendaDialogs.qml:111 src/controls/TasksView.qml:68
+msgid "Priority %1"
+msgstr "优先级 %1"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["ce9b12499c47175931fbe735e35af4ce4e18b5ce169598b6112279a591e7a761",
+# "contextual:eec327cb580cee467a0503224dc807307dfa80d396682e14aee4b42a03a8c9de"]]
+#: src/controls/AgendaDialogs.qml:1189
+msgid "Read"
+msgstr "阅读"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["c8c4c5e25ea0eb5176c548be976430faabd4de24ca4e7300e3ff04906d0285eb",
+# "contextual:316ae4b68de8d8d87151409fe5b73089f081d5cb4bb3df0a0182d4f7b7873762"]]
+#: src/controls/AgendaDialogs.qml:388
+msgid "Read-only feed; webcal:// links are accepted."
+msgstr "仅限阅读的订阅源；支持webcal://链接。"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["789f61dbfcc7a2d21a5a9b3ef23d0dbac2aee42a2b91d65baaeb20a94f3152ab",
+# "contextual:8bbbac01d4f09b09d8a5fef3864bdd6ecb5bf399972d804a00907075c8a5031c"]]
+#: src/controls/AgendaDialogs.qml:24
+msgid "Red"
+msgstr "红色"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["0b5daa927681e86358f4cd3b74e55df326f598e68980e27f282662529e309c40",
+# "contextual:9da6c529040ffa22fc38cdf84acc2858bf765980e6f6b9346410ebff0092640a"]]
+#: src/controls/AgendaDialogs.qml:2082
+msgid "Region"
+msgstr "地区"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["8f29b3132ccf21823714eb851c025a59af4715256598e3fb3e5b1be53fd548be",
+# "contextual:2e629592e0848f11df0ce6e5741d31f4bddafa36704b26fceb017c817f3805f4"]]
+#: src/controls/AgendaDialogs.qml:1604
+msgid "Reminder"
+msgstr "提醒"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["8f29b3132ccf21823714eb851c025a59af4715256598e3fb3e5b1be53fd548be",
+# "contextual:b179a99358e9be30e35fb29ea267440cf534707bdcf30a8828951a559b7e4dd4"]]
+#: src/controls/AgendaDialogs.qml:1971 src/controls/AgendaDialogs.qml:2478
+msgid "Reminders"
+msgstr "提醒"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["2f9daa828907b93ff8a00d41a16828e0c6388bf3a95dadf816c8ee9c3bdac37d",
+# "contextual:c7cef88efabf6d8e4852b7a8c55bccd83dfa5f3095477ad93f1b059d1a066194"]]
+#: src/controls/AgendaDialogs.qml:2770
+msgid "Remove"
+msgstr "删除"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["c42bae7b4fd98c362c6d7d0a090b65b116a4912cb2c943c27266ef3b74063db5",
+# "contextual:d74f9d1c5d4139be273fe02b2cf99fca4be4bd3fff0a6da493a9b7651369bf57"]]
+#: src/controls/AgendaDialogs.qml:2707
+msgid "Remove Account"
+msgstr "删除账户"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["d9ecd7160c0c3c5b05dee5c3c0c3b721f8f5028606b949dda2289079769519bb",
+# "contextual:98a3e7d91d914d973b2967643ecf5b597eadd020ec243fd42b23e7027dad2a61"]]
+#: src/controls/AgendaDialogs.qml:2764
+msgid "Remove CalDAV Account"
+msgstr "删除CalDAV账户"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["79de0cb3b41a7048cd5375cee77c3793c77a60185cbd8a12e4c979178440f625",
+# "contextual:98a3e7d91d914d973b2967643ecf5b597eadd020ec243fd42b23e7027dad2a61"]]
+#: src/controls/AgendaDialogs.qml:2764
+msgid "Remove Calendar Subscription"
+msgstr "删除日历订阅"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["bb4a16054c3f00cb95145cd2fa456466923d00fe218b457284e2267520efc049",
+# "contextual:1dfde55fa98043c764c43b06580c4cd790ae6319f5a509023248788753ff672b"]]
+#: src/controls/AgendaDialogs.qml:2765
+msgid "Remove this CalDAV account?"
+msgstr "删除此CalDAV账户？"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["e377a1dfea32c8fb113e59a7cad6cdd0ae6a2ae2135a124ad8b4df9d9fe9439e",
+# "contextual:1dfde55fa98043c764c43b06580c4cd790ae6319f5a509023248788753ff672b"]]
+#: src/controls/AgendaDialogs.qml:2765
+msgid "Remove this calendar subscription and its events?"
+msgstr "删除此日历订阅及其事件？"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["609cf2fdf6ffcc614b99ca051b0611be0705c403db6c8f222e17070726cb0d06",
+# "contextual:4a164aa789e53d245a5b91294fc100d49ff0a04199231076c125d7de0820f37c"]]
+#: src/controls/AgendaDialogs.qml:1780
+msgid "Repeat"
+msgstr "重复"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["e560406dba9e7a7057b6dc94b2a7e8bac5282918642616ffbe2efab2c0cfdab4",
+# "contextual:a6a88a09ef5add5263f7edf96881b7afa68084eaf365788b2bcd2c507fd2cb5e"]]
+#: src/controls/AgendaDialogs.qml:1869
+msgid "Repeat every"
+msgstr "每…重复一次"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["11da9dc4428537c43ec205e68dcd8e12c23e84fda2f14d84b5bf16f54d3ed3a8",
+# "contextual:60bf9e18a149ea116872e8381183750cc395d4d65562f200a7a6a5385227c503"]]
+#: src/controls/AgendaDialogs.qml:1697
+msgid "Required"
+msgstr "必填"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["f9aa11dbb15ce647b9212041c40123e47ed000df66e5a4ef8032e0547b525481",
+# "contextual:348f4992fae286d8d8d6c7032e0fc2c7e121a01cc52372c3c93adda9a85ab056"]]
+#: src/controls/AgendaDialogs.qml:1809
+msgid "Sat"
+msgstr "周六"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["7bb2f5ecaa1dc683cced2e8ce263ad09f33b0d94859f568cbe16a88b47c6e6eb",
+# "contextual:a2657f735f18238bba754e3649e3a52f96df13918d4cac97f0339497a0bca82f"]]
+#: src/controls/AgendaDialogs.qml:1850
+msgid "Saturday"
+msgstr "星期六"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["a3030bf8f16dc63c6b277564c68f78a3be5abe5f2907c51826dee7184ff793fd",
+# "contextual:659201fa25429bc45d22418af1aeef74bfa125e7690aee39740cc4c9a28c96d6"]]
+#: src/controls/AgendaDialogs.qml:1147 src/controls/AgendaDialogs.qml:1409
+#: src/controls/AgendaDialogs.qml:2276 src/controls/CalendarSidebar.qml:149
+msgid "Save"
+msgstr "保存"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["44ce7ae909bbb28bbbe3cbbba8d617b71217869d62741b4c104dc123a6ef603d",
+# "contextual:a3812a8fb835b33d0b33029a5e9af09f2b75546f7e1f39e9ec916cb6a0afead6"]]
+#: src/controls/SearchView.qml:27 src/controls/main.qml:339
+msgid "Search"
+msgstr "搜索"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["d8fd230c19f1124ec964548098d0c3426c492b32437650ab3348c0106c63e214",
+# "contextual:735e3b5073c4c944bf5c634d0d42617a5e4f584550bfb38e2513c04c69639e10"]]
+#: src/controls/SearchView.qml:42
+msgid "Search event and task titles, descriptions, and locations."
+msgstr "搜索事件和任务的标题、描述以及位置。"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["1779ff9daff6734a85a27270e2b6b85240c9c67927cb293fdbb066a2265ce7a5",
+# "contextual:8bb968e195359ed151dac4e78a96c574b8e98b7a6df38a4086a5443906b9f33c"]]
+#: src/controls/main.qml:680
+msgid "Search events and tasks"
+msgstr "搜索事件和任务"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["07c53a9753d13eeb8f9fa524f2bc0746b8f5b7738480f44404599d54891f3e67",
+# "contextual:67f0fb418bc5eee0f5926878685b08daefc9baeeb043b9f69a3f3628cfd5b962"]]
+#: src/controls/SearchView.qml:28
+msgid "Search events and tasks by title, description, or location."
+msgstr "按标题、描述或位置搜索事件和任务。"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["50019cd0a83f81648c8f3d50d0e997a86b449784f72e959fd73df2728764971f",
+# "contextual:efcbbe73f19aebcbde429ea0bcd84659f13ee0b7d869097aca0e4e56bd3203b2"]]
+#: src/controls/AgendaDialogs.qml:845
+msgid "Secret registered with the provider."
+msgstr "已向提供商注册了密钥。"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["496dc09ebee42cae811647aea993c5b5ff8603e579791dea7a8ff46bb22484d7",
+# "contextual:f81b532ed3bc3c129122e23bfa57e1d40ddad10123fecc25be8e3731dd7b4e8d"]]
+#: src/controls/CalendarSidebar.qml:170
+msgid "Show Calendar"
+msgstr "显示日历"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["cd64e3afef631e5f91277aa03210fad71dda38160f6170d229ede95dcd9335df",
+# "contextual:5bcff8fb96cb4859a2a99ebe9267c0b682ac4f36c5c130327c5a0837465bb152"]]
+#: src/controls/main.qml:359
+msgid "Show Work Week"
+msgstr "显示工作周"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["0051505533448dfaf15bed298eb700963273a6868b6a7d9186f3ceed7f60b4f1",
+# "contextual:1697833390ea4a5412a3484756a3db5602ae57e6f054cc4966fc938fe0c425d3"]]
+#: src/controls/AgendaDialogs.qml:1641
+msgid "Show advanced options"
+msgstr "显示高级选项"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["d2bb025a2e51c410b704733316c843087aae60f3b4a336c9040f28d637a47b3a",
+# "contextual:79c48d63aa8da5e239bcca6dc558af052a90b4e0f3889df1b823337fe1085e0d"]]
+#: src/controls/AgendaDialogs.qml:98
+msgid "Start"
+msgstr "开始"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["760506491eef14679fd921a6f18c6dcc7970cda802e567d0ea692da69c7709a6",
+# "contextual:82bf0dd06a0d48223b2dfca5963a3ffda84e77ec232837c382cd7270394f4303"]]
+#: src/controls/AgendaDialogs.qml:2355
+msgid "Start date"
+msgstr "开始日期"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["6a9906c79f26c0ba00e6e0b5b5192dd699c6cc909e2721ad9396f3091dbf7bef",
+# "contextual:276ebfb01d14ade06cc8a9c4a6045989631312cc8068156ea3a59bc78b424cbb"]]
+#: src/controls/AgendaDialogs.qml:2419
+msgid "Start time"
+msgstr "开始时间"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["6320b4a8722a851fb99566e4eac1cfd4b93bc684b3a33d9f5cae37a116b8c734",
+# "contextual:35994cfad05e252c6a6c5a525b2b9f821b27b0090ebc94f51b3404cd72d3d0fd"]]
+#: src/controls/AgendaDialogs.qml:1658
+msgid "Status"
+msgstr "状态"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["cf8efc450f718fbfd2ee60e9871ef625b47c2ef58d2e31635ed848de846a79f8",
+# "contextual:00e454461d6420e6e76bc6f9eeceaab855fa169d5f5df81a624aa78ac89d8b27"]]
+#: src/controls/AgendaDialogs.qml:369
+msgid "Subscribe"
+msgstr "订阅"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["b03e896b1d86848c70cdbec651a1025957cb4963b8c17590df240e5a6c412804",
+# "contextual:0801b8301f243dfa9d3a4cf6fc5ad953a73d7f2ae575e43f970cd81f5b3a3bdd"]]
+#: src/controls/AgendaDialogs.qml:1104
+msgid "Subscribe to calendar"
+msgstr "订阅日历"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["f37602bc3423389aaeddd0df4a4902a9c0050dd4ccb249ef3dd265bb379647d8",
+# "contextual:64ec571d5205544d30988c666133c4ff5aacc8fcb1aac0a20ebcb0ba07aebf90"]]
+#: src/controls/AgendaDialogs.qml:464
+msgid "Subscription failed"
+msgstr "订阅失败"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["ee239f3943293f87d4805712ffa288d5697acee7843b7d0d1adf0d52b710dfa7",
+# "contextual:348f4992fae286d8d8d6c7032e0fc2c7e121a01cc52372c3c93adda9a85ab056"]]
+#: src/controls/AgendaDialogs.qml:1809
+msgid "Sun"
+msgstr "周日"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["7e06f3148f70f58ccd20307648803914de3ded7fb133b8f3616fe6191f0a1815",
+# "contextual:a2657f735f18238bba754e3649e3a52f96df13918d4cac97f0339497a0bca82f"]]
+#: src/controls/AgendaDialogs.qml:1850
+msgid "Sunday"
+msgstr "星期日"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["1ec495e309787265e1493c2a2b95f23c49561b59ae56eb382a509e5a2f735d4d",
+# "contextual:5ad2c240c32cf3016b4310535bbc68fe3e96f7a2831f183be652ff4f6f0ad1be"]]
+#: src/controls/main.qml:228
+msgid "Synchronize Calendars"
+msgstr "同步日历"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["6e9adb42a28942eb1af535bce0c2de84b90e5829bf7cf60abb8857dad8a9ddf2",
+# "contextual:0f3c8c99e2e429fbd6887cb06a620c8252d7fea4bb46da7ac1540cb41c9fa61e"]]
+#: src/controls/AgendaDialogs.qml:900
+msgid "Synchronize automatically"
+msgstr "自动同步"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["5253040db8643c857d0bd7823551422f0c2f91855d0d3656b4efd8b30b3edb95",
+# "contextual:58ec6ea7563426724d15ad96524930db711c14bcc7cf17fd836ebb8f5bdf99f5"]]
+#: src/controls/SearchView.qml:51
+msgid "Task"
+msgstr "任务"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["56b3909705f355fc00f7f60036a09a7fc42a64f082c55c4c268b2f30ebae9c11",
+# "contextual:7b14b39a2472ad5f12446d5cd11d882328eb029c3b2d5c3c1e69bdbefcbf8dfd"]]
+#: src/controls/AgendaDialogs.qml:2163
+msgid "Task Details"
+msgstr "任务详情"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["f118de64d6ec8f5befccab2a6736b774b095a80a36d6f7e833fd9b5051a73fcc",
+# "contextual:05c156392298d4f1a17bb442de9797e4ad2c7ac79e9ff815e0f3e85d19d6045d"]]
+#: src/controls/AgendaDialogs.qml:2307
+msgid "Task title"
+msgstr "任务标题"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["5253040db8643c857d0bd7823551422f0c2f91855d0d3656b4efd8b30b3edb95",
+# "contextual:38622e781570b0516ec55927ca1bca598642a7720216f6c6411cf2d1605cbfdc"]]
+#: src/controls/CalendarSidebar.qml:32 src/controls/TasksView.qml:23
+#: src/controls/main.qml:42
+msgid "Tasks"
+msgstr "任务"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["d9dcaf145e1174c25d97905de783182b3d5de86bd6c394928db9a0fa128c5786",
+# "contextual:8befbbc793763a24ab530971d576993f771620bf2695dbdcde8e7b2b20c8f137"]]
+#: src/controls/AgendaDialogs.qml:26
+msgid "Teal"
+msgstr "青绿色"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["1eb2bf070bbc8cf1844ec45e5e35387220b1f3c2966e0c7055f00dd1efe2ecfc",
+# "contextual:9058f44fa79f9f74ecd3de61c68280dc11ff8b2ddb788cb8a00f7c804f936d2b"]]
+#: src/controls/AgendaDialogs.qml:1663
+msgid "Tentative"
+msgstr "暂定"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["d6d36cb1dff2962446a8f29dcfe5e71105296c4caca47556f0861924a4386497",
+# "contextual:a0b6e59f1bebff4d3a74f13d404f61033ca85517d80edfb02321fa7816fd67dc"]]
+#: src/controls/AgendaDialogs.qml:879
+msgid "The OAuth authorization could not be started."
+msgstr "OAuth授权无法启动。"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["6612a6ab02a173926e36dceb242ec6b6444c9254e8de376efe73fa9528884676",
+# "contextual:fb24f30076689775954e2d882087fa341938fd7cad17dfcf8f9759b8f7cabc21"]]
+#: src/controls/AgendaDialogs.qml:377
+msgid "The URL is invalid or credentials could not be stored."
+msgstr "该网址无效，或者无法存储凭据。"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["047bfafde529e41928870d3b93c0689deb6d9b88aeb973f01e26687af6e8e7bd",
+# "contextual:86e2ebcf94597c183d1a83d6f06d4e82438f79f863ab00d1f45d18a251d32430"]]
+#: src/controls/AgendaDialogs.qml:2452
+msgid "The due date and time must not be earlier than the start."
+msgstr "截止日期和时间不得早于开始时间。"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["1141b748808ad2168b3b0df16a2173ad06e2a69e632988fe3de12ccd965fc36f",
+# "contextual:1d14c073ad33a928ebd96644c148c879bcb49f87c2628e9162404821bb0fe5b8"]]
+#: src/controls/AgendaDialogs.qml:1303
+msgid "The event \"%1\" changed remotely. Choose which copy to keep."
+msgstr "事件“%1”已发生远程更改。请选择保留哪个版本。"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["e5e04a4607d99817dc110d9c75deee8efae3678451d358bef26dbf48389b2cd1",
+# "contextual:48f475eb69108f005d1af445b57334bebc893e018f8f3cbb7f423d5d0744680f"]]
+#: src/controls/AgendaDialogs.qml:1472
+msgid "The event lasts the entire day."
+msgstr "该活动持续一整天。"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["961474526a2d777a2ef2939360c5cbc843c16f6650a1655ea62bec63cb8f4892",
+# "contextual:b0f3e634b7daecd3bc95554945094ad16c69984b63e379e48b7a1616f6c8ce6f"]]
+#: src/controls/AgendaDialogs.qml:1152
+msgid "The permission changes could not be sent to the CalDAV server."
+msgstr "权限更改无法发送到CalDAV服务器。"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["b07879397d8a910457e58365bd0ace76a2ad6f94ce849c94cea243579692489a",
+# "contextual:1d14c073ad33a928ebd96644c148c879bcb49f87c2628e9162404821bb0fe5b8"]]
+#: src/controls/AgendaDialogs.qml:1303
+msgid ""
+"The remote calendar changed while this calendar was being synchronized. "
+"Choose which copy to keep."
+msgstr "在同步此日历时，远程日历发生了变化。请选择保留哪个版本。"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["77f4797d861e587546ff7dc0c7e97fc5e1b492d6d776575605eb697a9f04c5e2",
+# "contextual:1dfde55fa98043c764c43b06580c4cd790ae6319f5a509023248788753ff672b"]]
+#: src/controls/AgendaDialogs.qml:2765
+msgid "This action cannot be undone."
+msgstr "此操作无法撤销。"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["e9d3b01a5a00f1af52f41b2a741a4fe993c3a949b8ffb8fc3e04610c1ff2b915",
+# "contextual:348f4992fae286d8d8d6c7032e0fc2c7e121a01cc52372c3c93adda9a85ab056"]]
+#: src/controls/AgendaDialogs.qml:1809
+msgid "Thu"
+msgstr "周四"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["478911d29ab88b951d6fb9d3c13a1a5d581a83faa374a0b915010eb7c3b3f8c4",
+# "contextual:a2657f735f18238bba754e3649e3a52f96df13918d4cac97f0339497a0bca82f"]]
+#: src/controls/AgendaDialogs.qml:1850
+msgid "Thursday"
+msgstr "星期四"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["b5d72c5c00f2d88ed138f2a833b5a73affb1058f6a9bf7568bc97e229a961266",
+# "contextual:358fb22aa73f5deba43dc7b6f6ea8e040935e701ffbb8ff91995c862af059fa2"]]
+#: src/controls/AgendaDialogs.qml:2070
+msgid "Time zone"
+msgstr "时区"
+
+#: src/controls/AgendaView.qml:31 src/controls/main.qml:328
 msgid "Today"
 msgstr "今天"
 
-#: src/controls/main.qml:250
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["83d7141f672eecfee619f2e58226ba6139813498fdcd162705936d0a995bc96c",
+# "contextual:d54b09185c934428ff9f0323b84a7aa20c02949a6485d4bcc032d1b1e7f1c224"]]
+#: src/controls/main.qml:288
+msgid "Toggle sidebar"
+msgstr "切换侧边栏"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["333b25bb9e0d47d03ca699e420b2b7f7aade58c59bcc033805962db12be643a4",
+# "contextual:9fc657d9728899c2ab08f34f74e5e8de1c45e3014ceda5f70e69c10e665c8141"]]
+#: src/controls/AgendaDialogs.qml:824
+msgid "Token used to refresh access when it expires."
+msgstr "用于在访问权限过期时刷新访问的令牌。"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["b1d841b978fb524c350a0c4e32ab661ab1742147e1b1a208b96ccc37a6d28c4e",
+# "contextual:784c586f6a1fb94ada3b4a645241e4417e98063a3f9468999939d089cb2bfb2c"]]
+#: src/controls/AgendaView.qml:33
+msgid "Tomorrow"
+msgstr "明天"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["db3f9c2121992de108e0d1f1d57aeb61bf685114eb16be7836211479d79bfb90",
+# "contextual:7b09832ad5c929d7ef200374d4d922b0f6ca9755d4eb09e5080e89815f5a33e9"]]
+#: src/controls/SearchView.qml:41
+msgid "Try a different search."
+msgstr "尝试不同的搜索方式。"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["d1378a68e620b1cc3afe2a875ecc0331a56eba429cc3e52b20ea6390271481e9",
+# "contextual:348f4992fae286d8d8d6c7032e0fc2c7e121a01cc52372c3c93adda9a85ab056"]]
+#: src/controls/AgendaDialogs.qml:1809
+msgid "Tue"
+msgstr "周二"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["8621c00d3b2c45f7308129e7ff75dcadadd28689d3156d22d27a61cc3a3d000d",
+# "contextual:a2657f735f18238bba754e3649e3a52f96df13918d4cac97f0339497a0bca82f"]]
+#: src/controls/AgendaDialogs.qml:1850
+msgid "Tuesday"
+msgstr "星期二"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["16f2f46c1b934b31a96a9ff46dea005114c3310a27d5f6e0eb0a3b8d0c84fdd9",
+# "contextual:a88bb741804125e3b38a166ba36c9a54eb9b3168a2e3c8d542668776c37c3945"]]
+#: src/controls/AgendaDialogs.qml:415
+msgid "University timetable"
+msgstr "大学课程表"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["82e3157b1812ed0bdade5b0e9703e82bd68cbec3d78dee345cbd5009d5d519f9",
+# "contextual:bd2230cb44e1eca404058d27013355899a40f631e23e4b1c479506995bfee890"]]
+#: src/controls/AgendaDialogs.qml:1278
+msgid "Use remote"
+msgstr "使用远程"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["1a3f0617d6de8e52b118615b380a998dcf5b35642b485c26a44d2fc3e87a50ba",
+# "contextual:57e79bda15f0b6554810dae605cb1ca79f5503adb4b16dbe74326c2116fab3a5"]]
+#: src/controls/AgendaDialogs.qml:722
+msgid "Username"
+msgstr "用户名"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["e67fea90bde659aeb6435dc38091b81075deefbc114b439328842f34f85b0169",
+# "contextual:733205d847862e53c702268d566c97ffef7de78758f1f73dc9288f46e538c9cc"]]
+#: src/controls/AgendaDialogs.qml:424
+msgid "Username (optional)"
+msgstr "用户名（可选）"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["c0e75bfc70288fd5b704d944153448d4b3cfb8b0e2b03bc193be502a0b4f7695",
+# "contextual:9eaa2a551c96a25c35b965fb8ee82c36c1766a382d7a1cdc7eb834b682706654"]]
+#: src/controls/AgendaDialogs.qml:711
+msgid "Username and password"
+msgstr "用户名和密码"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["dd4fea53d1a406c3fbd39cfc25261866bab829773e8ec52a53951de1f3c01f36",
+# "contextual:75d63486b74e8977d7022d7dd8ffb7d75c8a2b5062beb6a8335857321c602bcf"]]
+#: src/controls/AgendaDialogs.qml:723
+msgid "Username used to authenticate with the server."
+msgstr "用于与服务器进行身份验证的用户名。"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["d82b2f81f67b3b1fb8262b9c4824b434c90ed9d83ba50f1c072a445018487e1f",
+# "contextual:41063e8a976bedff7a34b3e3921d3f3840620a9a787b84bdc355902280bf9297"]]
+#: src/controls/AgendaDialogs.qml:1021
+msgid "Username: %1"
+msgstr "用户名：%1"
+
+#: src/code/main.cpp:39
+msgid "View and organize your events"
+msgstr "查看和组织您的活动"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["1c5c067138704dda85efa73e3fe04a0af5baa1311a05b175a16e717864902ade",
+# "contextual:989764e568f3e1a0cacfb8bdc137f177cf8f9ad744363d7e7d266003f1d8dbcc"]]
+#: src/controls/CalendarSidebar.qml:304
+msgid "Views"
+msgstr "视图"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["2ed9c6fabac2013a5f22579002391088dff9b7741db4f7eee2f5ed5381b2b708",
+# "contextual:f178edec7d271b65a65a7f95216ba890d126860e48940d6a8311f5c1c79a6c58"]]
+#: src/controls/AgendaDialogs.qml:25
+msgid "Violet"
+msgstr "紫色"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["2961168962be301a6bf9eab963c4be4edd2f36cffc274e241cae3fdcf6d4c213",
+# "contextual:348f4992fae286d8d8d6c7032e0fc2c7e121a01cc52372c3c93adda9a85ab056"]]
+#: src/controls/AgendaDialogs.qml:1809
+msgid "Wed"
+msgstr "周三"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["23ae0a11ac5bab279073da92efacdd4d961ac17b3692754cd4cc07d07696ff65",
+# "contextual:a2657f735f18238bba754e3649e3a52f96df13918d4cac97f0339497a0bca82f"]]
+#: src/controls/AgendaDialogs.qml:1850
+msgid "Wednesday"
+msgstr "星期三"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["5c553ec3f6db54f0d1eb5bc66d30186617bdf254e17b9f2945ef2f5796324fa8",
+# "contextual:f90fb4e94cbcfea1698eec9d1054bc9d31a0b83fadecc48aad107125a817dcb4"]]
+#: src/controls/CalendarSidebar.qml:32
+msgid "Week"
+msgstr "周"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["86a0a54c3c0000806a0671069a144199c9bc801b184d79973609adcbdbf86bd4",
+# "contextual:bad6928667f865d326dc9b9e7e44034e6a8232f95cd69802af38fc19f8d9e47e"]]
+#: src/controls/main.qml:37
+msgid "Week of %1 to %2"
+msgstr "从%1到%2的这一周"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["5e49849be1b03450455b6097e0734b217815428c8004730dc5b7ba8dc0882ede",
+# "contextual:5ce651f5f4c314f836877222674ef08580d77d82ca4d169186a0bdf644d23c15"]]
+#: src/controls/AgendaDialogs.qml:1831
+msgid "Weekday position"
+msgstr "工作日位置"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["92845d3b531d9fec186eba9baa580886c353afe9d93683a1b496efea57607810",
+# "contextual:ef34cabd618122f00cc95786f140952c65a0f73104fe87bbed599f46e228ef16"]]
+#: src/controls/AgendaDialogs.qml:1791
+msgid "Weekly"
+msgstr "每周"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["5c783c46796551859fbe5efa09831651f5d10c90b32d5698a3de2fcb2b3aa0fb",
+# "contextual:5545d38db61fc49077e104dc6af86adbdb7f215f438ee3148ded32da99842d6e"]]
+#: src/controls/AgendaDialogs.qml:1196
+msgid "Write"
+msgstr "写入"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["bff0b9e4a39310eeb470b8608699c89597b052cb817f5286d1b065480572812b",
+# "contextual:f90fb4e94cbcfea1698eec9d1054bc9d31a0b83fadecc48aad107125a817dcb4"]]
+#: src/controls/CalendarSidebar.qml:32
+msgid "Year"
+msgstr "年份"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["8497b8b554e833106182772e6161f9b3ff1250fb7019b37333c0e3896630669e",
+# "contextual:ef34cabd618122f00cc95786f140952c65a0f73104fe87bbed599f46e228ef16"]]
+#: src/controls/AgendaDialogs.qml:1791
+msgid "Yearly"
+msgstr "年度"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["ff7f0807584eb9d453c0e978adbebe60934de158b06dedeb16f8048535a6b25d",
+# "contextual:48fc9ef71be46cbc73c4ef3f6827f462b6342dbd5bea035c03757cf25c493a5e"]]
+#: src/controls/AgendaDialogs.qml:555 src/controls/CalendarSidebar.qml:103
+msgid "e.g. Work"
+msgstr "例如：工作"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["1b555aed3ae2d90cc35d192ffebc3eb7c4264a39c34723b23da2fb523291798f",
+# "contextual:81d28f1abd9eb33a3778fc2a96366ed5d2991b127fbbc2bf1329ea77c53d940c"]]
+#: src/controls/AgendaDialogs.qml:692
+msgid "https://server.example.com/caldav"
+msgstr "https://server.example.com/caldav"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["eb7bb517cc6a950c6b110a35e0f699dd7022d81e3feb9435d0b5521a8beab026",
+# "contextual:7be9aacf1248146dd69c84f1df30dc4e7d44be6768c11bdac8fdb0199e69cf65"]]
+#: src/controls/AgendaDialogs.qml:1051
+msgid "iCal subscriptions"
+msgstr "iCal订阅"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["9c9e257ab14b68edb43144a28270f56c8cded8aee2b4573554149e4a1e22e9b9",
+# "contextual:82d3296aa5845264a4a16aeff6f9b1dcdbe862298e1644c6a1eed086614e025b"]]
+#: src/code/main.cpp:41
+msgid "© %1 Made by Nitrux | Built with MauiKit"
+msgstr "© %1 由 Nitrux 开发 | 使用 MauiKit 构建"
+
 #, kde-format
-msgid "Next Year"
-msgstr "下一年 "
+#~ msgid "Kalendar Developers"
+#~ msgstr "Kalendar 开发者"
+
+#, kde-format
+#~ msgid "Settings"
+#~ msgstr "设置"
+
+#, kde-format
+#~ msgid "Empty!"
+#~ msgstr "空! "
+
+#, kde-format
+#~ msgid "Previous Year"
+#~ msgstr "上一年 "
+
+#, kde-format
+#~ msgid "Next Year"
+#~ msgstr "下一年 "
