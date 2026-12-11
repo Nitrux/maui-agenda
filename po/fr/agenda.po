@@ -1287,8 +1287,8 @@ msgid "No upcoming events"
 msgstr "Aucun événement à venir"
 
 # Machine translated by TolkTolk.
-#
-#
+# 
+# 
 # TolkTolk records:
 # [["0f975d1c2c2a1d098b020a4d0402b4338379a67c6ef995187ae6b48c20a5629f",
 # "contextual:fefaca8c053c15e642c2edba947f0721270818c22a62c921f326bd0cc140c2e6"]]
